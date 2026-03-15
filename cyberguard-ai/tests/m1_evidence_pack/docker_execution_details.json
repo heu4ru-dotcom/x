@@ -1,0 +1,14 @@
+[
+    {
+        "tool": "curl",
+        "command": "curl -I https://google.com",
+        "exit_code": 0,
+        "duration_sec": 1.049,
+        "timed_out": false,
+        "stdout_len": 731,
+        "stderr_len": 469,
+        "evidence_source_type": "tool_generated",
+        "step_name": "recon",
+        "stdout_path": "raw_outputs/curl_recon_stdout.txt"
+    }
+]

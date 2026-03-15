@@ -1,0 +1,9 @@
+HTTP/1.1 403 Forbidden
+[1mServer[0m: nginx
+[1mDate[0m: Sun, 08 Mar 2026 14:37:22 GMT
+[1mContent-Type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 44
+[1mConnection[0m: keep-alive
+[1mContent-Type[0m: text/plain; charset=UTF-8
+
+

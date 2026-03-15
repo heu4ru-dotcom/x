@@ -1,0 +1,8 @@
+{
+  "phase": "RT0",
+  "scan_id": "0363",
+  "target": "https://example.com/",
+  "claims_count": 0,
+  "evidence_count": 0,
+  "gate_warnings": []
+}

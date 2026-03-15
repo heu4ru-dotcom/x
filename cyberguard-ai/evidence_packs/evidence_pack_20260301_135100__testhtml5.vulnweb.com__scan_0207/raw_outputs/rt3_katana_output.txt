@@ -1,0 +1,13 @@
+http://testhtml5.vulnweb.com
+http://testhtml5.vulnweb.com/static/app/services/itemsService.js
+http://testhtml5.vulnweb.com/static/app/post.js
+http://testhtml5.vulnweb.com/static/app/libs/sessvars.js
+http://testhtml5.vulnweb.com/static/app/controllers/controllers.js
+http://testhtml5.vulnweb.com/static/app/app.js
+http://testhtml5.vulnweb.com/static/css/style.css
+http://testhtml5.vulnweb.com/ajax/like?id=
+http://testhtml5.vulnweb.com/admin/
+http://testhtml5.vulnweb.com/static/app/partials/
+http://testhtml5.vulnweb.com/ajax/latest?offset=
+http://testhtml5.vulnweb.com/ajax/archive
+http://testhtml5.vulnweb.com/ajax/popular?offset=

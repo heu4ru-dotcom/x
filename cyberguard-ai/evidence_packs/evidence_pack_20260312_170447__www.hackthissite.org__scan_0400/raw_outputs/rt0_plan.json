@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-12T14:43:36.417648+00:00",
+  "target": "https://www.hackthissite.org/",
+  "selected_targets": [
+    "/forums/ucp.php",
+    "/com/report/97465",
+    "/com/report/99724",
+    "/articles/read/1148",
+    "/com/report/93373",
+    "/com/report/102586",
+    "/com/report/92945",
+    "/com/report/93826",
+    "/com/report/97864",
+    "/com/report/92733",
+    "/com/report/98692",
+    "/com/report/102538",
+    "/com/report/101488",
+    "/com/report/98684",
+    "/pages/programs/pages/programs/programs.php",
+    "/com/report/102892",
+    "/com/report/98842",
+    "/com/report/99722",
+    "/pages/showsource/viewhts.php",
+    "/pages/showsource/viewhts.php"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 68
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

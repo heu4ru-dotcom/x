@@ -1,0 +1,10 @@
+HTTP/1.1 405 METHOD NOT ALLOWED
+[1mServer[0m: nginx/1.19.0
+[1mDate[0m: Sun, 08 Mar 2026 11:38:38 GMT
+[1mContent-Type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 178
+[1mAllow[0m: POST, OPTIONS
+[1mAge[0m: 1
+[1mConnection[0m: keep-alive
+
+

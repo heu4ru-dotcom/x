@@ -1,0 +1,66 @@
+# CyberGuard-AI Configuration
+
+model:
+  name: "llama3.3:70b"  # Ollama model name (professional 70B - enterprise grade)
+  fallback: "gemma3:27b"  # Fallback model when main is unavailable
+  temperature: 0.6
+  top_p: 0.95
+  max_tokens: 2048
+  latent_steps: 40
+  use_gpu: true
+  gpu_memory_fraction: 1.0      # Use full GPU VRAM (32GB RTX 5090)
+
+system:
+  base_dir: "G:/shanon ai agent/cyberguard-ai"
+  data_dir: "G:/shanon ai agent/cyberguard-ai/data"
+  logs_dir: "G:/shanon ai agent/cyberguard-ai/logs"
+  cache_dir: "G:/shanon ai agent/cyberguard-ai/.cache"
+  num_workers: 4
+  use_docker: true
+
+ollama:
+  host: "http://localhost:11434"
+  timeout: 300
+  keep_alive: "5m"
+
+# Gemini Cloud AI (اختياري — بدونه النظام يشتغل عادي بـ Ollama)
+# To use: set CG_GEMINI_API_KEY env var and pass --model gemini-2.0-flash
+gemini:
+  enabled: true              # false = skip Gemini even if key exists
+  default_model: "gemini-2.0-flash"
+
+redteam:
+  enabled: true
+
+discovery:
+  profile: "standard"           # [standard, deep, insane] — deep auto-enables headless+enum
+  orchestrator_mode: true       # true = new 7-phase orchestrator, false = legacy RT0
+  max_urls: 200                 # deep=1500, insane=5000 (auto-applied)
+  max_requests: 500             # global request cap
+  max_minutes: 15               # deep=30, insane=60 (auto-applied)
+  depth: 2                      # deep=3, insane=4 (auto-applied)
+  topk_params: 5
+  enable_headless: false        # DISABLED - Playwright/Katana causing issues
+  enable_dir_enum: false        # Phase 4: path enumeration (deep/insane auto-enable)
+  allow_subdomains: false
+  allow_external_assets: false
+  saturation_threshold: 0.02
+  max_query_variants: 5         # Loop guard per base path
+  per_host_rps: 10              # Rate limit: requests per second per host
+  max_recursive_rounds: 1       # deep=3, insane=5 (recursive discovery loop)
+  saturation_new_url_pct: 0.05  # Stop loop when < 5% new URLs per round
+  dir_enum_wordlist: "common"   # [common, full]
+
+install:
+  enabled: true
+  approval_mode: "auto-approve" # [menu, auto-approve, auto-deny] - auto-approve to skip prompts
+  timeout_seconds: 120          # Increased from 30s to avoid Go build timeouts
+  versioning_enabled: true      # Enable Kali Versioning (save changes to Docker image)
+  cache_tools: true             # Cache installed tools (don't reinstall)
+  cache_dir: ".cache/tools"     # Where to save cached tools
+
+docker:
+  command_timeout: 600          # 10 minutes for heavy operations
+  max_memory: "20g"             # Allow up to 20GB per command
+  cpus: "16"                    # Use 16 CPU cores
+  swap_memory: "8g"             # 8GB swap memory

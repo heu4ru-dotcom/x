@@ -1,0 +1,11 @@
+[ATTACK_ENGINE_EVIDENCE]
+Target Endpoint: /login
+Parameter Name: username
+Parameter Location: form
+HTTP Method: POST
+Attack Type: xss
+Probe Payload: <svg/**/onload=alert(1)>
+Response Indicator: XSS payload reflected with active tags
+Detection Confidence: 0.90
+Status: CONFIRMED_VULNERABLE
+[/ATTACK_ENGINE_EVIDENCE]

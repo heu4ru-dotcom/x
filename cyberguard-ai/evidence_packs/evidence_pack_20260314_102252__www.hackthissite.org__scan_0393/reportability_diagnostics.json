@@ -1,0 +1,51 @@
+{
+    "policy_snapshot": {
+        "allowed_statuses_for_report": [
+            "CONFIRMED",
+            "VALIDATED"
+        ],
+        "excluded_statuses": [
+            "LEAD",
+            "REJECTED",
+            "POTENTIAL"
+        ],
+        "contract_filters_enabled": true,
+        "minimum_confidence_for_report": "MEDIUM",
+        "lead_exclusion_enabled": true
+    },
+    "decision_diagnostics": [
+        {
+            "title": "Missing X-Frame-Options Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        }
+    ],
+    "summary_counts": {
+        "total_finalized": 4,
+        "reportable_count": 4,
+        "non_reportable_count": 0,
+        "counts_by_status": {
+            "CONFIRMED": 4
+        },
+        "counts_by_reason": {}
+    }
+}

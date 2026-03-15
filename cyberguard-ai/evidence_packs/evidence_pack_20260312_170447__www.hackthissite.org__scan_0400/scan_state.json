@@ -1,0 +1,78 @@
+{
+    "pack_id": "evidence_pack_20260312_170447__www.hackthissite.org__scan_0400",
+    "scan_id": "0400",
+    "scan_notes": "",
+    "target": "https://www.hackthissite.org/",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-12T14:42:45.340853+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-12T14:43:36.410068+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-12T14:43:36.424519+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-12T14:44:05.015038+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-12T14:44:05.027203+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-12T14:44:11.047950+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-12T14:44:27.812099+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-12T14:46:03.107298+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "START",
+            "ts": "2026-03-12T14:46:03.119505+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "DONE",
+            "ts": "2026-03-12T14:46:04.563642+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-03-12T14:46:04.587420+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "FAILED",
+            "reason": "Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+            "ts": "2026-03-12T14:46:04.701363+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 95,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-12T14:46:04.713328+00:00",
+    "error": "Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+    "termination_reason": null
+}

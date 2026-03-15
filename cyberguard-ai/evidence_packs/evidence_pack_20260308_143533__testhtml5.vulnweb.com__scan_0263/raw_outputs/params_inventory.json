@@ -1,0 +1,10 @@
+[
+  {
+    "name": "offset",
+    "occurrences": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com/ajax/popular?offset=0"
+    ],
+    "priority": "normal"
+  }
+]

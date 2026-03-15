@@ -1,0 +1,75 @@
+{
+    "current": "cyberguard-kali:v7",
+    "history": [
+        {
+            "version": "v1",
+            "image": "cyberguard-kali:v1",
+            "parent": null,
+            "installed_tools": [
+                "curl"
+            ],
+            "reason": "Install curl",
+            "timestamp": "2026-02-15T07:30:45.191427"
+        },
+        {
+            "version": "v2",
+            "image": "cyberguard-kali:v2",
+            "parent": "cyberguard-kali:v1",
+            "installed_tools": [
+                "curl"
+            ],
+            "reason": "Install curl",
+            "timestamp": "2026-02-15T07:30:49.803268"
+        },
+        {
+            "version": "v3",
+            "image": "cyberguard-kali:v3",
+            "parent": "cyberguard-kali:v2",
+            "installed_tools": [
+                "curl"
+            ],
+            "reason": "Install curl",
+            "timestamp": "2026-02-15T07:30:54.297476"
+        },
+        {
+            "version": "v4",
+            "image": "cyberguard-kali:v4",
+            "parent": "cyberguard-kali:v3",
+            "installed_tools": [
+                "curl"
+            ],
+            "reason": "Install curl",
+            "timestamp": "2026-02-15T07:31:00.338555"
+        },
+        {
+            "version": "v5",
+            "image": "cyberguard-kali:v5",
+            "parent": "cyberguard-kali:v4",
+            "installed_tools": [
+                "curl"
+            ],
+            "reason": "Install curl",
+            "timestamp": "2026-02-15T07:31:04.807540"
+        },
+        {
+            "version": "v6",
+            "image": "cyberguard-kali:v6",
+            "parent": "cyberguard-kali:v5",
+            "installed_tools": [
+                "curl"
+            ],
+            "reason": "Install curl",
+            "timestamp": "2026-02-15T07:31:09.418205"
+        },
+        {
+            "version": "v7",
+            "image": "cyberguard-kali:v7",
+            "parent": "cyberguard-kali:v6",
+            "installed_tools": [
+                "curl"
+            ],
+            "reason": "Install curl",
+            "timestamp": "2026-02-15T07:31:14.324350"
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "phase": 3,
+  "ran": false,
+  "reason": "TOOL_UNAVAILABLE",
+  "req_count": 0,
+  "elapsed_sec": 0,
+  "urls_added": 0,
+  "phase3_status": "skipped",
+  "degraded_capabilities": [
+    "headless_discovery"
+  ],
+  "warning_code": "HEADLESS_DISCOVERY_UNAVAILABLE"
+}

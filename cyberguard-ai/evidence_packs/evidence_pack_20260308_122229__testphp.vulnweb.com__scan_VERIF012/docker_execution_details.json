@@ -1,0 +1,82 @@
+[
+    {
+        "tool": "curl_security_headers",
+        "iteration": 1,
+        "stdout": "HTTP/1.1 200 OK\r\r\n\u001b[1mServer\u001b[0m: nginx/1.19.0\r\r\n\u001b[1mDate\u001b[0m: Sun, 08 Mar 2026 09:22:55 GMT\r\r\n\u001b[1mContent-Type\u001b[0m: text/html; charset=UTF-8\r\r\n\u001b[1mX-Powered-By\u001b[0m: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\r\r\n\u001b[1mAge\u001b[0m: 1\r\r\n\u001b[1mConnection\u001b[0m: keep-alive\r\r\n\r\r\n\n",
+        "command": "curl -I -L -k http://testphp.vulnweb.com",
+        "custom_filename": "rt1_security_headers.txt",
+        "phase": "RT1",
+        "task_id": "rt1_security_headers",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_robots",
+        "iteration": 1,
+        "stdout": "<html>\r\r\n<head><title>404 Not Found</title></head>\r\r\n<body>\r\r\n<center><h1>404 Not Found</h1></center>\r\r\n<hr><center>nginx/1.19.0</center>\r\r\n</body>\r\r\n</html>\r\r\n\n",
+        "command": "curl -s -L -k http://testphp.vulnweb.com/robots.txt",
+        "custom_filename": "rt1_robots_fetch.txt",
+        "phase": "RT1",
+        "task_id": "rt1_robots_fetch",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_sitemap",
+        "iteration": 1,
+        "stdout": "<html>\r\r\n<head><title>404 Not Found</title></head>\r\r\n<body>\r\r\n<center><h1>404 Not Found</h1></center>\r\r\n<hr><center>nginx/1.19.0</center>\r\r\n</body>\r\r\n</html>\r\r\n\n",
+        "command": "curl -s -L -k http://testphp.vulnweb.com/sitemap.xml",
+        "custom_filename": "rt1_sitemap_fetch.txt",
+        "phase": "RT1",
+        "task_id": "rt1_sitemap_fetch",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "nmap_scripts_safe",
+        "iteration": 1,
+        "stdout": "Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-08 09:22 +0000\r\nNmap scan report for testphp.vulnweb.com (44.228.249.3)\r\nHost is up (0.0013s latency).\r\n\r\nPORT    STATE    SERVICE\r\n80/tcp  open     http\r\n| http-headers: \r\n|   Server: nginx/1.19.0\r\n|   Date: Sun, 08 Mar 2026 09:22:59 GMT\r\n|   Content-Type: text/html; charset=UTF-8\r\n|   X-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\r\n|   Age: 1\r\n|   Connection: close\r\n|   \r\n|_  (Request type: HEAD)\r\n|_http-title: Home of Acunetix Art\r\n443/tcp filtered https\r\n\r\nNmap done: 1 IP address (1 host up) scanned in 3.19 seconds\r\n\n",
+        "command": "nmap --script=http-title,http-headers,ssl-cert -p 80,443 testphp.vulnweb.com",
+        "custom_filename": "rt1_nmap_safe.txt",
+        "phase": "RT1",
+        "task_id": "rt1_nmap_safe",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_options",
+        "iteration": 2,
+        "stdout": "HTTP/1.1 405 Not Allowed\r\r\n\u001b[1mServer\u001b[0m: nginx/1.19.0\r\r\n\u001b[1mDate\u001b[0m: Sun, 08 Mar 2026 09:23:02 GMT\r\r\n\u001b[1mContent-Type\u001b[0m: text/html\r\r\n\u001b[1mContent-Length\u001b[0m: 157\r\r\n\u001b[1mAge\u001b[0m: 0\r\r\n\u001b[1mConnection\u001b[0m: keep-alive\r\r\n\r\r\n\n",
+        "command": "curl -X OPTIONS -I -k http://testphp.vulnweb.com",
+        "custom_filename": "rt2_http_options.txt",
+        "phase": "RT2",
+        "task_id": "rt2_http_options",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_auth_check",
+        "iteration": 2,
+        "stdout": "HTTP/1.1 301 Moved Permanently\r\r\n\u001b[1mServer\u001b[0m: nginx/1.19.0\r\r\n\u001b[1mDate\u001b[0m: Sun, 08 Mar 2026 09:23:03 GMT\r\r\n\u001b[1mContent-Type\u001b[0m: text/html\r\r\n\u001b[1mContent-Length\u001b[0m: 169\r\r\n\u001b[1mLocation\u001b[0m: \u001b]8;;http://testphp.vulnweb.com/admin/\u001b\\http://testphp.vulnweb.com/admin/\r\r\n\u001b]8;;\u001b\\\u001b[1mAge\u001b[0m: 0\r\r\n\u001b[1mConnection\u001b[0m: keep-alive\r\r\n\r\r\n\n",
+        "command": "curl -I -k http://testphp.vulnweb.com/admin",
+        "custom_filename": "rt2_admin_head.txt",
+        "phase": "RT2",
+        "task_id": "rt2_admin_head",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_login_check",
+        "iteration": 2,
+        "stdout": "HTTP/1.1 404 Not Found\r\r\n\u001b[1mServer\u001b[0m: nginx/1.19.0\r\r\n\u001b[1mDate\u001b[0m: Sun, 08 Mar 2026 09:23:03 GMT\r\r\n\u001b[1mContent-Type\u001b[0m: text/html\r\r\n\u001b[1mContent-Length\u001b[0m: 153\r\r\n\u001b[1mAge\u001b[0m: 0\r\r\n\u001b[1mConnection\u001b[0m: keep-alive\r\r\n\r\r\n\n",
+        "command": "curl -I -k http://testphp.vulnweb.com/login",
+        "custom_filename": "rt2_login_head.txt",
+        "phase": "RT2",
+        "task_id": "rt2_login_head",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_home_body",
+        "iteration": 2,
+        "stdout": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\"\r\n\"http://www.w3.org/TR/html4/loose.dtd\">\r\n<html><!-- InstanceBegin template=\"/Templates/main_dynamic_template.dwt.php\" codeOutsideHTMLIsLocked=\"false\" -->\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-2\">\r\n\r\n<!-- InstanceBeginEditable name=\"document_title_rgn\" -->\r\n<title>Home of Acunetix Art</title>\r\n<!-- InstanceEndEditable -->\r\n<link rel=\"stylesheet\" href=\"style.css\" type=\"text/css\">\r\n<!-- InstanceBeginEditable name=\"headers_rgn\" -->\r\n<!-- here goes headers headers -->\r\n<!-- InstanceEndEditable -->\r\n<script language=\"JavaScript\" type=\"text/JavaScript\">\r\n<!--\r\nfunction MM_reloadPage(init) {  //reloads the window if Nav4 resized\r\n  if (init==true) with (navigator) {if ((appName==\"Netscape\")&&(parseInt(appVersion)==4)) {\r\n    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}\r\n  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();\r\n}\r\nMM_reloadPage(true);\r\n//-->\r\n</script>\r\n\r\n</head>\r\n<body> \r\n<div id=\"mainLayer\" style=\"position:absolute; width:700px; z-index:1\">\r\n<div id=\"masthead\"> \r\n  <h1 id=\"siteName\"><a href=\"https://www.acunetix.com/\"><img src=\"images/logo.gif\" width=\"306\" height=\"38\" border=\"0\" alt=\"Acunetix website security\"></a></h1>   \r\n  <h6 id=\"siteInfo\">TEST and Demonstration site for <a href=\"https://www.acunetix.com/vulnerability-scanner/\">Acunetix Web Vulnerability Scanner</a></h6>\r\n  <div id=\"globalNav\"> \r\n      \t<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><tr>\r\n\t<td align=\"left\">\r\n\t\t<a href=\"index.php\">home</a> | <a href=\"categories.php\">categories</a> | <a href=\"artists.php\">artists\r\n\t\t</a> | <a href=\"disclaimer.php\">disclaimer</a> | <a href=\"cart.php\">your cart</a> | \r\n\t\t<a href=\"guestbook.php\">guestbook</a> | \r\n\t\t<a href=\"AJAX/index.php\">AJAX Demo</a>\r\n\t</td>\r\n\t<td align=\"right\">\r\n\t\t</td>\r\n\t</tr></table>\r\n  </div> \r\n</div> \r\n<!-- end masthead --> \r\n\r\n<!-- begin content -->\r\n<!-- InstanceBeginEditable name=\"content_rgn\" -->\r\n<div id=\"content\">\r\n\t<h2 id=\"pageName\">welcome to our page</h2>\r\n\t  <div class=\"story\">\r\n\t\t<h3>Test site for Acunetix WVS.</h3>\r\n\t  </div>\r\n</div>\r\n<!-- InstanceEndEditable -->\r\n<!--end content -->\r\n\r\n<div id=\"navBar\"> \r\n  <div id=\"search\"> \r\n    <form action=\"search.php?test=query\" method=\"post\"> \r\n      <label>search art</label> \r\n      <input name=\"searchFor\" type=\"text\" size=\"10\"> \r\n      <input name=\"goButton\" type=\"submit\" value=\"go\"> \r\n    </form> \r\n  </div> \r\n  <div id=\"sectionLinks\"> \r\n    <ul> \r\n      <li><a href=\"categories.php\">Browse categories</a></li> \r\n      <li><a href=\"artists.php\">Browse artists</a></li> \r\n      <li><a href=\"cart.php\">Your cart</a></li> \r\n      <li><a href=\"login.php\">Signup</a></li>\r\n\t  <li><a href=\"userinfo.php\">Your profile</a></li>\r\n\t  <li><a href=\"guestbook.php\">Our guestbook</a></li>\r\n\t\t<li><a href=\"AJAX/index.php\">AJAX Demo</a></li>\r\n\t  </li> \r\n    </ul> \r\n  </div> \r\n  <div class=\"relatedLinks\"> \r\n    <h3>Links</h3> \r\n    <ul> \r\n      <li><a href=\"http://www.acunetix.com\">Security art</a></li> \r\n\t  <li><a href=\"https://www.acunetix.com/vulnerability-scanner/php-security-scanner/\">PHP scanner</a></li>\r\n\t  <li><a href=\"https://www.acunetix.com/blog/articles/prevent-sql-injection-vulnerabilities-in-php-applications/\">PHP vuln help</a></li>\r\n\t  <li><a href=\"http://www.eclectasy.com/Fractal-Explorer/index.html\">Fractal Explorer</a></li> \r\n    </ul> \r\n  </div> \r\n  <div id=\"advert\"> \r\n    <p>\r\n      <object classid=\"clsid:D27CDB6E-AE6D-11cf-96B8-444553540000\" codebase=\"http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0\" width=\"107\" height=\"66\">\r\n        <param name=\"movie\" value=\"Flash/add.swf\">\r\n        <param name=quality value=high>\r\n        <embed src=\"Flash/add.swf\" quality=high pluginspage=\"http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash\" type=\"application/x-shockwave-flash\" width=\"107\" height=\"66\"></embed>\r\n      </object>\r\n    </p>\r\n  </div> \r\n</div> \r\n\r\n<!--end navbar --> \r\n<div id=\"siteInfo\">  <a href=\"http://www.acunetix.com\">About Us</a> | <a href=\"privacy.php\">Privacy Policy</a> | <a href=\"mailto:wvs@acunetix.com\">Contact Us</a> | <a href=\"/Mod_Rewrite_Shop/\">Shop</a> | <a href=\"/hpp/\">HTTP Parameter Pollution</a> | &copy;2019\r\n  Acunetix Ltd \r\n</div> \r\n    \r\n    \r\n<br> \r\n<div style=\"background-color:lightgray;width:100%;text-align:center;font-size:12px;padding:1px\">\r\n<p style=\"padding-left:5%;padding-right:5%\"><b>Warning</b>: This is not a real shop. This is an example PHP application, which is intentionally vulnerable to web attacks. It is intended to help you test Acunetix. It also helps you understand how developer errors and bad configuration may let someone break into your website. You can use it to test other tools and your manual hacking skills as well. Tip: Look for potential SQL Injections, Cross-site Scripting (XSS), and Cross-site Request Forgery (CSRF), and more.</p>\r\n</div>\r\n</div>\r\n</body>\r\n<!-- InstanceEnd --></html>\r\n\n",
+        "command": "curl -s -L -k http://testphp.vulnweb.com/",
+        "custom_filename": "rt2_home_html.txt",
+        "phase": "RT2",
+        "task_id": "rt2_home_html",
+        "execution_mode": "docker_v5"
+    }
+]

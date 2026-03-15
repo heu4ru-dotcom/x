@@ -1,0 +1,126 @@
+{
+    "target": "testphp.vulnweb.com",
+    "iteration": 3,
+    "timestamp": "2026-02-24T20:33:31.502990",
+    "files": [
+        {
+            "name": "rt3_sqlmap_0.txt",
+            "path": "raw_outputs/rt3_sqlmap_0.txt",
+            "tool": "sqlmap",
+            "bytes": 10812,
+            "sha256": "fcf941460fa9bce0b532c0735c331e4e5b246df29b2f503f0b7aa154603b19f5",
+            "execution_ref": "sqlmap_0"
+        },
+        {
+            "name": "rt3_sqlmap_1.txt",
+            "path": "raw_outputs/rt3_sqlmap_1.txt",
+            "tool": "sqlmap",
+            "bytes": 2931,
+            "sha256": "a21f180d8150c4bed347721a337caaa39aadc777adfedff5d30dfb631f4d5e2c",
+            "execution_ref": "sqlmap_1"
+        },
+        {
+            "name": "rt3_sqlmap_2.txt",
+            "path": "raw_outputs/rt3_sqlmap_2.txt",
+            "tool": "sqlmap",
+            "bytes": 3222,
+            "sha256": "a25515a20c2bf4dddb784a426f1e5fb87c6c8c5b7ee5046afc2516e6d3925d05",
+            "execution_ref": "sqlmap_2"
+        },
+        {
+            "name": "rt3_sqlmap_3.txt",
+            "path": "raw_outputs/rt3_sqlmap_3.txt",
+            "tool": "sqlmap",
+            "bytes": 22004,
+            "sha256": "28a969233590e74de8e8b2048e5f4e9d11038119d6eb92602a737e42ccae7e10",
+            "execution_ref": "sqlmap_3"
+        },
+        {
+            "name": "rt3_sqlmap_4.txt",
+            "path": "raw_outputs/rt3_sqlmap_4.txt",
+            "tool": "sqlmap",
+            "bytes": 3321,
+            "sha256": "3126f0887ab77f4803607029cf63d2581f85b8a3a6b41abfa9a71c6ff8840893",
+            "execution_ref": "sqlmap_4"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 770,
+            "sha256": "445608623907960c11b7edd36eef58e30ce6a052a3ebaae79f15dd995ebe0c46",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 30353,
+            "sha256": "21d67fd95364426ae3798ad5664b2b7b3b8aa04ea358bad62f05e570359b6f9a",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "sqlmap_0",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testphp.vulnweb.com/search.php?test=query\" --data=\"searchFor=test\" --batch --random-agent --level=2 --risk=1 --forms",
+            "phase": "RT3",
+            "timestamp": "2026-02-24T20:33:31.511569",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_0.txt"
+            ]
+        },
+        {
+            "id": "sqlmap_1",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testphp.vulnweb.com/search.php?test=query\" --data=\"goButton=test\" --batch --random-agent --level=2 --risk=1 --forms",
+            "phase": "RT3",
+            "timestamp": "2026-02-24T20:33:31.519665",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_1.txt"
+            ]
+        },
+        {
+            "id": "sqlmap_2",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testphp.vulnweb.com/guestbook.php\" --data=\"name=test\" --batch --random-agent --level=2 --risk=1 --forms",
+            "phase": "RT3",
+            "timestamp": "2026-02-24T20:33:31.527912",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_2.txt"
+            ]
+        },
+        {
+            "id": "sqlmap_3",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testphp.vulnweb.com/guestbook.php\" --data=\"submit=test\" --batch --random-agent --level=2 --risk=1 --forms",
+            "phase": "RT3",
+            "timestamp": "2026-02-24T20:33:31.536000",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_3.txt"
+            ]
+        },
+        {
+            "id": "sqlmap_4",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testphp.vulnweb.com/userinfo.php\" --data=\"uname=test\" --batch --random-agent --level=2 --risk=1 --forms",
+            "phase": "RT3",
+            "timestamp": "2026-02-24T20:33:31.544111",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_4.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

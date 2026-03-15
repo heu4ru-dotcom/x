@@ -1,0 +1,55 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-08 12:10 +0000
+Nmap scan report for google.com (142.250.75.206)
+Host is up (0.017s latency).
+
+PORT    STATE SERVICE
+80/tcp  open  http
+|_http-title: Did not follow redirect to http://www.google.com/
+| http-headers: 
+|   Location: http://www.google.com/
+|   Content-Type: text/html; charset=UTF-8
+|   Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-Wv05dAbgz19iaX2_fu5mxA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+|   Reporting-Endpoints: default="//www.google.com/httpservice/retry/jserror?ei=k0etacq-OYLJkPIP-rjowQM&cad=crash&error=Page%20Crash&jsel=1&bver=2392&dpf=C2nS9SHKDSnvDxOQ1ObCy6Wtp16EYlR8WrMrGMkTKb0"
+|   Date: Sun, 08 Mar 2026 09:55:31 GMT
+|   Expires: Tue, 07 Apr 2026 09:55:31 GMT
+|   Cache-Control: public, max-age=2592000
+|   Server: gws
+|   Content-Length: 219
+|   X-XSS-Protection: 0
+|   X-Frame-Options: SAMEORIGIN
+|   Age: 8109
+|   Connection: close
+|   
+|_  (Request type: GET)
+443/tcp open  https
+| ssl-cert: Subject: commonName=*.google.com
+| Subject Alternative Name: DNS:*.google.com, DNS:*.appengine.google.com, DNS:*.bdn.dev, DNS:*.origin-test.bdn.dev, DNS:*.cloud.google.com, DNS:*.crowdsource.google.com, DNS:*.datacompute.google.com, DNS:*.google.ca, DNS:*.google.cl, DNS:*.google.co.in, DNS:*.google.co.jp, DNS:*.google.co.uk, DNS:*.google.com.ar, DNS:*.google.com.au, DNS:*.google.com.br, DNS:*.google.com.co, DNS:*.google.com.mx, DNS:*.google.com.tr, DNS:*.google.com.vn, DNS:*.google.de, DNS:*.google.es, DNS:*.google.fr, DNS:*.google.hu, DNS:*.google.it, DNS:*.google.nl, DNS:*.google.pl, DNS:*.google.pt, DNS:*.googleapis.cn, DNS:*.gstatic.cn, DNS:*.gstatic-cn.com, DNS:googlecnapps.cn, DNS:*.googlecnapps.cn, DNS:googleapps-cn.com, DNS:*.googleapps-cn.com, DNS:gkecnapps.cn, DNS:*.gkecnapps.cn, DNS:googledownloads.cn, DNS:*.googledownloads.cn, DNS:recaptcha.net.cn, DNS:*.recaptcha.net.cn, DNS:recaptcha-cn.net, DNS:*.recaptcha-cn.net, DNS:widevine.cn, DNS:*.widevine.cn, DNS:ampproject.org.cn, DNS:*.ampproject.org.cn, DNS:ampproject.net.cn, DNS:*.ampproject.net.cn, DNS:google-analytics-cn.com, DNS:*.google-analytics-cn.com, DNS:googleadservices-cn.com, DNS:*.googleadservices-cn.com, DNS:googlevads-cn.com, DNS:*.googlevads-cn.com, DNS:googleapis-cn.com, DNS:*.googleapis-cn.com, DNS:googleoptimize-cn.com, DNS:*.googleoptimize-cn.com, DNS:doubleclick-cn.net, DNS:*.doubleclick-cn.net, DNS:*.fls.doubleclick-cn.net, DNS:*.g.doubleclick-cn.net, DNS:doubleclick.cn, DNS:*.doubleclick.cn, DNS:*.fls.doubleclick.cn, DNS:*.g.doubleclick.cn, DNS:dartsearch-cn.net, DNS:*.dartsearch-cn.net, DNS:googletraveladservices-cn.com, DNS:*.googletraveladservices-cn.com, DNS:googletagservices-cn.com, DNS:*.googletagservices-cn.com, DNS:googletagmanager-cn.com, DNS:*.googletagmanager-cn.com, DNS:googlesyndication-cn.com, DNS:*.googlesyndication-cn.com, DNS:*.safeframe.googlesyndication-cn.com, DNS:app-measurement-cn.com, DNS:*.app-measurement-cn.com, DNS:gvt1-cn.com, DNS:*.gvt1-cn.com, DNS:gvt2-cn.com, DNS:*.gvt2-cn.com, DNS:2mdn-cn.net, DNS:*.2mdn-cn.net, DNS:googleflights-cn.net, DNS:*.googleflights-cn.net, DNS:admob-cn.com, DNS:*.admob-cn.com, DNS:*.gemini.cloud.google.com, DNS:googlesandbox-cn.com, DNS:*.googlesandbox-cn.com, DNS:*.safenup.googlesandbox-cn.com, DNS:*.gstatic.com, DNS:*.metric.gstatic.com, DNS:*.gvt1.com, DNS:*.gcpcdn.gvt1.com, DNS:*.gvt2.com, DNS:*.gcp.gvt2.com, DNS:*.url.google.com, DNS:*.youtube-nocookie.com, DNS:*.ytimg.com, DNS:ai.android, DNS:android.com, DNS:*.android.com, DNS:*.flash.android.com, DNS:g.cn, DNS:*.g.cn, DNS:g.co, DNS:*.g.co, DNS:goo.gl, DNS:www.goo.gl, DNS:google-analytics.com, DNS:*.google-analytics.com, DNS:google.com, DNS:googlecommerce.com, DNS:*.googlecommerce.com, DNS:ggpht.cn, DNS:*.ggpht.cn, DNS:urchin.com, DNS:*.urchin.com, DNS:youtu.be, DNS:youtube.com, DNS:*.youtube.com, DNS:music.youtube.com, DNS:*.music.youtube.com, DNS:youtubeeducation.com, DNS:*.youtubeeducation.com, DNS:youtubekids.com, DNS:*.youtubekids.com, DNS:yt.be, DNS:*.yt.be, DNS:android.clients.google.com, DNS:*.android.google.cn, DNS:*.chrome.google.cn, DNS:*.developers.google.cn, DNS:*.aistudio.google.com
+| Issuer: commonName=WR2/organizationName=Google Trust Services/countryName=US
+| Public Key type: ec
+| Public Key bits: 256
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-02-02T08:36:38
+| Not valid after:  2026-04-27T08:36:37
+| MD5:     7a7b ee9a 7bf9 31d3 5cb2 7dfd 6b0d 4325
+| SHA-1:   7234 3ccb 18c1 2b09 8c14 7c8a 5ef9 368e aca5 39bf
+|_SHA-256: b3d4 2715 9907 1168 022e 99b1 a249 72aa 3c7a b5aa e0e1 f2bf 0b6d 81f2 f681 3e09
+| http-headers: 
+|   Location: https://www.google.com/
+|   Content-Type: text/html; charset=UTF-8
+|   Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-jf3UR0Y9RTQ28ZhC80gn8A' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+|   Reporting-Endpoints: default="//www.google.com/httpservice/retry/jserror?ei=QWetaeTcOIiqi-gPqrXNyQY&cad=crash&error=Page%20Crash&jsel=1&bver=2392&dpf=h8oWrA8rA0kTXHt1KD9-OVBoeMxRWIgbc2Hjkt3Xd9c"
+|   Date: Sun, 08 Mar 2026 12:10:41 GMT
+|   Expires: Tue, 07 Apr 2026 12:10:41 GMT
+|   Cache-Control: public, max-age=2592000
+|   Server: gws
+|   Content-Length: 220
+|   X-XSS-Protection: 0
+|   X-Frame-Options: SAMEORIGIN
+|   Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+|   Connection: close
+|   
+|_  (Request type: GET)
+|_http-title: Did not follow redirect to https://www.google.com/
+
+Nmap done: 1 IP address (1 host up) scanned in 2.66 seconds
+

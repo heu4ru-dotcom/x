@@ -1,0 +1,5 @@
+{
+    "single_scan_mode": true,
+    "max_concurrent_scans": 5,
+    "maintenance_mode": false
+}

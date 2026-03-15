@@ -1,0 +1,23 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: Validator Rejected Findings (Zero-Hallucination Violation)",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "31b5264c56ca9904b16160d5d76ac946fa4cad8e933ba0f3b3ad6faebd52d688",
+    "contract_version": "cg.contract.scan.v1",
+    "exit_code": 4,
+    "failure_reason": "Validator Rejected Findings (Zero-Hallucination Violation)",
+    "findings_count": 0,
+    "manifest_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_180048\\raw_outputs\\manifest_it3.json",
+    "manifest_path_rel": "raw_outputs\\manifest_it3.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_180048",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260224_180048",
+    "status": "failed",
+    "target": "http://testphp.vulnweb.com",
+    "termination_reason": null,
+    "timestamp": "2026-02-24T15:35:37.271056Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "warnings": [],
+    "zip_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_180048.zip"
+}

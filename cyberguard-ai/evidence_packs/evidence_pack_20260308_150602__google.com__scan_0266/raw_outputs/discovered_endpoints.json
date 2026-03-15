@@ -1,0 +1,3000 @@
+[
+  {
+    "path": "/",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;utm_campaign",
+      "amp;utm_medium",
+      "gws_rd",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML",
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 7,
+    "sources": [
+      "robots.txt",
+      "robots.txt",
+      "robots.txt",
+      "robots.txt",
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/_/IdentityPoliciesUi/manifest.json",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/about/careers/applications/candidate-prep",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/about/careers/applications/connect-with-a-googler",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/about/careers/applications/jobs/results",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/accounts/ClientAuth",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/accounts/o8/id",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/advanced_search",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;authuser",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com"
+    ]
+  },
+  {
+    "path": "/alerts/$",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/alerts/remove",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/analytics/partners/comments",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/analytics/portal",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/bkshp",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/books",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 4,
+    "sources": [
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/books/about",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/books/content",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "*zoom"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/citations",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "view_op"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 3,
+    "sources": [
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/compressiontest",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/doodles",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_JS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com"
+    ]
+  },
+  {
+    "path": "/edu/cs4hs",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/evaluation",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/favicon.png",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/forms/perks",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/gallery",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/groups",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/hotelfinder/rpc",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/imgres",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/imode",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/index.html",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/intl/ar/about.html",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com"
+    ]
+  },
+  {
+    "path": "/intl/ar/ads",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com"
+    ]
+  },
+  {
+    "path": "/intl/ar/policies/privacy",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral&utm_source=about.google",
+      "https://google.com"
+    ]
+  },
+  {
+    "path": "/intl/ar/policies/terms",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral&utm_source=about.google",
+      "https://google.com"
+    ]
+  },
+  {
+    "path": "/jsky",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/jsky/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/labs/popgadget/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/landing/now/ontap",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/local/cars",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/local/dining",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/local/tab",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/localservices",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/lochp",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/m",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/m/finance",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/maphp",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "entry"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 5,
+    "sources": [
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt",
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/@",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/_",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/about",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/api/js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/api/place/js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/api/streetview",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/contrib",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/d",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/dir",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/place",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/preview",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/reserve/api",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/reserve/bookings",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/reserve/manage",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/reserve/partner-dashboard",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/reserve/partners",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/reserve/receipt",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/reserve/terms",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/maps/vt",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/movies",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/musics",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/patents/pdf",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/patents/related",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/pda/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/phone/compare",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/preferences",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral&utm_source=about.google"
+    ]
+  },
+  {
+    "path": "/privacy",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/privacy/archive",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/privacy/frameworks",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/product_",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/products",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/reviews/polls",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/reviews/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/s",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/s2/oz",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/s2/photos",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/s2/search/social",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/s2/static",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/scholar",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/sdch",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "*tbm"
+    ],
+    "origins": [
+      "EVIDENCE_HTML",
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 2,
+    "sources": [
+      "robots.txt",
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/search/about",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/search/howsearchworks",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "fg"
+    ],
+    "origins": [
+      "EVIDENCE_ROBOTS",
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 2,
+    "sources": [
+      "robots.txt",
+      "katana"
+    ]
+  },
+  {
+    "path": "/setprefs",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/shopping",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/shopping/deals",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/shopping/product",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/shopping/ratings/account/metrics",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/shopping/reviewer",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/shopping/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/storepicker",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/support/forum/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/tbproxy",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/technologies/cookies",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/technologies/location-data",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/technologies/partner-sites",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/technologies/product-privacy",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/technologies/retention",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/terms",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/terms/archive",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw0qW3rO_BQEXqnhQnPOjvIy&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8qwCCAQ&q=https%3A%2F%2Fpolicies.google.com%2Fterms%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/terms/generative-ai/use-policy",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw0qW3rO_BQEXqnhQnPOjvIy&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8qwCCAQ&q=https%3A%2F%2Fpolicies.google.com%2Fterms%3Fhl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/transit",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/travel/clk",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/travel/flights/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/travel/hotels/*/stories",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/travel/hotels/stories",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/travel/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/travel/story",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/trends",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/trends/embed.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/trends/fetchComponent",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/u",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/uds",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/urchin_test",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/url",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;fg",
+      "amp;opi",
+      "amp;sa",
+      "amp;usg",
+      "amp;ved",
+      "hl",
+      "q"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 3,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+      "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ"
+    ]
+  },
+  {
+    "path": "/uviewer",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/wapsearch",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/webhp",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "tab"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ"
+    ]
+  },
+  {
+    "path": "/websearch",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/106230",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/10909618",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/11216447",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/11459602",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/12003459",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/12412910",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/134479",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/13572013",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/13650142",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/13652412",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/14177408",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/14184960",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/14202892",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/14260811",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/14276978",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/14516623",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/14901683",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/15662709",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/15710678",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16011537",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16091809",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16277459",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16329036",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16379181",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16382425",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16420827",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16421135",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16490185",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16575119",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16577498",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16599167",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16743629",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16833721",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16859283",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/16929328",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/1710607",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/175288",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/179386",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/181196",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/185515",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/2539428",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/2819496",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/2917834",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/3284611",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/3333234",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/4628134",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/464",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/4815696",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/510",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/54068",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/6096136",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/6139018",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/7554088",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/7674111",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/7682439",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/9208897",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/9217379",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/9503395",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/9507369",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/9789430",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/answer/9879130",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/topic/9255577",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/websearch/topic/9255578",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;ref_topic",
+      "hl"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ]
+  },
+  {
+    "path": "/wml",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/wml/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/xhtml",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/xhtml/search",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  },
+  {
+    "path": "/xml",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://google.com/robots.txt"
+    ]
+  }
+]

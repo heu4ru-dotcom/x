@@ -1,0 +1,32 @@
+{
+    "pack_id": "evidence_pack_20260310_173626__testhtml5.vulnweb.com__scan_step2_ve",
+    "scan_id": "step2_ve",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT1",
+    "rt_label": "Base Recon",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-10T14:36:27.874749+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-10T14:36:35.707131+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-10T14:36:35.709775+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 30,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-10T14:36:57.554652+00:00",
+    "error": "'EvidenceCollector' object has no attribute 'collected_raw'",
+    "termination_reason": null
+}

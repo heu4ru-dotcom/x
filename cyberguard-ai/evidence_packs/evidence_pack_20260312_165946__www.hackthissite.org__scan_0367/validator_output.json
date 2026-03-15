@@ -1,0 +1,85 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-12T17:47:27.609408",
+    "target": "https://www.hackthissite.org/",
+    "input_summary": {
+        "count": 4,
+        "sources": [
+            "security_headers_analyzer"
+        ],
+        "file_refs": [
+            "raw_outputs/curl_security_headers_raw_itRT1.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 1,
+        "validated_fail": 3,
+        "integrity_fail_ratio": 0.75,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 3,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 0,
+        "metadata_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [
+            {
+                "id": "C-0",
+                "snippet": "HTTP/2 200\ndate: Thu, 12 Mar 2026 14:44:47 GMT\nset-cookie: HackThisSite=5g03srt97fgb2hmun7mi8h5ud3; expires=Fri, 13-Mar-2026 14:44:47 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-1",
+                "snippet": "HTTP/2 200\ndate: Thu, 12 Mar 2026 14:44:47 GMT\nset-cookie: HackThisSite=5g03srt97fgb2hmun7mi8h5ud3; expires=Fri, 13-Mar-2026 14:44:47 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-2",
+                "snippet": "HTTP/2 200\ndate: Thu, 12 Mar 2026 14:44:47 GMT\nset-cookie: HackThisSite=5g03srt97fgb2hmun7mi8h5ud3; expires=Fri, 13-Mar-2026 14:44:47 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            }
+        ],
+        "mojibake": [],
+        "c9_evidence_gate": [],
+        "metadata_validation": [
+            {
+                "id": "unknown",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            },
+            {
+                "id": "unknown",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            },
+            {
+                "id": "unknown",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            },
+            {
+                "id": "unknown",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            }
+        ]
+    }
+}

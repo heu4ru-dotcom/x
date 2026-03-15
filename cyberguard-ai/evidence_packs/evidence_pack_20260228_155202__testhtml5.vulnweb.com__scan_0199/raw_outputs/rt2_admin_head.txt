@@ -1,0 +1,9 @@
+HTTP/1.1 308 PERMANENT REDIRECT
+[1mServer[0m: nginx/1.19.0
+[1mDate[0m: Sat, 28 Feb 2026 13:02:24 GMT
+[1mContent-Type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 253
+[1mConnection[0m: keep-alive
+[1mLocation[0m: ]8;;http://localhost/admin/\http://localhost/admin/
+]8;;\
+

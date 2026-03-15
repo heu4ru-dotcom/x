@@ -1,0 +1,94 @@
+{
+    "validator_version": "4.3-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-24T20:00:32.241288",
+    "target": "http://testphp.vulnweb.com",
+    "input_summary": {
+        "count": 14,
+        "sources": [
+            "unknown"
+        ],
+        "file_refs": []
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 12,
+        "validated_fail": 2,
+        "integrity_fail_ratio": 0.14285714285714285,
+        "hallucination_violations_count": 14,
+        "evidence_mismatches_count": 2,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [
+            {
+                "id": "C-5",
+                "snippet": "[16:58:34] [CRITICAL] considerable lagging has been detected in connection response(s). Please use as high value for option '--time-sec' as possible (e.g. 10 or more)",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-11",
+                "snippet": "[16:58:34] [CRITICAL] considerable lagging has been detected in connection response(s). Please use as high value for option '--time-sec' as possible (e.g. 10 or more)",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            }
+        ],
+        "mojibake": []
+    }
+}

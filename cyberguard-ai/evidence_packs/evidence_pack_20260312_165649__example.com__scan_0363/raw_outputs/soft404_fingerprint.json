@@ -1,0 +1,34 @@
+{
+  "status": 404,
+  "content_length_range": [
+    475,
+    580
+  ],
+  "markers": [],
+  "samples": [
+    {
+      "url": "https://example.com/cg_probe_xk7q2m_404_a",
+      "status": 404,
+      "length": 528,
+      "hash": "3e32765e8ead4f89ef05c11dabf3f001",
+      "title": "Example Domain",
+      "markers": []
+    },
+    {
+      "url": "https://example.com/cg_probe_j9h3fn_404_b",
+      "status": 404,
+      "length": 528,
+      "hash": "3e32765e8ead4f89ef05c11dabf3f001",
+      "title": "Example Domain",
+      "markers": []
+    },
+    {
+      "url": "https://example.com/cg_probe_p2w8rv_404_c",
+      "status": 404,
+      "length": 528,
+      "hash": "3e32765e8ead4f89ef05c11dabf3f001",
+      "title": "Example Domain",
+      "markers": []
+    }
+  ]
+}

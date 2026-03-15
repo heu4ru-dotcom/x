@@ -1,0 +1,240 @@
+{
+    "claims": [
+        {
+            "title": "Missing X-Frame-Options Header",
+            "type": "Missing X-Frame-Options Header",
+            "severity": "Low",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 19
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 19
+                    }
+                }
+            ],
+            "reproduction_steps": "Run: curl -sI {target} | grep -i x-frame-options",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/2 200\ndate: Sat, 14 Mar 2026 06:12:32 GMT\nset-cookie: HackThisSite=ibkj7l4p12d2m1jhbtlqu3k0p5; expires=Sun, 15-Mar-2026 06:12:32 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 19
+                }
+            },
+            "verbatim_quote": "HTTP/2 200\ndate: Sat, 14 Mar 2026 06:12:32 GMT\nset-cookie: HackThisSite=ibkj7l4p12d2m1jhbtlqu3k0p5; expires=Sun, 15-Mar-2026 06:12:32 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Prevents clickjacking by controlling whether the page can be embedded in frames."
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "type": "Missing X-Content-Type-Options Header",
+            "severity": "Low",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 19
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 19
+                    }
+                }
+            ],
+            "reproduction_steps": "Run: curl -sI {target} | grep -i x-content-type-options",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/2 200\ndate: Sat, 14 Mar 2026 06:12:32 GMT\nset-cookie: HackThisSite=ibkj7l4p12d2m1jhbtlqu3k0p5; expires=Sun, 15-Mar-2026 06:12:32 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 19
+                }
+            },
+            "verbatim_quote": "HTTP/2 200\ndate: Sat, 14 Mar 2026 06:12:32 GMT\nset-cookie: HackThisSite=ibkj7l4p12d2m1jhbtlqu3k0p5; expires=Sun, 15-Mar-2026 06:12:32 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Prevents MIME-type sniffing attacks. Should be set to 'nosniff'."
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "type": "Missing Permissions-Policy Header",
+            "severity": "Low",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 19
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 19
+                    }
+                }
+            ],
+            "reproduction_steps": "Run: curl -sI {target} | grep -i permissions-policy",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/2 200\ndate: Sat, 14 Mar 2026 06:12:32 GMT\nset-cookie: HackThisSite=ibkj7l4p12d2m1jhbtlqu3k0p5; expires=Sun, 15-Mar-2026 06:12:32 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 19
+                }
+            },
+            "verbatim_quote": "HTTP/2 200\ndate: Sat, 14 Mar 2026 06:12:32 GMT\nset-cookie: HackThisSite=ibkj7l4p12d2m1jhbtlqu3k0p5; expires=Sun, 15-Mar-2026 06:12:32 GMT; path=/\nexpires: Thu, 19 Nov 1981 08:52:00 GMT\ncache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0\npragma: no-cache\nonion-location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/\ncontent-type: text/html\ncontent-language: en\nserver: HackThisSite\naccess-control-allow-origin: *\ncontent-security-policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce\nreferrer-policy: origin-when-cross-origin\nx-xss-protection: 0\nfeature-policy: fullscreen *\npublic-key-pins-report-only: pin-sha256=\"YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=\"; pin-sha256=\"Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys=\"; max-age=2592000; includeSubDomains; report-uri=\"https://hackthissite.report-uri.com/r/d/hpkp/reportOnly\"\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nreport-to: {\"group\":\"default\",\"max_age\":31536000,\"endpoints\":[{\"url\":\"https://hackthissite.report-uri.com/a/d/g\"}],\"include_subdomains\":true}\nnel: {\"report_to\":\"default\",\"max_age\":31536000,\"include_subdomains\":true,\"success_fraction\":0.0,\"failure_fraction\":0.1}",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Controls which browser features the page can use (camera, microphone, geolocation, etc.)."
+        },
+        {
+            "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "type": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "severity": "Medium",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 11,
+                        "line_end": 11
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 11,
+                        "line_end": 11
+                    }
+                }
+            ],
+            "reproduction_steps": "1. Send HTTP request to the target website\n2. Examine response headers\n3. Verify Access-Control-Allow-Origin header is set to '*'\n4. Confirm that CORS policy allows requests from any origin",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "access-control-allow-origin: *",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 11,
+                    "line_end": 11
+                }
+            },
+            "verbatim_quote": "access-control-allow-origin: *",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Restrict CORS to specific trusted origins instead of allowing all origins with '*'."
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "claims": [
+        {
+            "id": "F1",
+            "title": "Vuln",
+            "evidence_snippet": "Some text",
+            "status": "confirmed"
+        }
+    ]
+}

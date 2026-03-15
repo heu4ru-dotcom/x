@@ -1,0 +1,35 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-08T14:42:51.914196",
+    "target": "http://testhtml5.vulnweb.com/",
+    "input_summary": {
+        "count": 1,
+        "sources": [
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=67121772c8710fc0b63b9f59b08faadebdc2c12f5d9c4fec8dfc21fb1a156599"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 1,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 1,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "12-12",
+                "reason": "Token '12-12' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": []
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "target": "google.com",
+    "scan_id": "0221",
+    "iteration": 2,
+    "timestamp": "2026-03-03T14:52:40.917057",
+    "files": [
+        {
+            "name": "rt2_http_options.txt",
+            "path": "raw_outputs/rt2_http_options.txt",
+            "tool": "curl_options",
+            "bytes": 257,
+            "sha256": "195829c76838df880e92350a27b9330c076f57ca3d9187577fd4502a8e4fcf41",
+            "execution_ref": "rt2_http_options"
+        },
+        {
+            "name": "rt2_admin_head.txt",
+            "path": "raw_outputs/rt2_admin_head.txt",
+            "tool": "curl_auth_check",
+            "bytes": 185,
+            "sha256": "7f992bb8b5dfe4b0330c3482735d8d5e819615d5bb4ffec755b1fc0e1bcbdc37",
+            "execution_ref": "rt2_admin_head"
+        },
+        {
+            "name": "rt2_login_head.txt",
+            "path": "raw_outputs/rt2_login_head.txt",
+            "tool": "curl_login_check",
+            "bytes": 185,
+            "sha256": "d3a61ee60060755a43f73ae7c613f1e6b9664e0922da678947ea691a8eff5f66",
+            "execution_ref": "rt2_login_head"
+        },
+        {
+            "name": "rt2_home_html.txt",
+            "path": "raw_outputs/rt2_home_html.txt",
+            "tool": "curl_home_body",
+            "bytes": 18082,
+            "sha256": "e59b47abcad0948fd0a1fe3560197cde0f9752c1cfb1dc2c54cab3aa17213802",
+            "execution_ref": "rt2_home_html"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 5022,
+            "sha256": "e501d20e41c7d265c3fe5dc51253edfdbdf546be4f6c7011c553fe6d54aa0431",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 46022,
+            "sha256": "ccd1653e2b9e817eee6dc200156cb9258ffa6c955888dc0a75dc47a626043d24",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt2_http_options",
+            "tool": "curl_options",
+            "command": "curl -X OPTIONS -I -k https://google.com",
+            "phase": "RT2",
+            "timestamp": "2026-03-03T14:52:40.923081",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt2_http_options.txt"
+            ]
+        },
+        {
+            "id": "rt2_admin_head",
+            "tool": "curl_auth_check",
+            "command": "curl -I -k https://google.com/admin",
+            "phase": "RT2",
+            "timestamp": "2026-03-03T14:52:40.928503",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt2_admin_head.txt"
+            ]
+        },
+        {
+            "id": "rt2_login_head",
+            "tool": "curl_login_check",
+            "command": "curl -I -k https://google.com/login",
+            "phase": "RT2",
+            "timestamp": "2026-03-03T14:52:40.932028",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt2_login_head.txt"
+            ]
+        },
+        {
+            "id": "rt2_home_html",
+            "tool": "curl_home_body",
+            "command": "curl -s -L -k https://google.com/",
+            "phase": "RT2",
+            "timestamp": "2026-03-03T14:52:41.117196",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt2_home_html.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

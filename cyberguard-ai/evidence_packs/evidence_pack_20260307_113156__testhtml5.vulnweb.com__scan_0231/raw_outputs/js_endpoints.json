@@ -1,0 +1,18 @@
+[
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/popular?offset=",
+    "source": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/latest?offset=",
+    "source": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/archive",
+    "source": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/forgotpw",
+    "source": "http://testhtml5.vulnweb.com/static/app/post.js"
+  }
+]

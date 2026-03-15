@@ -1,0 +1,9 @@
+{
+  "phase": 3,
+  "ran": true,
+  "reason": "PHASE_TIME_EXCEEDED",
+  "req_count": 0,
+  "elapsed_sec": 181.63,
+  "urls_added": 1,
+  "engine": "katana"
+}

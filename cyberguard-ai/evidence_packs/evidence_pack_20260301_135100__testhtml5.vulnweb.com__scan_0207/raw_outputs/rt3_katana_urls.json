@@ -1,0 +1,75 @@
+{
+  "engine": "katana",
+  "target": "http://testhtml5.vulnweb.com",
+  "depth": 2,
+  "urls_found": 13,
+  "urls_added": 4,
+  "urls": [
+    {
+      "url": "http://testhtml5.vulnweb.com",
+      "added": true,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/post.js",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/app.js",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/css/style.css",
+      "added": true,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/like?id=",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/admin/",
+      "added": true,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/partials/",
+      "added": true,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/latest?offset=",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/archive",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/popular?offset=",
+      "added": false,
+      "source": "katana"
+    }
+  ],
+  "raw_artifact": "raw_outputs/rt3_katana_output.txt"
+}

@@ -1,0 +1,27 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: cannot access local variable 'rt0_param_templates' where it is not associated with a value",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "748009cefe9660513683a5e92f9e830e782b9517e3baab4b2dd2ffcb66478f63",
+    "contract_version": "cg.contract.scan.v1",
+    "exit_code": 1,
+    "failure_reason": "cannot access local variable 'rt0_param_templates' where it is not associated with a value",
+    "findings_count": 0,
+    "manifest_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260301_114946__testhtml5.vulnweb.com__scan_0202\\raw_outputs\\manifest_it2.json",
+    "manifest_path_rel": "raw_outputs\\manifest_it2.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260301_114946__testhtml5.vulnweb.com__scan_0202",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260301_114946__testhtml5.vulnweb.com__scan_0202",
+    "scan_id": "0202",
+    "status": "failed",
+    "target": "http://testhtml5.vulnweb.com",
+    "termination_reason": null,
+    "timestamp": "2026-03-01T08:50:17.456524Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "validated_count": 0,
+    "warnings": [
+        "TLS_PROBE_UNVERIFIABLE"
+    ],
+    "zip_path_abs": null
+}

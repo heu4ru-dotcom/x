@@ -1,0 +1,13 @@
+{
+  "urls": 11,
+  "xhr": 3,
+  "forms": 2,
+  "params": 5,
+  "high_priority": 4,
+  "unique_endpoints": 4,
+  "source_diversity": {
+    "html_form": 2,
+    "static_js": 3,
+    "url_query": 1
+  }
+}

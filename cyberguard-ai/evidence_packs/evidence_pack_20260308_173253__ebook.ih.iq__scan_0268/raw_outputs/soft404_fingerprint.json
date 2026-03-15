@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "content_length_range": [
+    486,
+    594
+  ],
+  "markers": [],
+  "samples": [
+    {
+      "url": "http://ebook.ih.iq/cg_probe_xk7q2m_404_a",
+      "status": 200,
+      "length": 540,
+      "hash": "41c58d77697296abfb7f19bdc8049ebe",
+      "title": "المخاطبات الالكترونية",
+      "markers": []
+    },
+    {
+      "url": "http://ebook.ih.iq/cg_probe_j9h3fn_404_b",
+      "status": 200,
+      "length": 540,
+      "hash": "41c58d77697296abfb7f19bdc8049ebe",
+      "title": "المخاطبات الالكترونية",
+      "markers": []
+    },
+    {
+      "url": "http://ebook.ih.iq/cg_probe_p2w8rv_404_c",
+      "status": 200,
+      "length": 540,
+      "hash": "41c58d77697296abfb7f19bdc8049ebe",
+      "title": "المخاطبات الالكترونية",
+      "markers": []
+    }
+  ]
+}

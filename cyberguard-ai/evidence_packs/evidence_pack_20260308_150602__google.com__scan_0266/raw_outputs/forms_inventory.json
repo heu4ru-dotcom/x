@@ -1,0 +1,262 @@
+[
+  {
+    "source_url": "https://google.com/webhp?tab=ww",
+    "action_url": "/search",
+    "method": "GET",
+    "input_names": [
+      "ie",
+      "hl",
+      "source",
+      "biw",
+      "bih",
+      "q",
+      "btnG",
+      "btnI",
+      "iflsig",
+      "gbv"
+    ],
+    "input_details": [
+      {
+        "name": "ie",
+        "type": "hidden",
+        "value": "ISO-8859-1",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "hl",
+        "type": "hidden",
+        "value": "ar-IQ",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "source",
+        "type": "hidden",
+        "value": "hp",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "biw",
+        "type": "hidden",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "bih",
+        "type": "hidden",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "q",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnG",
+        "type": "submit",
+        "value": "بحث Google",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnI",
+        "type": "submit",
+        "value": "ضربة حظ",
+        "placeholder": "",
+        "id": "tsuid_WWatadG-G9KIxc8PxOCmwA0_2"
+      },
+      {
+        "name": "iflsig",
+        "type": "hidden",
+        "value": "AFdpzrgAAAAAaa10acjtxlZuQMk9LugB7lx_mQ45-Ses",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "gbv",
+        "type": "hidden",
+        "value": "1",
+        "placeholder": "",
+        "id": "gbv"
+      }
+    ]
+  },
+  {
+    "source_url": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+    "action_url": "/websearch/search?hl=ar-IQ",
+    "method": "GET",
+    "input_names": [
+      "q",
+      "from_promoted_search"
+    ],
+    "input_details": [
+      {
+        "name": "q",
+        "type": "search",
+        "value": "",
+        "placeholder": "وصف المشكلة",
+        "id": ""
+      },
+      {
+        "name": "from_promoted_search",
+        "type": "hidden",
+        "value": "true",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+    "action_url": "",
+    "method": "GET",
+    "input_names": [
+      "hl"
+    ],
+    "input_details": [
+      {
+        "name": "hl",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+    "action_url": "/search",
+    "method": "GET",
+    "input_names": [
+      "hl",
+      "as_q",
+      "as_epq",
+      "as_oq",
+      "as_eq",
+      "as_nlo",
+      "as_nhi",
+      "lr",
+      "cr",
+      "as_qdr",
+      "as_sitesearch",
+      "as_occt",
+      "as_filetype",
+      "as_rights",
+      "tbs"
+    ],
+    "input_details": [
+      {
+        "name": "hl",
+        "type": "hidden",
+        "value": "ar-IQ",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "as_q",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "xX4UFf"
+      },
+      {
+        "name": "as_epq",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "CwYCWc"
+      },
+      {
+        "name": "as_oq",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "mSoczb"
+      },
+      {
+        "name": "as_eq",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "t2dX1c"
+      },
+      {
+        "name": "as_nlo",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "LK5akc"
+      },
+      {
+        "name": "as_nhi",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "lr",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "cr",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "as_qdr",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "as_sitesearch",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "NqEkZd"
+      },
+      {
+        "name": "as_occt",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "as_filetype",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "as_rights",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "tbs",
+        "type": "hidden",
+        "value": "",
+        "placeholder": "",
+        "id": "CIGjud"
+      }
+    ]
+  }
+]

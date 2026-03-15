@@ -1,0 +1,1784 @@
+{
+  "url_list": [
+    "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral",
+    "http://google.com/intl/ar/policies/privacy",
+    "http://google.com/intl/ar/policies/terms",
+    "http://google.com/preferences?hl=ar",
+    "https://google.com/",
+    "https://google.com/?%2A=&gws_rd=ssl&hl=%2A",
+    "https://google.com/?gws_rd=ssl%24",
+    "https://google.com/?gws_rd=ssl%24&hl=%2A",
+    "https://google.com/?hl=",
+    "https://google.com/?hl=%2A",
+    "https://google.com/_/IdentityPoliciesUi/manifest.json",
+    "https://google.com/about/careers/applications/candidate-prep",
+    "https://google.com/about/careers/applications/connect-with-a-googler",
+    "https://google.com/about/careers/applications/jobs/results",
+    "https://google.com/about/careers/applications/jobs/results?page=",
+    "https://google.com/accounts/ClientAuth",
+    "https://google.com/accounts/o8/id",
+    "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+    "https://google.com/alerts/$",
+    "https://google.com/alerts/remove",
+    "https://google.com/analytics/partners/comments",
+    "https://google.com/analytics/portal",
+    "https://google.com/bkshp?%2Aq=",
+    "https://google.com/books",
+    "https://google.com/books/about",
+    "https://google.com/books/content?%2Azoom=1",
+    "https://google.com/books/content?%2Azoom=5",
+    "https://google.com/books?%2Adq=",
+    "https://google.com/books?%2Aq=",
+    "https://google.com/books?%2Aqtid=",
+    "https://google.com/citations",
+    "https://google.com/citations?user=",
+    "https://google.com/citations?view_op=top_venues",
+    "https://google.com/compressiontest",
+    "https://google.com/doodles",
+    "https://google.com/edu/cs4hs",
+    "https://google.com/evaluation",
+    "https://google.com/favicon.png",
+    "https://google.com/forms/perks",
+    "https://google.com/gallery",
+    "https://google.com/groups",
+    "https://google.com/hotelfinder/rpc",
+    "https://google.com/imgres",
+    "https://google.com/imode",
+    "https://google.com/index.html",
+    "https://google.com/intl/ar/about.html",
+    "https://google.com/intl/ar/ads",
+    "https://google.com/intl/ar/policies/privacy",
+    "https://google.com/intl/ar/policies/terms",
+    "https://google.com/jsky",
+    "https://google.com/jsky/search",
+    "https://google.com/labs/popgadget/search",
+    "https://google.com/landing/now/ontap",
+    "https://google.com/local/cars",
+    "https://google.com/local/dining",
+    "https://google.com/local/tab",
+    "https://google.com/localservices",
+    "https://google.com/lochp",
+    "https://google.com/m",
+    "https://google.com/m/finance",
+    "https://google.com/maphp",
+    "https://google.com/maps",
+    "https://google.com/maps/@",
+    "https://google.com/maps/_",
+    "https://google.com/maps/about",
+    "https://google.com/maps/api/js",
+    "https://google.com/maps/api/place/js",
+    "https://google.com/maps/api/streetview",
+    "https://google.com/maps/contrib",
+    "https://google.com/maps/d",
+    "https://google.com/maps/dir",
+    "https://google.com/maps/place",
+    "https://google.com/maps/preview",
+    "https://google.com/maps/reserve/api",
+    "https://google.com/maps/reserve/bookings",
+    "https://google.com/maps/reserve/manage",
+    "https://google.com/maps/reserve/partner-dashboard",
+    "https://google.com/maps/reserve/partners",
+    "https://google.com/maps/reserve/receipt",
+    "https://google.com/maps/reserve/terms",
+    "https://google.com/maps/search",
+    "https://google.com/maps/vt",
+    "https://google.com/maps?daddr=",
+    "https://google.com/maps?entry=wc",
+    "https://google.com/maps?f=",
+    "https://google.com/maps?hl=",
+    "https://google.com/movies",
+    "https://google.com/musics",
+    "https://google.com/patents/pdf",
+    "https://google.com/patents/related",
+    "https://google.com/pda/search",
+    "https://google.com/phone/compare",
+    "https://google.com/privacy/archive?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/privacy/frameworks?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/privacy?hl=ar",
+    "https://google.com/product_",
+    "https://google.com/products",
+    "https://google.com/reviews/polls",
+    "https://google.com/reviews/search",
+    "https://google.com/s",
+    "https://google.com/s2/oz",
+    "https://google.com/s2/photos",
+    "https://google.com/s2/search/social",
+    "https://google.com/s2/static",
+    "https://google.com/scholar",
+    "https://google.com/sdch",
+    "https://google.com/search",
+    "https://google.com/search/about",
+    "https://google.com/search/howsearchworks",
+    "https://google.com/search/howsearchworks?fg=1",
+    "https://google.com/search?%2Atbm=map",
+    "https://google.com/setprefs",
+    "https://google.com/shopping",
+    "https://google.com/shopping/deals",
+    "https://google.com/shopping/product",
+    "https://google.com/shopping/ratings/account/metrics",
+    "https://google.com/shopping/reviewer",
+    "https://google.com/shopping/search",
+    "https://google.com/storepicker",
+    "https://google.com/support/forum/search",
+    "https://google.com/tbproxy",
+    "https://google.com/technologies/cookies?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/technologies/location-data?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/technologies/partner-sites?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/technologies/product-privacy?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/technologies/retention?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/terms/archive?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/terms/generative-ai/use-policy?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/terms?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/transit",
+    "https://google.com/travel/clk",
+    "https://google.com/travel/flights/search",
+    "https://google.com/travel/hotels/*/stories",
+    "https://google.com/travel/hotels/stories",
+    "https://google.com/travel/search",
+    "https://google.com/travel/story",
+    "https://google.com/trends",
+    "https://google.com/trends/embed.js",
+    "https://google.com/trends/fetchComponent",
+    "https://google.com/u",
+    "https://google.com/uds",
+    "https://google.com/urchin_test",
+    "https://google.com/url?amp%3Bfg=1&hl=ar-IQ",
+    "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+    "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+    "https://google.com/uviewer",
+    "https://google.com/wapsearch",
+    "https://google.com/webhp?tab=ww",
+    "https://google.com/websearch/answer/106230?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/10909618?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/11216447?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch/answer/11459602?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/12003459?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch/answer/12412910?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/134479?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch/answer/13572013?amp%3Bref_topic=13544225&hl=ar-IQ",
+    "https://google.com/websearch/answer/13650142?amp%3Bref_topic=3285072&hl=ar-IQ",
+    "https://google.com/websearch/answer/13652412?amp%3Bref_topic=3285072&hl=ar-IQ",
+    "https://google.com/websearch/answer/14177408?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch/answer/14184960?amp%3Bref_topic=13544225&hl=ar-IQ",
+    "https://google.com/websearch/answer/14202892?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/14260811?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/14276978?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch/answer/14516623?amp%3Bref_topic=3180360&hl=ar-IQ",
+    "https://google.com/websearch/answer/14901683?amp%3Bref_topic=16011146&hl=ar-IQ",
+    "https://google.com/websearch/answer/14901683?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/15662709?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/15710678?amp%3Bref_topic=3180360&hl=ar-IQ",
+    "https://google.com/websearch/answer/16011537?amp%3Bref_topic=16011146&hl=ar-IQ",
+    "https://google.com/websearch/answer/16091809?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/16277459?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/16329036?amp%3Bref_topic=16011146&hl=ar-IQ",
+    "https://google.com/websearch/answer/16379181?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/16382425?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/16420827?amp%3Bref_topic=13544225&hl=ar-IQ",
+    "https://google.com/websearch/answer/16421135?amp%3Bref_topic=16011146&hl=ar-IQ",
+    "https://google.com/websearch/answer/16490185?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/16575119?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/16577498?amp%3Bref_topic=13544225&hl=ar-IQ",
+    "https://google.com/websearch/answer/16599167?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/16743629?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/16833721?amp%3Bref_topic=16011146&hl=ar-IQ",
+    "https://google.com/websearch/answer/16859283?amp%3Bref_topic=16011146&hl=ar-IQ",
+    "https://google.com/websearch/answer/16929328?amp%3Bref_topic=1733202&hl=ar-IQ",
+    "https://google.com/websearch/answer/1710607?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/175288?amp%3Bref_topic=3180360&hl=ar-IQ",
+    "https://google.com/websearch/answer/179386?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/181196?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch/answer/181196?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/185515?amp%3Bref_topic=3180360&hl=ar-IQ",
+    "https://google.com/websearch/answer/2539428?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/2819496?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/2917834?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/3284611?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/3333234?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/4628134?amp%3Bref_topic=3180360&hl=ar-IQ",
+    "https://google.com/websearch/answer/464?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/4815696?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/510?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/54068?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/54068?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/6096136?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/6096136?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/6139018?amp%3Bref_topic=9255574&hl=ar-IQ",
+    "https://google.com/websearch/answer/7554088?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/7674111?amp%3Bref_topic=1733202&hl=ar-IQ",
+    "https://google.com/websearch/answer/7674111?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/7682439?amp%3Bref_topic=3378866&hl=ar-IQ",
+    "https://google.com/websearch/answer/9208897?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/9217379?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/answer/9503395?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/9507369?amp%3Bref_topic=3036131&hl=ar-IQ",
+    "https://google.com/websearch/answer/9789430?amp%3Bref_topic=3180360&hl=ar-IQ",
+    "https://google.com/websearch/answer/9879130?amp%3Bref_topic=3081620&hl=ar-IQ",
+    "https://google.com/websearch/topic/9255577?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch/topic/9255578?amp%3Bref_topic=3036132&hl=ar-IQ",
+    "https://google.com/websearch?hl=ar-IQ",
+    "https://google.com/wml",
+    "https://google.com/wml/search",
+    "https://google.com/xhtml",
+    "https://google.com/xhtml/search",
+    "https://google.com/xml"
+  ],
+  "param_templates": [],
+  "count": 222,
+  "urls": [
+    {
+      "url": "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/intl/ar/about.html",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://google.com/intl/ar/policies/privacy",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral&utm_source=about.google",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://google.com/intl/ar/policies/terms",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral&utm_source=about.google",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://google.com/preferences?hl=ar",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral&utm_source=about.google",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?%2A=&gws_rd=ssl&hl=%2A",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?gws_rd=ssl%24",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?gws_rd=ssl%24&hl=%2A",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?hl=",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?hl=%2A",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/_/IdentityPoliciesUi/manifest.json",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/about/careers/applications/candidate-prep",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/about/careers/applications/connect-with-a-googler",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/about/careers/applications/jobs/results",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/about/careers/applications/jobs/results?page=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/accounts/ClientAuth",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/accounts/o8/id",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/alerts/$",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/alerts/remove",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/analytics/partners/comments",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/analytics/portal",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/bkshp?%2Aq=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/books",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/books/about",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/books/content?%2Azoom=1",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/books/content?%2Azoom=5",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/books?%2Adq=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/books?%2Aq=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/books?%2Aqtid=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/citations",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/citations?user=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/citations?view_op=top_venues",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/compressiontest",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/doodles",
+      "origin": "EVIDENCE_JS",
+      "confidence": "medium",
+      "source": "https://google.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/edu/cs4hs",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/evaluation",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/favicon.png",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/forms/perks",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/gallery",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/groups",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/hotelfinder/rpc",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/imgres",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/imode",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/index.html",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/intl/ar/about.html",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/intl/ar/ads",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/intl/ar/policies/privacy",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/intl/ar/policies/terms",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/jsky",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/jsky/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/labs/popgadget/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/landing/now/ontap",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/local/cars",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/local/dining",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/local/tab",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/localservices",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/lochp",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/m",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/m/finance",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maphp",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/@",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/_",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/about",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/api/js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/api/place/js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/api/streetview",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/contrib",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/d",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/dir",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/place",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/preview",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/reserve/api",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/reserve/bookings",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/reserve/manage",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/reserve/partner-dashboard",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/reserve/partners",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/reserve/receipt",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/reserve/terms",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps/vt",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps?daddr=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps?entry=wc",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps?f=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/maps?hl=",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/movies",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/musics",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/patents/pdf",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/patents/related",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/pda/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/phone/compare",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/privacy/archive?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/privacy/frameworks?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/privacy?hl=ar",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/product_",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/products",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/reviews/polls",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/reviews/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/s",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/s2/oz",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/s2/photos",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/s2/search/social",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/s2/static",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/scholar",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/sdch",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search/about",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search/howsearchworks",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search/howsearchworks?fg=1",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "katana",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search?%2Atbm=map",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/setprefs",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/shopping",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/shopping/deals",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/shopping/product",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/shopping/ratings/account/metrics",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/shopping/reviewer",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/shopping/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/storepicker",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/support/forum/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/tbproxy",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/technologies/cookies?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/technologies/location-data?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/technologies/partner-sites?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/technologies/product-privacy?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/technologies/retention?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/terms/archive?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw0qW3rO_BQEXqnhQnPOjvIy&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8qwCCAQ&q=https%3A%2F%2Fpolicies.google.com%2Fterms%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/terms/generative-ai/use-policy?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw0qW3rO_BQEXqnhQnPOjvIy&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8qwCCAQ&q=https%3A%2F%2Fpolicies.google.com%2Fterms%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/terms?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/transit",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/travel/clk",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/travel/flights/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/travel/hotels/*/stories",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/travel/hotels/stories",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/travel/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/travel/story",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/trends",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/trends/embed.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/trends/fetchComponent",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/u",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/uds",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/urchin_test",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/url?amp%3Bfg=1&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/uviewer",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/wapsearch",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/webhp?tab=ww",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/106230?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/10909618?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/11216447?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/11459602?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/12003459?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/12412910?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/134479?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/13572013?amp%3Bref_topic=13544225&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/13650142?amp%3Bref_topic=3285072&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/13652412?amp%3Bref_topic=3285072&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14177408?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14184960?amp%3Bref_topic=13544225&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14202892?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14260811?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14276978?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14516623?amp%3Bref_topic=3180360&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14901683?amp%3Bref_topic=16011146&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/14901683?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/15662709?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/15710678?amp%3Bref_topic=3180360&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16011537?amp%3Bref_topic=16011146&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16091809?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16277459?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16329036?amp%3Bref_topic=16011146&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16379181?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16382425?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16420827?amp%3Bref_topic=13544225&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16421135?amp%3Bref_topic=16011146&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16490185?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16575119?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16577498?amp%3Bref_topic=13544225&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16599167?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16743629?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16833721?amp%3Bref_topic=16011146&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16859283?amp%3Bref_topic=16011146&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/16929328?amp%3Bref_topic=1733202&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/1710607?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/175288?amp%3Bref_topic=3180360&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/179386?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/181196?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/181196?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/185515?amp%3Bref_topic=3180360&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/2539428?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/2819496?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/2917834?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/3284611?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/3333234?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/4628134?amp%3Bref_topic=3180360&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/464?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/4815696?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/510?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/54068?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/54068?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/6096136?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/6096136?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/6139018?amp%3Bref_topic=9255574&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/7554088?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/7674111?amp%3Bref_topic=1733202&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/7674111?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/7682439?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/9208897?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/9217379?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/9503395?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/9507369?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/9789430?amp%3Bref_topic=3180360&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/answer/9879130?amp%3Bref_topic=3081620&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/topic/9255577?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch/topic/9255578?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/websearch?hl=ar-IQ",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/wml",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/wml/search",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/xhtml",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/xhtml/search",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/xml",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://google.com/robots.txt",
+      "kb_assisted": false
+    }
+  ]
+}

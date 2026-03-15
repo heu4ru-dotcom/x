@@ -1,0 +1,13 @@
+{
+    "claims": [
+        {
+            "id": "F1",
+            "title": "Open Port: 21 (tcpwrapped)",
+            "evidence_snippet": "21/tcp open tcpwrapped",
+            "status": "suspected",
+            "severity": "Low",
+            "rationale": "Direct evidence of tcpwrapped.",
+            "remediation": "Generic fix."
+        }
+    ]
+}

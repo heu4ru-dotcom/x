@@ -1,0 +1,18 @@
+{
+  "detected_techs": [
+    "nginx",
+    "php"
+  ],
+  "matched_strategies": [
+    "php"
+  ],
+  "adaptive_paths_count": 27,
+  "priority_checks": [
+    "lfi",
+    "phpmyadmin",
+    "config_files",
+    "phpinfo_exposure"
+  ],
+  "force_headless": false,
+  "max_recursive_rounds": 1
+}

@@ -1,0 +1,51 @@
+{
+    "claims": [
+        {
+            "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "type": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "severity": "Medium",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 6,
+                        "line_end": 6
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 6,
+                        "line_end": 6
+                    }
+                }
+            ],
+            "reproduction_steps": "1. Send HTTP request to the target website\n2. Examine response headers\n3. Verify Access-Control-Allow-Origin header is set to '*'\n4. Confirm that CORS policy allows requests from any origin",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "Access-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 6,
+                    "line_end": 6
+                }
+            },
+            "verbatim_quote": "Access-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Restrict CORS to specific trusted origins instead of allowing all origins with '*'."
+        }
+    ]
+}

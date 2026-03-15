@@ -1,0 +1,6 @@
+--- STDOUT ---
+Validation Result: PASS
+
+--- STDERR ---
+
+--- RETURN CODE: 0 ---

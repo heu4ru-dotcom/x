@@ -1,0 +1,70 @@
+{
+    "policy_snapshot": {
+        "allowed_statuses_for_report": [
+            "CONFIRMED",
+            "VALIDATED"
+        ],
+        "excluded_statuses": [
+            "LEAD",
+            "REJECTED",
+            "POTENTIAL"
+        ],
+        "contract_filters_enabled": true,
+        "minimum_confidence_for_report": "MEDIUM",
+        "lead_exclusion_enabled": true
+    },
+    "decision_diagnostics": [
+        {
+            "title": "Open Port: 80",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "status": "LEAD",
+            "is_reportable": false,
+            "decision_reason": "Excluded status: LEAD"
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "status": "LEAD",
+            "is_reportable": false,
+            "decision_reason": "Excluded status: LEAD"
+        },
+        {
+            "title": "Missing X-Frame-Options Header",
+            "status": "LEAD",
+            "is_reportable": false,
+            "decision_reason": "Excluded status: LEAD"
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "status": "LEAD",
+            "is_reportable": false,
+            "decision_reason": "Excluded status: LEAD"
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "status": "LEAD",
+            "is_reportable": false,
+            "decision_reason": "Excluded status: LEAD"
+        },
+        {
+            "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        }
+    ],
+    "summary_counts": {
+        "total_finalized": 7,
+        "reportable_count": 2,
+        "non_reportable_count": 5,
+        "counts_by_status": {
+            "CONFIRMED": 2,
+            "LEAD": 5
+        },
+        "counts_by_reason": {}
+    }
+}

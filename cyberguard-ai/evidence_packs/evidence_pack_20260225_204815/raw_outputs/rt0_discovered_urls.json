@@ -1,0 +1,15 @@
+{
+  "base_url": "unknown",
+  "timestamp": "2026-02-25T20:48:24.845966",
+  "url_list": [
+    "http://testhtml5.vulnweb.com",
+    "http://testhtml5.vulnweb.com/static/app/app.js",
+    "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+    "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+    "http://testhtml5.vulnweb.com/static/app/post.js",
+    "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+  ],
+  "count": 6,
+  "forms_detected_total": 2,
+  "forms_detected_unique": 2
+}

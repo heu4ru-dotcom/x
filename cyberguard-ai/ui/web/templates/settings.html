@@ -1,0 +1,321 @@
+{% extends "base.html" %}
+
+{% block title %}الإعدادات — CyberGuard-AI{% endblock %}
+
+{% block content %}
+<div class="view-section" id="view-settings">
+    <header class="page-header mb-10">
+        <h1>🔧 إعدادات النظام</h1>
+        <p class="text-muted">إدارة مفاتيح API، إعدادات المحرك، وتفضيلات الفحص الافتراضية.</p>
+    </header>
+
+    <!-- Tabs -->
+    <div class="tabs-header">
+        <button class="tab-btn active" data-tab="api-keys">🔑 مفاتيح API</button>
+        <button class="tab-btn" data-tab="scan-defaults">🔍 تفضيلات الفحص</button>
+        <button class="tab-btn" data-tab="notifications">🔔 الإشعارات</button>
+    </div>
+
+    <!-- Tab: API Keys -->
+    <div id="tab-api-keys" class="tab-content">
+        <div class="glass-card" style="margin-bottom: 1.5rem;">
+            <h3>☁️ Google Gemini API</h3>
+            <div class="form-group">
+                <label for="gemini-key">مفتاح API</label>
+                <input type="password" id="gemini-key" placeholder="AIza...">
+            </div>
+            <div class="flex gap-2">
+                <button id="save-gemini-key" class="primary">💾 حفظ</button>
+                <button id="test-gemini-key" class="secondary">🧪 اختبار</button>
+            </div>
+        </div>
+
+        <div class="glass-card" style="margin-bottom: 1.5rem;">
+            <h3>🦙 Ollama Endpoint</h3>
+            <div class="form-group">
+                <label for="ollama-url">عنوان الخادم</label>
+                <input type="text" id="ollama-url" placeholder="http://localhost:11434" value="http://localhost:11434">
+            </div>
+            <button id="save-ollama-url" class="primary">💾 حفظ</button>
+        </div>
+
+        <div class="glass-card">
+            <h3>📱 Telegram Bot</h3>
+            <div class="columnar-grid">
+                <div class="form-group">
+                    <label for="tg-token">Bot Token</label>
+                    <input type="password" id="tg-token" placeholder="123456:ABC...">
+                </div>
+                <div class="form-group">
+                    <label for="tg-chat-id">Chat ID</label>
+                    <input type="text" id="tg-chat-id" placeholder="123456789">
+                </div>
+            </div>
+            <button id="save-tg-config" class="primary">💾 حفظ</button>
+        </div>
+    </div>
+
+    <!-- Tab: Scan Defaults -->
+    <div id="tab-scan-defaults" class="tab-content hidden">
+        <div class="glass-card">
+            <h3>⚙️ تفضيلات الفحص الافتراضية</h3>
+            <div class="columnar-grid">
+                <div class="form-group">
+                    <label for="default-model">النموذج الافتراضي</label>
+                    <select id="default-model">
+                        <option value="qwen2.5:7b">🖥️ Qwen 2.5 (7B)</option>
+                        <option value="llama3.3:70b">🔥 Llama 3.3 70B</option>
+                        <option value="gemma3:27b">⭐ Gemma 3 27B</option>
+                        <option value="gemini-2.0-flash">☁️ Gemini 2.0 Flash</option>
+                        <option value="gemini-2.0-pro">☁️ Gemini 2.0 Pro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="install-mode">وضع التثبيت</label>
+                    <select id="install-mode">
+                        <option value="auto-approve">تلقائي (Auto-Approve)</option>
+                        <option value="manual">يدوي (Manual)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="docker-runtime">Docker Runtime</label>
+                <select id="docker-runtime">
+                    <option value="auto">تلقائي</option>
+                    <option value="always">دائماً</option>
+                    <option value="never">معطل</option>
+                </select>
+            </div>
+            <button id="save-scan-defaults" class="primary">💾 حفظ التفضيلات</button>
+        </div>
+    </div>
+
+    <!-- Tab: Notifications -->
+    <div id="tab-notifications" class="tab-content hidden">
+        <div class="glass-card">
+            <h3>🔔 إعدادات الإشعارات</h3>
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="notify-scan-complete" checked style="width: auto; margin-left: 0.5rem;">
+                    إشعار عند اكتمال الفحص
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="notify-critical-vuln" checked style="width: auto; margin-left: 0.5rem;">
+                    إشعار عند اكتشاف ثغرة حرجة
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="notify-telegram" style="width: auto; margin-left: 0.5rem;">
+                    إرسال إشعارات عبر Telegram
+                </label>
+            </div>
+            <button id="save-notifications" class="primary">💾 حفظ الإعدادات</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Show loading message
+    function showLoading(btn) {
+        const original = btn.textContent;
+        btn.textContent = '⏳ جاري الحفظ...';
+        btn.disabled = true;
+        return () => {
+            btn.textContent = original;
+            btn.disabled = false;
+        };
+    }
+
+    // Tab switching logic
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(t => t.classList.add('hidden'));
+                btn.classList.add('active');
+                const tabId = 'tab-' + btn.dataset.tab;
+                document.getElementById(tabId)?.classList.remove('hidden');
+            });
+        });
+
+        // Save Gemini Key
+        document.getElementById('save-gemini-key')?.addEventListener('click', async (e) => {
+            const btn = e.target;
+            const restore = showLoading(btn);
+            const key = document.getElementById('gemini-key').value;
+            
+            if (!key) {
+                restore();
+                return showToast('يرجى إدخال المفتاح أولاً', 'error');
+            }
+            
+            try {
+                const res = await fetch('/api/settings/update', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({setting: 'gemini_key', value: key})
+                });
+                restore();
+                if (res.ok) {
+                    showToast('✅ تم حفظ مفتاح Gemini بنجاح', 'success');
+                } else {
+                    showToast('❌ فشل حفظ المفتاح', 'error');
+                }
+            } catch (e) {
+                restore();
+                showToast('⚠️ خطأ في الاتصال', 'error');
+            }
+        });
+
+        // Save Ollama URL
+        document.getElementById('save-ollama-url')?.addEventListener('click', async (e) => {
+            const btn = e.target;
+            const restore = showLoading(btn);
+            const url = document.getElementById('ollama-url').value;
+            
+            if (!url) {
+                restore();
+                return showToast('يرجى إدخال عنوان الخادم', 'error');
+            }
+            
+            try {
+                const res = await fetch('/api/settings/update', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({setting: 'ollama_url', value: url})
+                });
+                restore();
+                if (res.ok) {
+                    showToast('✅ تم حفظ عنوان Ollama بنجاح', 'success');
+                } else {
+                    showToast('❌ فشل حفظ العنوان', 'error');
+                }
+            } catch (e) {
+                restore();
+                showToast('⚠️ خطأ في الاتصال', 'error');
+            }
+        });
+
+        // Save Telegram Config
+        document.getElementById('save-tg-config')?.addEventListener('click', async (e) => {
+            const btn = e.target;
+            const restore = showLoading(btn);
+            const token = document.getElementById('tg-token').value;
+            const chatId = document.getElementById('tg-chat-id').value;
+            
+            if (!token || !chatId) {
+                restore();
+                return showToast('يرجى إدخال جميع البيانات المطلوبة', 'error');
+            }
+            
+            try {
+                const res = await fetch('/api/settings/update', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        setting: 'telegram_config',
+                        value: {token, chat_id: chatId}
+                    })
+                });
+                restore();
+                if (res.ok) {
+                    showToast('✅ تم حفظ إعدادات Telegram بنجاح', 'success');
+                } else {
+                    showToast('❌ فشل حفظ الإعدادات', 'error');
+                }
+            } catch (e) {
+                restore();
+                showToast('⚠️ خطأ في الاتصال', 'error');
+            }
+        });
+
+        // Save Scan Defaults (MODEL CHANGE HERE)
+        document.getElementById('save-scan-defaults')?.addEventListener('click', async (e) => {
+            const btn = e.target;
+            const restore = showLoading(btn);
+            const model = document.getElementById('default-model').value;
+            const installMode = document.getElementById('install-mode').value;
+            const dockerRuntime = document.getElementById('docker-runtime').value;
+            
+            try {
+                const res = await fetch('/api/settings/update', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        setting: 'scan_defaults',
+                        value: {default_model: model, install_mode: installMode, docker_runtime: dockerRuntime}
+                    })
+                });
+                restore();
+                if (res.ok) {
+                    showToast('✅ تم حفظ تفضيلات الفحص بنجاح', 'success');
+                } else {
+                    showToast('❌ فشل حفظ الإعدادات', 'error');
+                }
+            } catch (e) {
+                restore();
+                showToast('⚠️ خطأ في الاتصال', 'error');
+            }
+        });
+
+        // Save Notifications
+        document.getElementById('save-notifications')?.addEventListener('click', async (e) => {
+            const btn = e.target;
+            const restore = showLoading(btn);
+            const scanComplete = document.getElementById('notify-scan-complete').checked;
+            const criticalVuln = document.getElementById('notify-critical-vuln').checked;
+            const telegram = document.getElementById('notify-telegram').checked;
+            
+            try {
+                const res = await fetch('/api/settings/update', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        setting: 'notifications',
+                        value: {scan_complete: scanComplete, critical_vuln: criticalVuln, telegram}
+                    })
+                });
+                restore();
+                if (res.ok) {
+                    showToast('✅ تم حفظ إعدادات الإشعارات بنجاح', 'success');
+                } else {
+                    showToast('❌ فشل حفظ الإعدادات', 'error');
+                }
+            } catch (e) {
+                restore();
+                showToast('⚠️ خطأ في الاتصال', 'error');
+            }
+        });
+
+        // Test Gemini key
+        document.getElementById('test-gemini-key')?.addEventListener('click', async () => {
+            const key = document.getElementById('gemini-key').value;
+            if (!key) return showToast('يرجى إدخال المفتاح أولاً', 'error');
+            try {
+                const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${key}`);
+                if (res.ok) {
+                    showToast('✅ المفتاح صالح!', 'success');
+                } else {
+                    showToast('❌ المفتاح غير صالح', 'error');
+                }
+            } catch (e) {
+                showToast('⚠️ خطأ في الاتصال', 'error');
+            }
+        });
+    });
+
+    // Utility: Show toast message
+    function showToast(message, type = 'info') {
+        if (typeof window.showToast === 'function') {
+            window.showToast(message, type);
+        } else {
+            alert(message);
+        }
+    }
+</script>
+{% endblock %}

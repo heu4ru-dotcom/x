@@ -1,0 +1,68 @@
+{
+  "base_url": "http://testhtml5.vulnweb.com",
+  "timestamp": "2026-02-26T15:12:41.286523",
+  "url_list": [
+    "http://testhtml5.vulnweb.com",
+    "http://testhtml5.vulnweb.com/ajax/like?id=",
+    "http://testhtml5.vulnweb.com/forgotpw",
+    "http://testhtml5.vulnweb.com/login",
+    "http://testhtml5.vulnweb.com/static/app/app.js",
+    "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+    "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+    "http://testhtml5.vulnweb.com/static/app/post.js",
+    "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+    "http://testhtml5.vulnweb.com/static/css/style.css"
+  ],
+  "count": 10,
+  "forms_detected_total": 2,
+  "forms_detected_unique": 2,
+  "forms_detected": 1,
+  "forms_unique": 1,
+  "js_urls_detected": 2,
+  "pages_crawled": 1,
+  "url_sources": [
+    {
+      "url": "http://testhtml5.vulnweb.com",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/like?id=",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/forgotpw",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/login",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/app.js",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/post.js",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "source": "http://testhtml5.vulnweb.com"
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/css/style.css",
+      "source": "http://testhtml5.vulnweb.com"
+    }
+  ],
+  "param_templates": [],
+  "sitemap_count": 0,
+  "robots_rules_count": 0
+}

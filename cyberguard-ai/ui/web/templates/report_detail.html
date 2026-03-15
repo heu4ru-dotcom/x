@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+
+{% block title %}📄 تقرير: {{ pack_name }} — CyberGuard-AI{% endblock %}
+
+{% block head %}
+<style>
+    .report-toolbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .report-toolbar .btn-back {
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        color: var(--text);
+        text-decoration: none;
+        font-size: 0.9rem;
+    }
+
+    .report-toolbar .btn-back:hover {
+        background: var(--border);
+    }
+
+    .report-toolbar .btn-dl-pdf {
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-size: 0.9rem;
+    }
+
+    .report-content {
+        padding: 2rem;
+        line-height: 1.8;
+        font-size: 1rem;
+    }
+
+    .report-content h1 {
+        font-size: 1.6rem;
+        margin-top: 1.5rem;
+        color: var(--accent);
+    }
+
+    .report-content h2 {
+        font-size: 1.3rem;
+        margin-top: 1.2rem;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 0.3rem;
+    }
+
+    .report-content h3 {
+        font-size: 1.1rem;
+        margin-top: 1rem;
+    }
+
+    .report-content table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1rem 0;
+    }
+
+    .report-content th,
+    .report-content td {
+        border: 1px solid var(--border);
+        padding: 0.5rem 0.8rem;
+        text-align: right;
+    }
+
+    .report-content th {
+        background: var(--surface);
+        font-weight: 600;
+    }
+
+    .report-content code {
+        background: var(--surface);
+        padding: 0.15rem 0.4rem;
+        border-radius: 4px;
+        font-size: 0.9em;
+    }
+
+    .report-content pre {
+        background: var(--surface);
+        padding: 1rem;
+        border-radius: 8px;
+        overflow-x: auto;
+    }
+
+    .report-content ul,
+    .report-content ol {
+        padding-right: 1.5rem;
+    }
+
+    .report-content li {
+        margin-bottom: 0.3rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="report-toolbar">
+    <a href="/reports/" class="btn-back">→ العودة لقائمة التقارير</a>
+    <a href="/reports/{{ pack_name }}/pdf/" class="btn-dl-pdf"
+        download="report_{{ pack_name | replace('.', '_') }}.pdf">⬇️ تحميل PDF</a>
+</div>
+
+<div class="glass-card report-content">
+    {{ report_html | safe }}
+</div>
+{% endblock %}

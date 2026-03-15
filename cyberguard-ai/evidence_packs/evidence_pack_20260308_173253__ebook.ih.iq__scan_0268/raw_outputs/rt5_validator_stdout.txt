@@ -1,0 +1,7 @@
+--- STDOUT ---
+Validation Result: FAIL
+Violations Logged: evidence_packs\evidence_pack_20260308_173253__ebook.ih.iq__scan_0268\validator_output.json
+
+--- STDERR ---
+
+--- RETURN CODE: 4 ---

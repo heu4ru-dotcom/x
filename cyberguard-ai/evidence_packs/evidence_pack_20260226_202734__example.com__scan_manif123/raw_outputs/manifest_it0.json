@@ -1,0 +1,44 @@
+{
+    "target": "example.com",
+    "scan_id": "manif123",
+    "iteration": 0,
+    "timestamp": "2026-02-26T20:27:34.017743",
+    "files": [
+        {
+            "name": "nmap_raw_it0.txt",
+            "path": "raw_outputs/nmap_raw_it0.txt",
+            "tool": "nmap",
+            "bytes": 4,
+            "sha256": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+            "execution_ref": "t1"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "t1",
+            "tool": "nmap",
+            "command": "",
+            "phase": "",
+            "timestamp": "2026-02-26T20:27:34.017743",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "nmap_raw_it0.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": [
+        {
+            "alias": "nmap_it0.txt",
+            "points_to": "nmap_raw_it0.txt"
+        }
+    ]
+}

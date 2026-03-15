@@ -1,0 +1,1624 @@
+{
+  "url_list": [
+    "http://www.hackthissite.org/forums",
+    "http://www.hackthissite.org/user/rankings/explanation",
+    "https://www.hackthissite.org/",
+    "https://www.hackthissite.org/articles/list/8/1",
+    "https://www.hackthissite.org/assets/favicon.ico",
+    "https://www.hackthissite.org/assets/sentry.ab816f82e70df785.js",
+    "https://www.hackthissite.org/blogs",
+    "https://www.hackthissite.org/com/report/100506",
+    "https://www.hackthissite.org/com/report/100524",
+    "https://www.hackthissite.org/com/report/100528",
+    "https://www.hackthissite.org/com/report/100530",
+    "https://www.hackthissite.org/com/report/100535",
+    "https://www.hackthissite.org/com/report/100554",
+    "https://www.hackthissite.org/com/report/100560",
+    "https://www.hackthissite.org/com/report/100564",
+    "https://www.hackthissite.org/com/report/100568",
+    "https://www.hackthissite.org/com/report/100573",
+    "https://www.hackthissite.org/com/report/100586",
+    "https://www.hackthissite.org/com/report/100589",
+    "https://www.hackthissite.org/com/report/100601",
+    "https://www.hackthissite.org/com/report/100603",
+    "https://www.hackthissite.org/com/report/100612",
+    "https://www.hackthissite.org/com/report/100617",
+    "https://www.hackthissite.org/com/report/100623",
+    "https://www.hackthissite.org/com/report/100636",
+    "https://www.hackthissite.org/com/report/100637",
+    "https://www.hackthissite.org/com/report/100641",
+    "https://www.hackthissite.org/com/report/100643",
+    "https://www.hackthissite.org/com/report/100646",
+    "https://www.hackthissite.org/com/report/100647",
+    "https://www.hackthissite.org/com/report/100656",
+    "https://www.hackthissite.org/com/report/100666",
+    "https://www.hackthissite.org/com/report/100667",
+    "https://www.hackthissite.org/com/report/100673",
+    "https://www.hackthissite.org/com/report/100677",
+    "https://www.hackthissite.org/com/report/100680",
+    "https://www.hackthissite.org/com/report/100681",
+    "https://www.hackthissite.org/com/report/100690",
+    "https://www.hackthissite.org/com/report/100706",
+    "https://www.hackthissite.org/com/report/100709",
+    "https://www.hackthissite.org/com/report/100717",
+    "https://www.hackthissite.org/com/report/100733",
+    "https://www.hackthissite.org/com/report/100736",
+    "https://www.hackthissite.org/com/report/100740",
+    "https://www.hackthissite.org/com/report/100742",
+    "https://www.hackthissite.org/com/report/100747",
+    "https://www.hackthissite.org/com/report/100769",
+    "https://www.hackthissite.org/com/report/101544",
+    "https://www.hackthissite.org/com/report/101583",
+    "https://www.hackthissite.org/com/report/101584",
+    "https://www.hackthissite.org/com/report/101593",
+    "https://www.hackthissite.org/com/report/101651",
+    "https://www.hackthissite.org/com/report/101881",
+    "https://www.hackthissite.org/com/report/101944",
+    "https://www.hackthissite.org/com/report/102027",
+    "https://www.hackthissite.org/com/report/102219",
+    "https://www.hackthissite.org/com/report/102230",
+    "https://www.hackthissite.org/com/report/102246",
+    "https://www.hackthissite.org/com/report/102283",
+    "https://www.hackthissite.org/com/report/102368",
+    "https://www.hackthissite.org/com/report/102458",
+    "https://www.hackthissite.org/com/report/102490",
+    "https://www.hackthissite.org/com/report/102546",
+    "https://www.hackthissite.org/com/report/102603",
+    "https://www.hackthissite.org/com/report/102729",
+    "https://www.hackthissite.org/com/report/102774",
+    "https://www.hackthissite.org/com/report/102854",
+    "https://www.hackthissite.org/com/report/25971",
+    "https://www.hackthissite.org/com/report/40316",
+    "https://www.hackthissite.org/com/report/89485",
+    "https://www.hackthissite.org/com/report/91712",
+    "https://www.hackthissite.org/com/report/92161",
+    "https://www.hackthissite.org/com/report/94444",
+    "https://www.hackthissite.org/com/report/94760",
+    "https://www.hackthissite.org/com/report/97677",
+    "https://www.hackthissite.org/com/report/97758",
+    "https://www.hackthissite.org/com/report/97796",
+    "https://www.hackthissite.org/com/report/97821",
+    "https://www.hackthissite.org/com/report/97864",
+    "https://www.hackthissite.org/com/report/97902",
+    "https://www.hackthissite.org/com/report/97923",
+    "https://www.hackthissite.org/com/report/98021",
+    "https://www.hackthissite.org/com/report/98286",
+    "https://www.hackthissite.org/com/report/98359",
+    "https://www.hackthissite.org/com/report/98502",
+    "https://www.hackthissite.org/com/report/98503",
+    "https://www.hackthissite.org/com/report/98578",
+    "https://www.hackthissite.org/com/report/98601",
+    "https://www.hackthissite.org/com/report/98709",
+    "https://www.hackthissite.org/com/report/98775",
+    "https://www.hackthissite.org/com/report/98804",
+    "https://www.hackthissite.org/com/report/98885",
+    "https://www.hackthissite.org/com/report/99016",
+    "https://www.hackthissite.org/com/report/99026",
+    "https://www.hackthissite.org/com/report/99180",
+    "https://www.hackthissite.org/com/report/99295",
+    "https://www.hackthissite.org/com/report/99298",
+    "https://www.hackthissite.org/com/report/99425",
+    "https://www.hackthissite.org/com/report/99485",
+    "https://www.hackthissite.org/com/report/99626",
+    "https://www.hackthissite.org/com/report/99646",
+    "https://www.hackthissite.org/com/report/99707",
+    "https://www.hackthissite.org/com/report/99709",
+    "https://www.hackthissite.org/discord",
+    "https://www.hackthissite.org/hof",
+    "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=kage",
+    "https://www.hackthissite.org/killing/all/humans",
+    "https://www.hackthissite.org/lectures",
+    "https://www.hackthissite.org/lectures/read/554",
+    "https://www.hackthissite.org/missions",
+    "https://www.hackthissite.org/missions/playit/stego/ebooks",
+    "https://www.hackthissite.org/news/10",
+    "https://www.hackthissite.org/news/8",
+    "https://www.hackthissite.org/news/view/697",
+    "https://www.hackthissite.org/news/view/725/3/ebooks",
+    "https://www.hackthissite.org/news/view/725/printer",
+    "https://www.hackthissite.org/news/view/ebooks",
+    "https://www.hackthissite.org/pages/articles/article.php",
+    "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=2890967814",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=ALPHA+SCOUT",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Alzer12",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=E+i+s+s+a",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Expressminicabs",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Gtuto33",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Haydar+drew",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Lpopp",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Parker6",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Taha+Ovic",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=abcassignmenthelp01",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=alex030508030508030508",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=joelgriffin",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=kanejoyce",
+    "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=simmi",
+    "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=1",
+    "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=3",
+    "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=1",
+    "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=2",
+    "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2FbugManagement",
+    "https://www.hackthissite.org/user/resetpass",
+    "https://www.hackthissite.org/user/view/0xNE0N",
+    "https://www.hackthissite.org/user/view/Baomat2capdo3535",
+    "https://www.hackthissite.org/user/view/DINESH_PRAJAPATI",
+    "https://www.hackthissite.org/user/view/HackMeplsss",
+    "https://www.hackthissite.org/user/view/Iduhemmanuel_57",
+    "https://www.hackthissite.org/user/view/Jackking_70",
+    "https://www.hackthissite.org/user/view/Jsakuliinerr",
+    "https://www.hackthissite.org/user/view/Kane",
+    "https://www.hackthissite.org/user/view/Karra123",
+    "https://www.hackthissite.org/user/view/LPCN",
+    "https://www.hackthissite.org/user/view/LeeBack",
+    "https://www.hackthissite.org/user/view/MOMO_BEN",
+    "https://www.hackthissite.org/user/view/MaiujBN5",
+    "https://www.hackthissite.org/user/view/Manso Koroma",
+    "https://www.hackthissite.org/user/view/Marvin257",
+    "https://www.hackthissite.org/user/view/Master12",
+    "https://www.hackthissite.org/user/view/Parker6",
+    "https://www.hackthissite.org/user/view/Rajuchoudhury241",
+    "https://www.hackthissite.org/user/view/Redbull123",
+    "https://www.hackthissite.org/user/view/Rkthaboss786",
+    "https://www.hackthissite.org/user/view/Taha Ovic",
+    "https://www.hackthissite.org/user/view/Wasp1331",
+    "https://www.hackthissite.org/user/view/_My_ID_456",
+    "https://www.hackthissite.org/user/view/abcassignmenthelp01",
+    "https://www.hackthissite.org/user/view/ali-RAZAALI",
+    "https://www.hackthissite.org/user/view/anonHacker",
+    "https://www.hackthissite.org/user/view/apples",
+    "https://www.hackthissite.org/user/view/ariobima269",
+    "https://www.hackthissite.org/user/view/black faceusa",
+    "https://www.hackthissite.org/user/view/d0ct0r",
+    "https://www.hackthissite.org/user/view/gaurav5jaat",
+    "https://www.hackthissite.org/user/view/graphic_beaver",
+    "https://www.hackthissite.org/user/view/hasanudinradit",
+    "https://www.hackthissite.org/user/view/king345",
+    "https://www.hackthissite.org/user/view/kritishah",
+    "https://www.hackthissite.org/user/view/missions/basic/3",
+    "https://www.hackthissite.org/user/view/missions/extbasic/14",
+    "https://www.hackthissite.org/user/view/missions/extbasic/3",
+    "https://www.hackthissite.org/user/view/missions/extbasic/4",
+    "https://www.hackthissite.org/user/view/missions/extbasic/7",
+    "https://www.hackthissite.org/user/view/missions/javascript/2",
+    "https://www.hackthissite.org/user/view/missions/javascript/5",
+    "https://www.hackthissite.org/user/view/missions/programming/9",
+    "https://www.hackthissite.org/user/view/missions/realistic/11",
+    "https://www.hackthissite.org/user/view/missions/realistic/12",
+    "https://www.hackthissite.org/user/view/missions/realistic/3",
+    "https://www.hackthissite.org/user/view/missions/realistic/7",
+    "https://www.hackthissite.org/user/view/missions/stego/1",
+    "https://www.hackthissite.org/user/view/missions/stego/13",
+    "https://www.hackthissite.org/user/view/missions/stego/14",
+    "https://www.hackthissite.org/user/view/missions/stego/15",
+    "https://www.hackthissite.org/user/view/missions/stego/16",
+    "https://www.hackthissite.org/user/view/missions/stego/3",
+    "https://www.hackthissite.org/user/view/nightforce",
+    "https://www.hackthissite.org/user/view/peoopex",
+    "https://www.hackthissite.org/user/view/photo",
+    "https://www.hackthissite.org/user/view/salauddin6320",
+    "https://www.hackthissite.org/user/view/smokie de don",
+    "https://www.hackthissite.org/user/view/thao1774",
+    "https://www.hackthissite.org/user/view/wired",
+    "https://www.hackthissite.org/user/view/xenoix",
+    "https://www.hackthissite.org/user/view/yasar kadri313"
+  ],
+  "param_templates": [],
+  "count": 202,
+  "urls": [
+    {
+      "url": "http://www.hackthissite.org/forums",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/info/about",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://www.hackthissite.org/user/rankings/explanation",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/articles/list/8/1",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/pages/articles/article.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/assets/favicon.ico",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/discord/join",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/assets/sentry.ab816f82e70df785.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/discord/join",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/blogs",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100506",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/k3yb",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100524",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/jack3134",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100528",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/simmi",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100530",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/simmi",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100535",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/lily2808",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100554",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/kritishah",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100560",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/vanguardcp",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100564",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/vanguardcp",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100568",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/kaneloyed",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100573",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/joelgriffin",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100586",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Expressminicabs",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100589",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Expressminicabs",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100601",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/canon01",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100603",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/MyCaseStudyHelp",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100612",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/cdraustralia123",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100617",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Sk creations",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100623",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/alex030508030508030508",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100636",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Krish388",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100637",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Krish388",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100641",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Zetex23",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100643",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/andihhamdani",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100646",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Security00",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100647",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Security00",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100656",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/mxxx some",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100666",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Rajuchoudhury241",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100667",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Rajuchoudhury241",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100673",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/slmwld461 saud",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100677",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/luvesito00",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100680",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Taha Ovic",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100681",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Taha Ovic",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100690",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/black faceusa",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100706",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Blods7ygx",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100709",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Hackerspands 123",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100717",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/MOMO_BEN",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100733",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Gazaking500",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100736",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Lpopp",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100740",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Roysingh12",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100742",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Roysingh12",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100747",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Sofasaif",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/100769",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/jameszner27",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/101544",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/101583",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/101584",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/101593",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/101651",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/101881",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/101944",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102027",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Johntobert123",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102219",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102230",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102246",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102283",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102368",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102458",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102490",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102546",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/andihhamdani",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102603",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/simmi",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102729",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/4/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102774",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/102854",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/25971",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Night-Mist",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/40316",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Night-Mist",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/89485",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/91712",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/92161",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/94444",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/94760",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/97677",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/97758",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/97796",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/97821",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/97864",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/97902",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/97923",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98021",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98286",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98359",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98502",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98503",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98578",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98601",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/alex030508030508030508",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98709",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98775",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98804",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/98885",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/dinodeny",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99016",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99026",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99180",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99295",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99298",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99425",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99485",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99626",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99646",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99707",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/com/report/99709",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/discord",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/hof",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=kage",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/killing/all/humans",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/lectures",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/lectures/read/554",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/lectures",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/missions",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/missions/playit/stego/ebooks",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/missions/playit/stego/0",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/news/10",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/news/8",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/news/view/697",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/news/view/725/3/ebooks",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/news/view/725/printer",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/news/view/ebooks",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/articles/article.php",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/irc/stats.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=2890967814",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/2890967814",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=ALPHA+SCOUT",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/ALPHA SCOUT",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Alzer12",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Alzer12",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=E+i+s+s+a",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/E i s s a",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Expressminicabs",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Expressminicabs",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Gtuto33",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Gtuto33",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Haydar+drew",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Haydar drew",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Lpopp",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Lpopp",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Parker6",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Parker6",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Taha+Ovic",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Taha Ovic",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=abcassignmenthelp01",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/abcassignmenthelp01",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=alex030508030508030508",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/alex030508030508030508",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=joelgriffin",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/joelgriffin",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=kanejoyce",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/kanejoyce",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=simmi",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/simmi",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=1",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/pages/programs/programs.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=3",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/pages/programs/programs.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=1",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/pages/programs/programs.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=2",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/pages/programs/programs.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2FbugManagement",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/pages/showsource/loopdeloop.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/resetpass",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/0xNE0N",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Baomat2capdo3535",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/DINESH_PRAJAPATI",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/alex030508030508030508",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/HackMeplsss",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Iduhemmanuel_57",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Jackking_70",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Jsakuliinerr",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Kane",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/hof",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Karra123",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/LPCN",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/LeeBack",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/MOMO_BEN",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/MaiujBN5",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Gazaking500",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Manso Koroma",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Marvin257",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Master12",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Parker6",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Rajuchoudhury241",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Redbull123",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Rkthaboss786",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Taha Ovic",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/Wasp1331",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/_My_ID_456",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/abcassignmenthelp01",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/ali-RAZAALI",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/4/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/anonHacker",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/hof",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/apples",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/irc/stats.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/ariobima269",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/black faceusa",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/d0ct0r",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Night-Mist",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/gaurav5jaat",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/graphic_beaver",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/hasanudinradit",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/king345",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/kritishah",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/basic/3",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/extbasic/14",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/extbasic/3",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/extbasic/4",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/extbasic/7",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/javascript/2",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/javascript/5",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/programming/9",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/sisyang",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/realistic/11",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/realistic/12",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/realistic/3",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/realistic/7",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/stego/1",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/stego/13",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/stego/14",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/stego/15",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/stego/16",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/missions/stego/3",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/nightforce",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Amelia",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/peoopex",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/725/2/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/photo",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/salauddin6320",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/728/3/30",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/smokie de don",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Rajuchoudhury241",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/thao1774",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/news/view/724",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/wired",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/irc/stats.php",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/xenoix",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/hof",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://www.hackthissite.org/user/view/yasar kadri313",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "https://www.hackthissite.org/user/view/Kage",
+      "kb_assisted": false
+    }
+  ]
+}

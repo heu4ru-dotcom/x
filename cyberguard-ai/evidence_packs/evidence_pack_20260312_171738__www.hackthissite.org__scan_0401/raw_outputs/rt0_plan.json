@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-12T14:43:29.790935+00:00",
+  "target": "https://www.hackthissite.org/",
+  "selected_targets": [
+    "/articles/read/1149",
+    "/pages/irc/stats.php",
+    "/pages/irc/stats.php",
+    "/pages/irc/stats.php",
+    "/pages/irc/stats.php",
+    "/news/view/723",
+    "/com/report/97737",
+    "/com/report/97923",
+    "/com/report/102909",
+    "/com/report/98905",
+    "/articles/read/1146",
+    "/com/report/99717",
+    "/com/report/99711",
+    "/news/view/703",
+    "/news/view/725/3/30",
+    "/news/view/725/3/30",
+    "/news/view/725/3/30",
+    "/com/report/97732",
+    "/com/report/99415",
+    "/com/report/102409"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 62
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

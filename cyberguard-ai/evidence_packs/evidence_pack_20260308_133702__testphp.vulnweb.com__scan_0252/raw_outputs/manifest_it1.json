@@ -1,0 +1,107 @@
+{
+    "target": "http://testphp.vulnweb.com/",
+    "scan_id": "0252",
+    "iteration": 1,
+    "timestamp": "2026-03-08T13:37:42.683809",
+    "files": [
+        {
+            "name": "rt1_security_headers.txt",
+            "path": "raw_outputs/rt1_security_headers.txt",
+            "tool": "curl_security_headers",
+            "bytes": 274,
+            "sha256": "acb34198fec71565466afd67825b7fd9ee81bc522b9c7949fe8b79fc7a24c693",
+            "execution_ref": "rt1_security_headers"
+        },
+        {
+            "name": "rt1_robots_fetch.txt",
+            "path": "raw_outputs/rt1_robots_fetch.txt",
+            "tool": "curl_robots",
+            "bytes": 169,
+            "sha256": "962fc786ff99efb7887b3557ecf0f2ff01fabe896a70e3d9c4a7d37c112cf3f9",
+            "execution_ref": "rt1_robots_fetch"
+        },
+        {
+            "name": "rt1_sitemap_fetch.txt",
+            "path": "raw_outputs/rt1_sitemap_fetch.txt",
+            "tool": "curl_sitemap",
+            "bytes": 169,
+            "sha256": "962fc786ff99efb7887b3557ecf0f2ff01fabe896a70e3d9c4a7d37c112cf3f9",
+            "execution_ref": "rt1_sitemap_fetch"
+        },
+        {
+            "name": "rt1_nmap_safe.txt",
+            "path": "raw_outputs/rt1_nmap_safe.txt",
+            "tool": "nmap_scripts_safe",
+            "bytes": 608,
+            "sha256": "6e4c34d5735ec1fba2025232e633da21bcea654722e0410df78365b288686f89",
+            "execution_ref": "rt1_nmap_safe"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 4259,
+            "sha256": "d50bfb68c236ba5d5dcedd41136bb2278bd6c13c068271cb58ff7167d6ab7e7b",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 4264,
+            "sha256": "eb9e295d8945597a62f5913fa5cff74ea43d89b9674644b34c53aa93b31e67c0",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt1_security_headers",
+            "tool": "curl_security_headers",
+            "command": "curl -I -L -k http://testphp.vulnweb.com",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T13:37:42.690343",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_security_headers.txt"
+            ]
+        },
+        {
+            "id": "rt1_robots_fetch",
+            "tool": "curl_robots",
+            "command": "curl -s -L -k http://testphp.vulnweb.com/robots.txt",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T13:37:42.698552",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_robots_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_sitemap_fetch",
+            "tool": "curl_sitemap",
+            "command": "curl -s -L -k http://testphp.vulnweb.com/sitemap.xml",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T13:37:42.698552",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_sitemap_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_nmap_safe",
+            "tool": "nmap_scripts_safe",
+            "command": "nmap --script=http-title,http-headers,ssl-cert -p 80,443 testphp.vulnweb.com",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T13:37:42.703793",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_nmap_safe.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

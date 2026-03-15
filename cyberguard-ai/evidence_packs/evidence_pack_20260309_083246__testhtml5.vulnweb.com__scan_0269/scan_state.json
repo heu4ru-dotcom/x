@@ -1,0 +1,16 @@
+{
+    "pack_id": "evidence_pack_20260309_083246__testhtml5.vulnweb.com__scan_0269",
+    "scan_id": "0269",
+    "scan_notes": "",
+    "target": "testhtml5.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-09T05:33:22.996946+00:00",
+    "error": "HostNode.__init__() missing 1 required positional argument: 'node_type'",
+    "termination_reason": null
+}

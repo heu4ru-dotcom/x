@@ -1,0 +1,356 @@
+{% extends "base.html" %}
+
+{% block title %}CyberGuard-AI — لوحة التحكم الذكية{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', path='/css/unified_dashboard.css') }}">
+<style>
+    .switch-compact input {
+        display: none;
+    }
+
+    .switch-compact span::before {
+        content: "";
+        display: inline-block;
+        width: 24px;
+        height: 12px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+        vertical-align: middle;
+        margin-right: 5px;
+        transition: 0.3s;
+    }
+
+    .switch-compact input:checked+span::before {
+        background: var(--primary-color);
+    }
+
+    .policy-toggle {
+        transition: all 0.3s ease;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .policy-toggle.active {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 10px rgba(0, 242, 255, 0.2);
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="unified-dashboard-container" id="dashboard-shell">
+    <header class="dashboard-header">
+        <div class="flex justify-between items-center">
+            <div>
+                <h1 class="m-0">🛡️ مركز العمليات الأمنية</h1>
+                <p class="text-muted text-sm">نظرة عامة شاملة على حالة الأمان والأنشطة النشطة.</p>
+            </div>
+            <div class="header-actions flex items-center gap-4">
+                <!-- Single Scan Mode Toggle (Admin Only) -->
+                <div id="single-scan-policy-container"
+                    class="policy-toggle flex items-center gap-2 px-4 py-2 glass-card"
+                    style="border-radius: 30px; font-size: 0.8rem; border: 1px solid rgba(255, 255, 255, 0.1);">
+                    <span id="policy-status-icon" style="font-size: 1rem;">🔓</span>
+                    <label class="switch-compact flex items-center gap-2 cursor-pointer font-bold">
+                        <input type="checkbox" id="single-scan-mode-toggle">
+                        <span>فحص متسلسل</span>
+                    </label>
+                </div>
+
+                <button id="refresh-overview-btn" class="secondary flex items-center gap-2">
+                    <span class="refresh-icon">🔄</span> تحديث البيانات
+                </button>
+                <a href="#new-scan" class="primary btn-start-scan">🚀 بدء فحص جديد</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Global Loading/Error States -->
+    <div id="overview-loading-overlay" class="loading-overlay hidden">
+        <div class="spinner"></div>
+        <p>جاري مزامنة بيانات لوحة التحكم...</p>
+    </div>
+    <div id="overview-error-container" class="error-banner hidden">
+        <span class="error-icon">⚠️</span>
+        <span class="error-text">فشل تحديث البيانات. يرجى التحقق من الاتصال.</span>
+        <button id="retry-overview-btn" class="text-link">إعادة المحاولة</button>
+    </div>
+
+    <!-- 1. Top Summary Area (KPI Cards) -->
+    <section class="summary-area stats-row" id="section-stats">
+        <div class="glass-card stat-card info-card">
+            <span class="stat-label">📡 فحوصات نشطة</span>
+            <span class="stat-value" id="stat-active-scans">0</span>
+        </div>
+        <div class="glass-card stat-card critical-card">
+            <span class="stat-label">🔴 إجمالي الثغرات</span>
+            <span class="stat-value" id="stat-total-findings">0</span>
+        </div>
+        <div class="glass-card stat-card accent-card">
+            <span class="stat-label">🔔 التنبيهات</span>
+            <span class="stat-value" id="stat-total-alerts">0</span>
+        </div>
+        <div class="glass-card stat-card success-card">
+            <span class="stat-label">📦 المسح المستغل</span>
+            <span class="stat-value" id="stat-known-exploited">0</span>
+        </div>
+    </section>
+
+    <!-- 2. Unified Scan Form (Below KPIs) -->
+    <section class="glass-card scan-launcher" id="new-scan">
+        <div class="section-header">
+            <span class="section-icon">🚀</span>
+            <h3>بدء فحص أمني جديد</h3>
+        </div>
+        <form id="dashboard-scan-form" class="flex gap-4 items-end flex-wrap">
+            <div class="form-group flex-1">
+                <label for="target-input">هدف الفحص</label>
+                <input type="text" id="target-input" placeholder="example.com or 1.2.3.4" required>
+            </div>
+            <div class="form-group">
+                <label for="profile-select">ملف التعريف</label>
+                <select id="profile-select" class="w-full">
+                    <option value="quick">⚡ Quick — فحص سريع</option>
+                    <option value="core" selected>🔍 Core — فحص قياسي</option>
+                    <option value="deep">🔬 Deep — تحليل عميق</option>
+                    <option value="adversarial">⚔️ Adversarial — فحص هجومي</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="model-select">المحلل</label>
+                <select id="model-select" class="w-full">
+                    <option value="llama3.3:70b">🔥 Llama 3.3 70B</option>
+                    <option value="gemini-2.0-flash">☁️ Gemini 2.0 Flash</option>
+                </select>
+            </div>
+            <!-- Adversarial consent (hidden by default, shown when adversarial is selected) -->
+            <div id="adversarial-consent-group" class="form-group" style="display:none;">
+                <label class="filter-checkbox text-xs flex items-center gap-1">
+                    <input type="checkbox" id="adversarial-consent">
+                    ⚠️ أوافق على تنفيذ اختبارات هجومية على الهدف المحدد
+                </label>
+            </div>
+            <div class="flex-grow"></div>
+            <button type="submit" id="start-scan-btn" class="primary px-8 py-4 font-bold tracking-wide" style="font-size: 1.1rem; border-radius: 20px; min-width: 180px;">
+                <span class="mr-2">🚀</span> بدء التحليل الذكي
+            </button>
+        </form>
+    </section>
+
+    <!-- Main Dashboard Grid -->
+    <div class="dashboard-grid">
+        <!-- 2. Active Scans Section -->
+        <div class="grid-column">
+            <section class="glass-card section-container" id="active-scans-section">
+                <div class="section-header">
+                    <span class="section-icon">📡</span>
+                    <h3>الفحوصات النشطة</h3>
+                </div>
+                <div id="active-scans-container" class="scroll-container">
+                    <div class="empty-state">
+                        <p class="text-muted">لا توجد عمليات فحص نشطة حالياً.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 3. Recent Scans Section -->
+        <div class="grid-column">
+            <section class="glass-card section-container" id="recent-scans-section">
+                <div class="section-header">
+                    <span class="section-icon">📋</span>
+                    <h3>الفحوصات الحديثة</h3>
+                </div>
+                <div id="recent-scans-container" class="scroll-container">
+                    <div class="empty-state">
+                        <p class="text-muted">لا توجد سجلات فحص سابقة.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 4. Alerts Summary Section -->
+        <div class="grid-column">
+            <section class="glass-card section-container" id="alerts-summary-section">
+                <div class="section-header">
+                    <span class="section-icon">⚠️</span>
+                    <h3>ملخص التنبيهات الأخيرة</h3>
+                </div>
+                <div id="alerts-container" class="alerts-list">
+                    <div class="empty-state">
+                        <p class="text-muted text-xs">نظام التنبيهات نظيف حالياً.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 5. Realtime Session Monitoring Panel -->
+        <div class="grid-column wide-column">
+            <section class="glass-card section-container monitor-panel" id="session-monitor-panel">
+                <div class="section-header justify-between">
+                    <div class="flex items-center gap-2">
+                        <span class="section-icon">👁️</span>
+                        <h3>مراقبة الجلسة النشطة</h3>
+                    </div>
+                    <div id="monitor-controls" class="hidden">
+                        <span class="text-xxs badge-status active" id="monitor-live-indicator">LIVE</span>
+                    </div>
+                </div>
+
+                <!-- Monitor Content -->
+                <div id="monitor-content" class="monitor-wrapper hidden">
+                    <div class="monitor-header-meta flex justify-between items-start mb-4">
+                        <div>
+                            <div class="monitor-id text-xxs text-muted mb-1" id="monitor-session-id">SID: ---</div>
+                            <div class="monitor-target font-bold" id="monitor-target">Target: ---</div>
+                        </div>
+                        <div class="monitor-status text-right">
+                            <div class="badge primary-outline text-xs mb-1" id="monitor-status">STATUS</div>
+                            <div class="text-xxs text-muted" id="monitor-last-sync">Last sync: ---</div>
+                        </div>
+                    </div>
+
+                    <div class="monitor-progress-section mb-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xs font-semibold" id="monitor-phase">Phase: ---</span>
+                            <span class="text-xs font-bold" id="monitor-progress-text">0%</span>
+                        </div>
+                        <div class="progress-bar-mini large">
+                            <div class="fill" id="monitor-progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="monitor-events-section">
+                        <div class="text-xxs uppercase tracking-wider text-muted font-bold mb-3">سجل الأحداث الأخيرة
+                        </div>
+                        <div id="monitor-events-list" class="events-scroll log-stream">
+                            <!-- Events go here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Empty State -->
+                <div id="monitor-empty-state" class="empty-state py-20">
+                    <div class="placeholder-content">
+                        <div class="placeholder-icon-wrapper mb-6" style="font-size: 4rem; filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.3));">🖱️</div>
+                        <h4 class="text-white mb-2" style="font-size: 1.25rem;">جاهز للمراقبة</h4>
+                        <p class="text-muted mx-auto" style="max-width: 280px;">اختر فحصاً نشطاً من القوائم الجانبية لتفعيل شاشة المراقبة الفورية.</p>
+                    </div>
+                </div>
+
+                <!-- Error State -->
+                <div id="monitor-error-state" class="error-banner hidden mt-4">
+                    <span class="error-icon">⚠️</span>
+                    <span class="error-text">فشل مزامنة الجلسة.</span>
+                    <button id="retry-monitor-btn" class="text-link text-xs">إعادة المحاولة</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- 6. Findings Explorer Section -->
+        <div class="grid-column wide-column">
+            <section class="glass-card section-container explorer-panel" id="findings-explorer-section">
+                <div class="section-header justify-between">
+                    <div class="flex items-center gap-2">
+                        <span class="section-icon">🔍</span>
+                        <h3>مستكشف الثغرات</h3>
+                    </div>
+                    <div id="explorer-summary-strip" class="text-xxs text-muted">
+                        جاري التحميل...
+                    </div>
+                </div>
+
+                <!-- 6.1 Filter Bar (Compact) -->
+                <div class="explorer-filter-bar mb-4">
+                    <div class="filter-group flex flex-wrap gap-2">
+                        <select id="filter-severity" class="filter-select text-xxs">
+                            <option value="">كل المستويات</option>
+                            <option value="CRITICAL">🔴 Critical</option>
+                            <option value="HIGH">🟠 High</option>
+                            <option value="MEDIUM">🟡 Medium</option>
+                            <option value="LOW">🔵 Low</option>
+                        </select>
+                        <select id="filter-status" class="filter-select text-xxs">
+                            <option value="">كل الحالات</option>
+                            <option value="Vulnerable">Vulnerable</option>
+                            <option value="Potential">Potential</option>
+                            <option value="Safe">Safe</option>
+                        </select>
+                        <select id="filter-source" class="filter-select text-xxs">
+                            <option value="">كل الأدوات</option>
+                            <option value="sqlmap">sqlmap</option>
+                            <option value="nucleus">nucleus</option>
+                            <option value="manual">manual</option>
+                        </select>
+                        <label class="filter-checkbox text-xxs flex items-center gap-1">
+                            <input type="checkbox" id="filter-exploited"> مستغل
+                        </label>
+                        <button id="reset-filters-btn" class="text-xxs text-muted hover:text-white">إعادة تعيين</button>
+                    </div>
+                </div>
+
+                <!-- 6.2 Results Area -->
+                <div class="explorer-results-wrapper relative">
+                    <div id="explorer-loading-spinner" class="loading-overlay hidden">
+                        <div class="spinner small"></div>
+                    </div>
+
+                    <table class="explorer-table w-full">
+                        <thead>
+                            <tr>
+                                <th class="sortable" data-sort="severity">المستوى <span class="sort-icon">⇅</span></th>
+                                <th class="sortable" data-sort="target">الهدف <span class="sort-icon">⇅</span></th>
+                                <th>الثغرة</th>
+                                <th>الأداة</th>
+                                <th class="sortable text-center" data-sort="created_at">التاريخ <span
+                                        class="sort-icon">⇅</span></th>
+                            </tr>
+                        </thead>
+                        <tbody id="explorer-findings-tbody">
+                            <!-- Rows go here -->
+                        </tbody>
+                    </table>
+
+                    <!-- Empty State -->
+                    <div id="explorer-empty-state" class="empty-state hidden">
+                        <p class="text-muted text-xs">لم يتم العثور على نتائج تطابق الفلاتر.</p>
+                    </div>
+
+                    <!-- Error State -->
+                    <div id="explorer-error-state" class="error-banner hidden">
+                        <p class="text-xs">فشل تحميل البيانات بالكامل.</p>
+                        <button id="retry-explorer-btn" class="text-link text-xs">إعادة المحاولة</button>
+                    </div>
+                </div>
+
+                <!-- 6.3 Pagination Controls -->
+                <div class="explorer-footer mt-4 flex justify-between items-center">
+                    <div id="explorer-pagination-info" class="text-xxs text-muted">الصفحة 1 من 1</div>
+                    <div class="pagination-btns flex gap-2">
+                        <button id="prev-page-btn" class="secondary text-xxs" disabled>السابق</button>
+                        <button id="next-page-btn" class="secondary text-xxs" disabled>التالي</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+
+        <!-- 8. Trends Placeholder Section -->
+        <div class="grid-column">
+            <section class="glass-card section-container placeholder-card" id="trends-placeholder">
+                <div class="placeholder-content">
+                    <span class="placeholder-icon">📈</span>
+                    <h4>اتجاهات النشاط</h4>
+                    <p class="text-xs text-muted">قريباً: تحليلات مرئية لخط الزمن والتقدم.</p>
+                </div>
+            </section>
+        </div>
+
+
+    </div>
+    {% endblock %}
+
+    {% block scripts %}
+    <script src="{{ url_for('static', path='/js/dashboard.js') }}"></script>
+    {% endblock %}

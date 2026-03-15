@@ -1,0 +1,350 @@
+# 🛡️ هيكلية مشروع CyberGuard-AI — دليل شامل
+
+> آخر تحديث: 2026-03-05
+
+---
+
+## الجذر `/cyberguard-ai/`
+
+| الملف | الوصف |
+|-------|-------|
+| `main.py` | نقطة الدخول الرئيسية للتطبيق |
+| `config.yaml` | إعدادات التطبيق العامة (النماذج، المسارات، الحدود) |
+| `.env` / `.env.example` | متغيرات البيئة (مفاتيح API، أسرار التشفير، Telegram) |
+| `requirements.txt` | مكتبات Python المطلوبة |
+| `pyproject.toml` | إعدادات المشروع والاختبارات (pytest) |
+| `preflight_check.py` | فحص تمهيدي للتأكد من جاهزية النظام قبل التشغيل |
+| `README.md` | وثائق المشروع الرئيسية |
+| `LICENSE` | رخصة المشروع |
+
+---
+
+## 📁 `core/` — المحرك الأساسي (50 ملف)
+
+المحرك المركزي للفحص والتحليل والاستدلال.
+
+### الاكتشاف والفحص
+| الملف | الوصف |
+|-------|-------|
+| `discovery.py` | محرك اكتشاف الأهداف — زحف الويب، استخراج URLs والنماذج |
+| `discovery_orchestrator.py` | **أكبر ملف (90KB)** — ينسّق مراحل الفحص RT0→RT5 بالكامل |
+| `discovery_orchestrator_v2.py` | إصدار محسّن من المنسّق مع تحسينات الأداء |
+| `async_discovery.py` | اكتشاف غير متزامن (Async) لتسريع الزحف |
+| `exploration_library.py` | مكتبة أنماط الاستكشاف وتقنيات الاختبار |
+
+### الأدوات والمحولات `core/tool_adapters/`
+| الملف | الوصف |
+|-------|-------|
+| `base.py` | الواجهة الأساسية لجميع محولات الأدوات (Abstract Base) |
+| `sqlmap_adapter.py` | محول SQLMap — يشغّل اختبارات SQL Injection |
+| `nmap_adapter.py` | محول Nmap — فحص المنافذ والخدمات |
+| `curl_adapter.py` | محول cURL — إرسال طلبات HTTP مخصصة |
+| `security_headers_analyzer.py` | تحليل ترويسات الأمان (CSP, HSTS, X-Frame) |
+| `semantic_adapter.py` | محول دلالي — يستخدم AI لتحليل الاستجابات |
+
+### التحليل والتصنيف
+| الملف | الوصف |
+|-------|-------|
+| `classifier.py` | تصنيف الثغرات حسب النوع والخطورة |
+| `tool_classifier.py` | تصنيف الأدوات المناسبة لكل نوع اختبار |
+| `correlation.py` | ربط النتائج من أدوات مختلفة لتأكيد الثغرات |
+| `multi_vector_analyzer.py` | تحليل متعدد المتجهات — يجمع نتائج عدة أساليب |
+| `post_filter.py` | تصفية النتائج الإيجابية الزائفة (False Positives) |
+| `validation_layer.py` | طبقة تحقق إضافية من صحة النتائج |
+| `validator.py` | التحقق النهائي من الثغرات المكتشفة |
+
+### الذكاء الاصطناعي والاستدلال
+| الملف | الوصف |
+|-------|-------|
+| `model_loader.py` | تحميل وإدارة نماذج AI (Ollama/Gemini) |
+| `advanced_reasoning.py` | استدلال متقدم — تحليل عميق باستخدام LLM |
+| `latent_mas.py` | نظام الوكلاء المتعددين الكامنين (Latent MAS) |
+| `exploit_generator.py` | توليد PoC واستغلالات تجريبية |
+| `dynamic_steps.py` | خطوات فحص ديناميكية تتكيف مع الهدف |
+
+### الأمان والتشفير
+| الملف | الوصف |
+|-------|-------|
+| `auth.py` | مصادقة المستخدمين — JWT، تشفير كلمات المرور |
+| `crypto_utils.py` | أدوات تشفير — HMAC، تجزئة آمنة |
+| `telegram_2fa.py` | مصادقة ثنائية عبر Telegram |
+| `integrity_guard.py` | حماية سلامة البيانات والملفات |
+| `execution_signature.py` | توقيع رقمي لعمليات التنفيذ |
+
+### البنية التحتية
+| الملف | الوصف |
+|-------|-------|
+| `config.py` | تحميل الإعدادات من `.env` والتحقق منها |
+| `logging_config.py` | إعداد نظام التسجيل (Logging) |
+| `health_check.py` | فحص صحة النظام — DB، أدوات، ذاكرة |
+| `cache_manager.py` | إدارة التخزين المؤقت للنتائج |
+| `sandbox_executor.py` | تنفيذ الأوامر في بيئة معزولة (Sandbox) |
+| `playwright_worker.py` | عامل Playwright — تشغيل متصفح headless |
+| `gates.py` | بوابات التحكم في تدفق الفحص |
+| `install_gate.py` | بوابة تثبيت الأدوات — موافقة/رفض تلقائي |
+| `traffic_budget.py` | ميزانية حركة المرور — تحديد عدد الطلبات |
+
+### التقارير والأدلة
+| الملف | الوصف |
+|-------|-------|
+| `evidence_collector.py` | جمع الأدلة من كل مرحلة فحص |
+| `finding_contract.py` | عقد البيانات للثغرات المكتشفة |
+| `report_generator.py` | توليد تقارير Markdown |
+| `report_enhancer.py` | تحسين التقارير بتحليل AI |
+| `decision_artifacts.py` | تسجيل قرارات الوكلاء وأسبابها |
+| `observations.py` | ملاحظات الفحص وتتبع الحالة |
+
+### التغذية الراجعة والتعلم
+| الملف | الوصف |
+|-------|-------|
+| `feedback_collector.py` | جمع ملاحظات المستخدم على النتائج |
+| `rejection_feedback.py` | تتبع النتائج المرفوضة للتعلم منها |
+| `knowledge_base.py` | قاعدة المعرفة — أنماط معروفة |
+| `knowledge_mapper.py` | ربط المعرفة بأنماط الهجوم |
+| `audit.py` | تسجيل مسار التدقيق |
+| `audit_trail.py` | مسار تدقيق مفصل لكل عملية |
+| `trace.py` | تتبع تنفيذ العمليات |
+| `output_utils.py` | أدوات تنسيق المخرجات |
+| `hybrid_runtime.py` | وقت تشغيل هجين (محلي + Docker) |
+| `offline_pipeline.py` | خط أنابيب للعمل بدون اتصال |
+| `sqlmap_professional.py` | تكامل SQLMap المتقدم |
+
+---
+
+## 📁 `agents/` — وكلاء الذكاء الاصطناعي (9 ملفات)
+
+| الملف | الوصف |
+|-------|-------|
+| `__init__.py` | تسجيل الوكلاء وإدارة دورة حياتهم |
+| `scanner.py` | **وكيل الماسح الرئيسي** — ينفذ الفحص الأمني الكامل |
+| `scanner_v2.py` | إصدار محسّن من وكيل الماسح |
+| `planner.py` | **وكيل التخطيط** — يضع خطة الفحص ويحدد الأدوات |
+| `critic.py` | **وكيل الناقد** — يراجع النتائج ويحدد False Positives |
+| `critic_v2_base.py` | الواجهة الأساسية للناقد v2 |
+| `critic_v3_enhancements.py` | تحسينات الناقد v3 — تحليل أعمق |
+| `solver.py` | **وكيل الحل** — يقترح إصلاحات للثغرات |
+| `refiner.py` | **وكيل التحسين** — يحسّن جودة التقرير النهائي |
+
+---
+
+## 📁 `ui/` — واجهات المستخدم
+
+### `ui/web/` — تطبيق الويب (FastAPI)
+
+#### الملفات الرئيسية
+| الملف | الوصف |
+|-------|-------|
+| `app.py` | **التطبيق الرئيسي (60KB)** — FastAPI app، مسارات HTML، WebSocket، RedTeam API |
+| `middleware.py` | وسيط الأمان — CSRF، Rate Limiting، CSP، Admin IP |
+| `auth_routes.py` | مسارات المصادقة — تسجيل دخول/خروج، إعادة تعيين كلمة المرور، 2FA |
+| `user_routes.py` | مسارات المستخدم — التقارير، تنزيل PDF، توليد التقارير |
+| `admin_routes.py` | مسارات الإدارة — إدارة المستخدمين والنظام |
+| `dashboard_routes.py` | مسارات لوحة المعلومات — KPI، مقاييس، قوائم التقارير |
+| `analytics_routes.py` | **[جديد]** مسارات التحليلات — `/api/analytics/summary` |
+| `compat_routes.py` | مسارات التوافق الخلفي |
+| `api_logging.py` | وسيط تسجيل طلبات API |
+
+#### القوالب `ui/web/templates/`
+| الملف | الوصف |
+|-------|-------|
+| `base.html` | القالب الأساسي — القائمة الجانبية، الهيكل العام |
+| `analytics.html` | **[جديد]** الصفحة الرئيسية — تحليلات + رسوم بيانية + حالة النظام |
+| `dashboard.html` | لوحة التحكم الأصلية — عرض الفحوصات النشطة |
+| `unified_dashboard.html` | لوحة التحكم الموحدة — فحص + RedTeam + تحليلات متقدمة |
+| `login.html` | صفحة تسجيل الدخول مع 2FA |
+| `reset.html` | إعادة تعيين كلمة المرور |
+| `profile.html` | الملف الشخصي للمستخدم |
+| `admin.html` | لوحة الإدارة |
+| `settings.html` | إعدادات المستخدم (النموذج، الإشعارات) |
+| `reports.html` | صفحة قائمة التقارير |
+| `reports_list.html` | قائمة التقارير المفصلة |
+| `report_detail.html` | عرض تقرير مفرد بصيغة HTML |
+| `attack_map.html` | خريطة الهجوم التفاعلية |
+| `health_status.html` | صفحة حالة النظام المفصلة |
+| `redteam_dashboard.html` | لوحة تحكم الفريق الأحمر |
+| `dashboard_enhanced.html` | لوحة تحكم محسّنة |
+
+#### JavaScript `ui/web/static/js/`
+| الملف | الوصف |
+|-------|-------|
+| `layout.js` | **منطق عام** — `secureFetch()`، CSRF، ثيم، قائمة جانبية |
+| `analytics.js` | **[جديد]** Chart.js — رسوم الخطورة/الاتجاهات، بطاقات KPI |
+| `dashboard.js` | منطق لوحة التحكم — بدء فحص، WebSocket، حالة |
+| `admin.js` | منطق صفحة الإدارة — CRUD مستخدمين |
+| `profile.js` | منطق الملف الشخصي — تغيير الاسم/كلمة المرور |
+| `attack_map.js` | خريطة الهجوم التفاعلية — رسم بياني D3/Canvas |
+
+#### CSS `ui/web/static/css/`
+| الملف | الوصف |
+|-------|-------|
+| `styles.css` | النمط العام — متغيرات، ثيم داكن/فاتح، مكونات |
+| `unified_dashboard.css` | أنماط لوحة التحكم الموحدة |
+
+### `ui/reporting/` — نظام التقارير
+| الملف | الوصف |
+|-------|-------|
+| `schema.py` | **العقد الصارم (SSoT)** — `SecurityReportContractV2`، `Finding`، `ScanMetadata` |
+| `report_builder.py` | **بنّاء التقرير** — يجمع البيانات من evidence_packs ويبني Contract |
+| `pdf_template.py` | **قالب PDF الاحترافي** — A4، Unicode font، ألوان، charts |
+| `generator.py` | مولّد التقارير — واجهة بسيطة |
+
+### `ui/pipeline_bridge.py` — جسر خط الأنابيب
+يربط واجهة الويب بمحرك الفحص الأساسي.
+
+### `ui/reporting_bridge.py` — جسر التقارير
+يربط نتائج الفحص بنظام التقارير.
+
+---
+
+## 📁 `redteam/` — محرك الفريق الأحمر (5 ملفات)
+
+| الملف | الوصف |
+|-------|-------|
+| `orchestrator.py` | منسّق الحملات — إنشاء وإدارة حملات RedTeam |
+| `cli.py` | واجهة سطر أوامر للفريق الأحمر |
+| `sandbox.py` | بيئة معزولة لتنفيذ الاختبارات الهجومية |
+| `safety.py` | قيود الأمان — منع الضرر غير المقصود |
+| `scoring.py` | نظام تسجيل النقاط للنتائج |
+
+---
+
+## 📁 `storage/` — طبقة التخزين (6 ملفات)
+
+| الملف | الوصف |
+|-------|-------|
+| `database.py` | **قاعدة البيانات الرئيسية (31KB)** — SQLite، جلسات، مستخدمين، تقارير |
+| `vector_db.py` | قاعدة بيانات متجهية (ChromaDB) للبحث الدلالي |
+| `knowledge_shaper.py` | تشكيل المعرفة — تحويل البيانات الخام لمعرفة منظمة |
+| `internet_fetcher.py` | جلب بيانات من الإنترنت |
+| `cyberguard.db` | ملف قاعدة البيانات SQLite |
+
+---
+
+## 📁 `compliance/` — الامتثال والتدقيق (5 ملفات)
+
+| الملف | الوصف |
+|-------|-------|
+| `__init__.py` | تسجيل وحدات الامتثال |
+| `audit_trail.py` | مسار تدقيق كامل — يسجل كل عملية |
+| `data_classifier.py` | تصنيف البيانات (حساسة، عامة، سرية) |
+| `execution_signature.py` | توقيع تنفيذ — إثبات أن الفحص تم فعلاً |
+| `reporting.py` | تقارير الامتثال — OWASP، PCI-DSS |
+
+---
+
+## 📁 `runtimes/` — بيئات التشغيل (4 ملفات)
+
+| الملف | الوصف |
+|-------|-------|
+| `docker_runtime.py` | **تشغيل الأدوات داخل Docker** — Kali Linux container |
+| `Dockerfile.kali` | صورة Docker — Kali Linux مع أدوات الفحص |
+| `Dockerfile.kali.full` | صورة كاملة — تشمل جميع الأدوات |
+| `__init__.py` | تسجيل بيئات التشغيل |
+
+---
+
+## 📁 `scripts/` — أدوات وسكربتات (24 ملف)
+
+| الملف | الوصف |
+|-------|-------|
+| `run_evidence_scan.py` | **السكربت الرئيسي للفحص (106KB)** — التنفيذ الكامل |
+| `bootstrap_admin.py` | إنشاء حساب المدير الأول |
+| `run_web.cmd` / `run_web.ps1` | تشغيل السيرفر |
+| `build_kali_full.ps1` | بناء صورة Docker كاملة |
+| `setup_assets.py` | إعداد الملفات الثابتة |
+| `check_no_inline_assets.py` | فحص أمان CSP — لا inline JS/CSS |
+| `validator.py` | أداة تحقق مستقلة |
+| `test_*.py` | اختبارات متنوعة (curl, gating, purity, telegram...) |
+
+---
+
+## 📁 `evidence_packs/` — حزم الأدلة (3537 عنصر)
+
+كل حزمة أدلة هي مجلد يحتوي نتائج فحص كامل:
+```
+evidence_pack_YYYYMMDD_HHMMSS_target_scan_XXXX/
+├── scan_result.json        ← نتيجة الفحص الرئيسية
+├── findings.json           ← الثغرات المكتشفة (claims)
+├── validator_output.json   ← نتائج التحقق
+├── scan_state.json         ← حالة مراحل RT0-RT5
+├── report.md               ← تقرير Markdown
+├── report.pdf              ← تقرير PDF
+├── discovery_results.json  ← نتائج الاكتشاف
+└── tool_outputs/           ← مخرجات كل أداة
+```
+
+---
+
+## 📁 `config/` — ملفات الإعدادات
+
+| الملف | الوصف |
+|-------|-------|
+| `execution_signature.json` | توقيع التنفيذ الحالي |
+
+---
+
+## 📁 `docs/` — الوثائق
+
+| الملف | الوصف |
+|-------|-------|
+| `zero_hallucination_policy.md` | سياسة عدم الهلوسة — قيود صارمة على AI |
+
+---
+
+## 📁 `tests/` — الاختبارات (241 ملف)
+
+اختبارات شاملة تغطي: الاكتشاف، المحولات، الوكلاء، الأمان، التكامل.
+
+---
+
+## 🏗️ مخطط المعمارية العام
+
+```mermaid
+graph TB
+    subgraph "🌐 واجهة الويب (FastAPI)"
+        APP["app.py<br/>التطبيق الرئيسي"]
+        MW["middleware.py<br/>CSRF + Rate Limit"]
+        AUTH["auth_routes.py<br/>مصادقة"]
+        DASH["dashboard_routes.py"]
+        ANAL["analytics_routes.py<br/>التحليلات"]
+        USR["user_routes.py<br/>PDF + تقارير"]
+    end
+
+    subgraph "🤖 الوكلاء"
+        PLAN["planner.py<br/>التخطيط"]
+        SCAN["scanner.py<br/>الفحص"]
+        CRIT["critic.py<br/>النقد"]
+        SOLV["solver.py<br/>الحلول"]
+    end
+
+    subgraph "⚙️ المحرك الأساسي"
+        DISC["discovery_orchestrator.py<br/>RT0→RT5"]
+        TOOLS["tool_adapters/<br/>SQLMap, Nmap, cURL"]
+        VALID["validator.py<br/>التحقق"]
+        EVID["evidence_collector.py<br/>جمع الأدلة"]
+    end
+
+    subgraph "📊 التقارير"
+        RB["report_builder.py<br/>بناء العقد"]
+        PDF["pdf_template.py<br/>قالب PDF"]
+        SCH["schema.py<br/>SSoT Contract"]
+    end
+
+    subgraph "💾 التخزين"
+        DB["database.py<br/>SQLite"]
+        VDB["vector_db.py<br/>ChromaDB"]
+        EP["evidence_packs/<br/>حزم الأدلة"]
+    end
+
+    APP --> MW --> AUTH
+    APP --> DASH
+    APP --> ANAL
+    APP --> USR --> RB --> PDF
+    RB --> SCH
+    RB --> EP
+    PLAN --> SCAN --> DISC
+    DISC --> TOOLS
+    SCAN --> CRIT --> VALID
+    VALID --> EVID --> EP
+    APP --> DB
+```

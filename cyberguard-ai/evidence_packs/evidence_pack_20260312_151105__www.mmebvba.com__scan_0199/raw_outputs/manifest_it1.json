@@ -1,0 +1,43 @@
+{
+    "target": "https://www.mmebvba.com/",
+    "scan_id": "0199",
+    "iteration": 1,
+    "timestamp": "2026-03-12T15:11:20.459355",
+    "files": [
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 78,
+            "sha256": "a9ca75080ea641d2db0344e1346b469bd4cf109dc059173d184cb0da92b11aa7",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 4812,
+            "sha256": "8fd51c4119f9a01e7e2f875afc080b967f718fdd0a66c987d089c2991d06c7bb",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [],
+    "canonical_aliases": [
+        {
+            "alias": "curl_robots_itRT1.txt",
+            "points_to": "curl_robots_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_security_headers_itRT1.txt",
+            "points_to": "curl_security_headers_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_sitemap_itRT1.txt",
+            "points_to": "curl_sitemap_raw_itRT1.txt"
+        },
+        {
+            "alias": "nmap_scripts_safe_itRT1.txt",
+            "points_to": "nmap_scripts_safe_raw_itRT1.txt"
+        }
+    ]
+}

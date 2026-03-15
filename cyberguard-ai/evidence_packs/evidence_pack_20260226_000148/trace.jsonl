@@ -1,0 +1,2 @@
+{"action": "traffic_budget_init", "iteration": 0, "meta": {}, "pack_id": "evidence_pack_20260226_000148", "reason": "Budget init: max=400 rate=2.0", "refs": {}, "stage": "system", "status": "OK", "ts": "2026-02-25T21:01:48.313826Z"}
+{"action": "start", "iteration": 0, "meta": {}, "pack_id": "evidence_pack_20260226_000148", "reason": "Scan session initialized", "refs": {}, "stage": "system", "status": "OK", "ts": "2026-02-25T21:01:53.718267Z"}

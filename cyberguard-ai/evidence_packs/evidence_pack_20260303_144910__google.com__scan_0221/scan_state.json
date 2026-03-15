@@ -1,0 +1,64 @@
+{
+    "pack_id": "evidence_pack_20260303_144910__google.com__scan_0221",
+    "scan_id": "0221",
+    "scan_notes": "",
+    "target": "https://google.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-03T11:49:12.057133+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-03T11:52:19.202418+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-03T11:52:19.204496+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-03T11:52:38.596954+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-03T11:52:38.599111+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-03T11:52:44.098813+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-03T11:52:44.100946+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-03T11:52:45.175246+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-03-03T11:52:45.502725+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "SUCCESS",
+    "updated_at": "2026-03-03T11:52:45.511289+00:00",
+    "error": null,
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

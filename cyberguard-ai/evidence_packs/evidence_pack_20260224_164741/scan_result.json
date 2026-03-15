@@ -1,0 +1,23 @@
+{
+    "analysis_text": "\u062a\u0645 \u0627\u0643\u062a\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635 \u0628\u0646\u062c\u0627\u062d. \u0644\u0627 \u062a\u0648\u062c\u062f \u062b\u063a\u0631\u0627\u062a \u0645\u0624\u0643\u062f\u0629 \u0628\u0646\u0627\u0621\u064b \u0639\u0644\u0649 \u0627\u0644\u0623\u062f\u0644\u0629. (\u062a\u0648\u0642\u0641 \u0645\u0628\u0643\u0631: NO_SURFACE_AFTER_RECON)",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "353197198095cec27e59b3d621ded4f58b8ab089146b2f47e874419bc6f7e0e4",
+    "contract_version": "cg.contract.scan.v1",
+    "exit_code": 0,
+    "failure_reason": null,
+    "findings_count": 0,
+    "manifest_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_164741\\raw_outputs\\manifest_it1.json",
+    "manifest_path_rel": "raw_outputs\\manifest_it1.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_164741",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260224_164741",
+    "status": "success",
+    "target": "http://testphp.vulnweb.com",
+    "termination_reason": "NO_SURFACE_AFTER_RECON",
+    "timestamp": "2026-02-24T13:48:03.568587Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "warnings": [],
+    "zip_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_164741.zip"
+}

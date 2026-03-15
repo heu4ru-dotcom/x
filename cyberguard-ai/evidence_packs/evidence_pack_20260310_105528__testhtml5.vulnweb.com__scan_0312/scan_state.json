@@ -1,0 +1,77 @@
+{
+    "pack_id": "evidence_pack_20260310_105528__testhtml5.vulnweb.com__scan_0312",
+    "scan_id": "0312",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-10T07:56:05.379539+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-10T07:56:51.482668+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-10T07:56:51.492027+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-10T07:58:19.811095+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-10T07:58:19.826464+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-10T08:00:42.303666+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-10T08:01:02.904595+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-10T08:02:04.635826+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "START",
+            "ts": "2026-03-10T08:02:04.650684+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "DONE",
+            "ts": "2026-03-10T08:02:30.869318+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-03-10T08:05:28.534632+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "DONE",
+            "ts": "2026-03-10T08:05:28.628457+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "SUCCESS",
+    "updated_at": "2026-03-10T08:05:28.642794+00:00",
+    "error": null,
+    "termination_reason": null
+}

@@ -1,0 +1,21 @@
+{
+  "promoted_attack_candidates_count": 100,
+  "executed_attacks_count": 0,
+  "sqlmap_candidates_count": 0,
+  "lightweight_http_probe_count": 0,
+  "candidates_by_type": {
+    "echo_test": 3,
+    "sqli": 1,
+    "xss": 1
+  },
+  "attacks_by_endpoint": {
+    "/missions/playit/extbasic/0": 1,
+    "/missions/playit/stego/0": 1,
+    "/user/login": 1
+  },
+  "attack_findings_before_rt5": 0,
+  "attack_sources_summary": {
+    "fuzzing_engine": 0,
+    "sqlmap": 0
+  }
+}

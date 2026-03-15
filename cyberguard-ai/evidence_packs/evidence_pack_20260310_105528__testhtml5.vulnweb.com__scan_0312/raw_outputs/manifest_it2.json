@@ -1,0 +1,107 @@
+{
+    "target": "testhtml5.vulnweb.com",
+    "scan_id": "0312",
+    "iteration": 2,
+    "timestamp": "2026-03-10T10:58:21.960600",
+    "files": [
+        {
+            "name": "rt2_http_options.txt",
+            "path": "raw_outputs/rt2_http_options.txt",
+            "tool": "curl_options",
+            "bytes": 272,
+            "sha256": "a13ab0b2b99822d6514a6a09a9e7bd29ed1f5dc4dfe252444a4be8670a433bbc",
+            "execution_ref": "rt2_http_options"
+        },
+        {
+            "name": "rt2_admin_head.txt",
+            "path": "raw_outputs/rt2_admin_head.txt",
+            "tool": "curl_auth_check",
+            "bytes": 335,
+            "sha256": "047cdfbe661a1058ec53de7f8444d90c1a3b103823ac4339a63ec406a2c02d57",
+            "execution_ref": "rt2_admin_head"
+        },
+        {
+            "name": "rt2_login_head.txt",
+            "path": "raw_outputs/rt2_login_head.txt",
+            "tool": "curl_login_check",
+            "bytes": 285,
+            "sha256": "32f5720fc8db0828e3cdcaddbc92909ceb15c2709152c263e85bb5962702ebc5",
+            "execution_ref": "rt2_login_head"
+        },
+        {
+            "name": "rt2_home_html.txt",
+            "path": "raw_outputs/rt2_home_html.txt",
+            "tool": "curl_home_body",
+            "bytes": 7268,
+            "sha256": "db2b0dd2db5e7ddc8337ae6df71b9d8a0d9d9000712d257ee9323119ede32af6",
+            "execution_ref": "rt2_home_html"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 2086,
+            "sha256": "26e53459b841dcf18d6c6a87d1527d9dd9bad4987b3f51622dca77523cfd49c9",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 18798,
+            "sha256": "182a8ff7c9741190face11b25c98097a9deda126ed5783050fa7e2acf427369c",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt2_http_options",
+            "tool": "curl_options",
+            "command": "curl -X OPTIONS -I -k http://testhtml5.vulnweb.com",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T10:58:21.970360",
+            "duration": 0,
+            "exit_code": -1,
+            "produced_files": [
+                "rt2_http_options.txt"
+            ]
+        },
+        {
+            "id": "rt2_admin_head",
+            "tool": "curl_auth_check",
+            "command": "curl -I -k http://testhtml5.vulnweb.com/admin",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T10:58:21.975787",
+            "duration": 0,
+            "exit_code": -1,
+            "produced_files": [
+                "rt2_admin_head.txt"
+            ]
+        },
+        {
+            "id": "rt2_login_head",
+            "tool": "curl_login_check",
+            "command": "curl -I -k http://testhtml5.vulnweb.com/login",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T10:58:21.980671",
+            "duration": 0,
+            "exit_code": -1,
+            "produced_files": [
+                "rt2_login_head.txt"
+            ]
+        },
+        {
+            "id": "rt2_home_html",
+            "tool": "curl_home_body",
+            "command": "curl -s -L -k http://testhtml5.vulnweb.com/",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T10:58:21.981675",
+            "duration": 0,
+            "exit_code": -1,
+            "produced_files": [
+                "rt2_home_html.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

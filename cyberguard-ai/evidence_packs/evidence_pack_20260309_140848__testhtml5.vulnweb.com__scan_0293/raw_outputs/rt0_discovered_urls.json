@@ -1,0 +1,64 @@
+{
+  "url_list": [
+    "http://testhtml5.vulnweb.com/",
+    "http://testhtml5.vulnweb.com/static/app/app.js",
+    "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+    "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+    "http://testhtml5.vulnweb.com/static/app/post.js",
+    "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+    "http://testhtml5.vulnweb.com/static/css/style.css"
+  ],
+  "param_templates": [],
+  "count": 7,
+  "urls": [
+    {
+      "url": "http://testhtml5.vulnweb.com/",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/app.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/post.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/css/style.css",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    }
+  ]
+}

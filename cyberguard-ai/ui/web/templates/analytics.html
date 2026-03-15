@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+
+{% block title %}التحليلات الأمنية — CyberGuard-AI{% endblock %}
+
+{% block head %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="{{ url_for('static', path='/css/unified_dashboard.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="unified-dashboard-container">
+
+    <!-- ══════════ Header ══════════ -->
+    <header class="page-header mb-10">
+        <h1>📊 التحليلات المتقدمة</h1>
+        <p class="text-muted">رؤى متعمقة حول الثغرات والتهديدات والأنماط — مباشرة من بيانات التقارير.</p>
+    </header>
+
+    <!-- ══════════ Section 1: KPI Summary ══════════ -->
+    <section class="stats-row" id="kpi-section">
+        <div class="glass-card stat-card">
+            <span class="stat-label">🔍 إجمالي الفحوصات</span>
+            <span class="stat-value" id="kpi-scans">—</span>
+        </div>
+        <div class="glass-card stat-card">
+            <span class="stat-label">📈 معدل النجاح</span>
+            <span class="stat-value" id="kpi-accuracy">—</span>
+        </div>
+        <div class="glass-card stat-card critical-card">
+            <span class="stat-label">🔴 حرجة</span>
+            <span class="stat-value" id="kpi-critical">—</span>
+        </div>
+        <div class="glass-card stat-card high-card">
+            <span class="stat-label">🟠 عالية</span>
+            <span class="stat-value" id="kpi-high">—</span>
+        </div>
+        <div class="glass-card stat-card medium-card">
+            <span class="stat-label">🟡 متوسطة</span>
+            <span class="stat-value" id="kpi-medium">—</span>
+        </div>
+    </section>
+
+    <!-- ══════════ Section 2: Charts ══════════ -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem;">
+        <!-- Severity Distribution Chart -->
+        <div class="glass-card">
+            <h3 style="margin-bottom: 1rem;">توزيع مستويات الخطورة</h3>
+            <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem;"
+                id="severity-legend"></div>
+            <canvas id="severity-chart" height="300"></canvas>
+        </div>
+
+        <!-- Vulnerability Trend Chart -->
+        <div class="glass-card">
+            <h3 style="margin-bottom: 1rem;">اتجاهات الثغرات</h3>
+            <canvas id="trend-chart" height="300"></canvas>
+        </div>
+    </div>
+
+    <!-- ══════════ Section 3: Top Vulnerabilities ══════════ -->
+    <div class="glass-card" style="margin-top: 2rem;">
+        <h3 style="margin-bottom: 1rem;">الثغرات الأكثر انتشاراً</h3>
+        <div id="top-vulns" class="vulnerability-list">
+            <div class="empty-state text-center py-5">
+                <p class="text-muted">جاري تحميل البيانات...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════ Section 4: Reports Table ══════════ -->
+    <section class="glass-card" style="margin-top: 2rem;">
+        <div class="scan-section-header">
+            <div class="avatar-initials avatar-success">📋</div>
+            <div>
+                <h2 class="m-0">جميع التقارير</h2>
+                <p class="text-xs text-muted">تفاصيل كل حزمة أدلة تم تحليلها.</p>
+            </div>
+        </div>
+
+        <div style="overflow-x: auto; margin-top: 1rem;">
+            <table class="data-table" id="reports-table" style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr>
+                        <th style="text-align: right; padding: 0.75rem;">الحزمة</th>
+                        <th style="text-align: right; padding: 0.75rem;">الهدف</th>
+                        <th style="text-align: right; padding: 0.75rem;">التاريخ</th>
+                        <th style="text-align: right; padding: 0.75rem;">الخطورة</th>
+                        <th style="text-align: right; padding: 0.75rem;">الدقة</th>
+                        <th style="text-align: center; padding: 0.75rem;">إجراءات</th>
+                    </tr>
+                </thead>
+                <tbody id="reports-tbody">
+                    <tr>
+                        <td colspan="6" class="text-center text-muted" style="padding: 2rem;">
+                            جاري تحميل البيانات...
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ══════════ Section 5: System Health ══════════ -->
+    <section class="glass-card" style="margin-top: 2rem;" id="health-section">
+        <div class="scan-section-header">
+            <div class="avatar-initials avatar-primary">💊</div>
+            <div>
+                <h2 class="m-0">حالة النظام</h2>
+                <p class="text-xs text-muted">معلومات حول صحة الخدمات والمكونات.</p>
+            </div>
+        </div>
+
+        <div id="health-content" style="margin-top: 1rem;">
+            <div class="stats-row">
+                <div class="glass-card stat-card">
+                    <span class="stat-label">الحالة العامة</span>
+                    <span class="stat-value" id="health-status">—</span>
+                </div>
+                <div class="glass-card stat-card">
+                    <span class="stat-label">وقت التشغيل</span>
+                    <span class="stat-value" id="health-uptime">—</span>
+                </div>
+                <div class="glass-card stat-card">
+                    <span class="stat-label">إصدار النظام</span>
+                    <span class="stat-value" id="health-version">—</span>
+                </div>
+                <div class="glass-card stat-card">
+                    <span class="stat-label">قاعدة البيانات</span>
+                    <span class="stat-value" id="health-db">—</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', path='/js/analytics.js') }}"></script>
+{% endblock %}

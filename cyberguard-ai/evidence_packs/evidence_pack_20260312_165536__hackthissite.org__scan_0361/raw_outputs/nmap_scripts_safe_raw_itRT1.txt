@@ -1,0 +1,48 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-12 14:00 +0000
+Nmap scan report for hackthissite.org (137.74.187.100)
+Host is up (0.032s latency).
+Other addresses for hackthissite.org (not scanned): 137.74.187.101 137.74.187.102 137.74.187.104 137.74.187.103
+
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+| http-headers: 
+|   Date: Thu, 12 Mar 2026 14:01:08 GMT
+|   Upgrade: h2,h2c
+|   Connection: Upgrade, close
+|   Set-Cookie: HackThisSite=9vhics6c0r0uj9j6ck56qp9ki0; expires=Fri, 13-Mar-2026 14:01:08 GMT; path=/
+|   Expires: Thu, 19 Nov 1981 08:52:00 GMT
+|   Cache-Control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+|   Pragma: no-cache
+|   Onion-Location: http://hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion/
+|   Vary: Accept-Encoding
+|   Transfer-Encoding: chunked
+|   Content-Type: text/html
+|   Content-Language: en
+|   Server: HackThisSite
+|   Access-Control-Allow-Origin: *
+|   Content-Security-Policy: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce
+|   Referrer-Policy: origin-when-cross-origin
+|   X-XSS-Protection: 0
+|   Feature-Policy: fullscreen *
+|   Public-Key-Pins-Report-Only: pin-sha256="YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg="; pin-sha256="Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys="; max-age=2592000; includeSubDomains; report-uri="https://hackthissite.report-uri.com/r/d/hpkp/reportOnly"
+|   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+|   Report-To: {"group":"default","max_age":31536000,"endpoints":[{"url":"https://hackthissite.report-uri.com/a/d/g"}],"include_subdomains":true}
+|   NEL: {"report_to":"default","max_age":31536000,"include_subdomains":true,"success_fraction":0.0,"failure_fraction":0.1}
+|   
+|_  (Request type: GET)
+|_http-title: Hack This Site
+| ssl-cert: Subject: commonName=hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion
+| Subject Alternative Name: DNS:hackthissite.org, DNS:www.hackthissite.org, DNS:hackthisjogneh42n5o7gbzrewxee3vyu6ex37ukyvdw6jm66npakiyd.onion
+| Issuer: commonName=HARICA DV TLS RSA/organizationName=Hellenic Academic and Research Institutions CA/countryName=GR
+| Public Key type: rsa
+| Public Key bits: 4096
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2025-03-25T04:43:22
+| Not valid after:  2026-03-25T04:43:22
+| MD5:     d7af 6ce2 af75 a95a 6b71 a576 a15d 01ca
+| SHA-1:   3fce 023d 5383 4831 e471 434a 3a99 cdac 06af e20c
+|_SHA-256: 13bc 8464 47cd 274b 8883 e3ff f962 fb99 1105 e88f 4f35 1e69 6bf6 3d17 f04f 3b7c
+
+Nmap done: 1 IP address (1 host up) scanned in 25.10 seconds
+

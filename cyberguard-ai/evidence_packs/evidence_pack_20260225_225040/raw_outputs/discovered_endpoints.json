@@ -1,0 +1,142 @@
+[
+  {
+    "path": "/",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/ajax/like",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/forgotpw",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/login",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/static/app/app.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/static/app/controllers/controllers.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/static/app/libs/sessvars.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/static/app/post.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/static/app/services/itemsService.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/static/css/style.css",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com"
+    ]
+  }
+]

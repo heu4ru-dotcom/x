@@ -1,0 +1,63 @@
+{
+    "target": "https://www.hackthissite.org/",
+    "scan_id": "0364",
+    "iteration": 3,
+    "timestamp": "2026-03-12T17:35:53.190836",
+    "files": [
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 62152,
+            "sha256": "8a699251e8c08212764adc85110d522e8373f5aaa72b244da124a756dbc72f98",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 37444,
+            "sha256": "bcffa9eacc9f0073c9a7e51373a5f47f8e9f167e590916da4312343a931c1ab0",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [],
+    "canonical_aliases": [
+        {
+            "alias": "attack_engine_itRT3.txt",
+            "points_to": "attack_engine_raw_itRT3.txt"
+        },
+        {
+            "alias": "curl_auth_check_itRT2.txt",
+            "points_to": "curl_auth_check_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_home_body_itRT2.txt",
+            "points_to": "curl_home_body_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_login_check_itRT2.txt",
+            "points_to": "curl_login_check_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_options_itRT2.txt",
+            "points_to": "curl_options_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_robots_itRT1.txt",
+            "points_to": "curl_robots_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_security_headers_itRT1.txt",
+            "points_to": "curl_security_headers_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_sitemap_itRT1.txt",
+            "points_to": "curl_sitemap_raw_itRT1.txt"
+        },
+        {
+            "alias": "nmap_scripts_safe_itRT1.txt",
+            "points_to": "nmap_scripts_safe_raw_itRT1.txt"
+        }
+    ]
+}

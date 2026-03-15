@@ -1,0 +1,6 @@
+{
+  "target": "https://testhtml5.vulnweb.com",
+  "status": "UNVERIFIABLE",
+  "attempt": 2,
+  "error": "<urlopen error timed out>"
+}

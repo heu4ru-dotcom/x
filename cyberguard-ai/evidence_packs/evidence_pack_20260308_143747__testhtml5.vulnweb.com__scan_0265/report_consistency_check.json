@@ -1,0 +1,21 @@
+{
+    "finalized_findings_count": 7,
+    "reportable_findings_count": 1,
+    "report_markdown_count": 1,
+    "findings_titles": [
+        "Open Port: 80"
+    ],
+    "report_titles": [
+        "Open Port: 80"
+    ],
+    "missing_titles": [],
+    "extra_titles": [],
+    "findings_severity_distribution": {
+        "medium": 1
+    },
+    "report_severity_distribution": {
+        "medium": 1
+    },
+    "match_status": true,
+    "generation_timestamp": "2026-03-08T11:42:51.820221+00:00"
+}

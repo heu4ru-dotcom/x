@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260308_143533__testhtml5.vulnweb.com__scan_0263",
+    "scan_id": "0263",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com/",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-08T11:35:34.075663+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-08T11:41:54.674247+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-08T11:41:54.676319+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-08T11:42:19.149221+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-08T11:42:19.151277+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-08T11:42:24.608822+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-08T11:42:24.610822+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-08T11:42:25.226361+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-08T11:42:27.954526+00:00",
+    "error": "Validator Rejected: GLOBAL_TOKEN_GATE gate failed (1 token(s)); all 0 evidence snippets validated OK; see rt5_validator_output.json",
+    "termination_reason": null,
+    "error_code": "VALIDATOR_REJECTED",
+    "error_summary": null
+}

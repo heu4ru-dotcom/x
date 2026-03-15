@@ -1,0 +1,7 @@
+--- STDOUT ---
+Validation Result: FAIL
+Violations Logged: evidence_packs\evidence_pack_20260308_110723__testphp.vulnweb.com__scan_VERIF005\validator_output.json
+
+--- STDERR ---
+
+--- RETURN CODE: 4 ---

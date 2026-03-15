@@ -1,0 +1,64 @@
+{
+    "pack_id": "evidence_pack_20260223_155656",
+    "scan_id": "Scan #4",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-02-23T12:57:01.421274+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-02-23T12:57:09.599675+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-02-23T12:57:09.601265+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-02-23T12:57:17.463012+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-02-23T12:57:17.465075+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-02-23T12:57:21.203354+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-02-23T12:57:21.205412+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-02-23T12:57:24.404077+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-02-23T12:57:24.535405+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "SUCCESS",
+    "updated_at": "2026-02-23T12:57:24.543592+00:00",
+    "error": null,
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260224_134442",
+    "scan_id": "Scan #29",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-02-24T10:44:47.869995+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-02-24T10:44:56.406578+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-02-24T10:44:56.409098+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-02-24T10:45:04.656672+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-02-24T10:45:04.659721+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-02-24T10:45:08.674729+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-02-24T10:45:08.676849+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-02-24T11:05:52.623263+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-02-24T11:05:52.795186+00:00",
+    "error": null,
+    "termination_reason": null,
+    "error_code": "HALLUCINATION_DETECTED",
+    "error_summary": null
+}

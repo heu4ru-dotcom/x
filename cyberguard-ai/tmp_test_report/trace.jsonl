@@ -1,0 +1,3 @@
+{"action": "contract_enforced", "iteration": 0, "meta": {"lead_count": 2, "printed_count": 0, "rejected_count": 0}, "pack_id": "tmp_test_report", "reason": "", "refs": {}, "stage": "report", "status": "OK", "ts": "2026-03-03T11:08:40.423150Z"}
+{"action": "contract_enforced", "iteration": 0, "meta": {"printed_count": 0, "rejected_count": 0}, "pack_id": "tmp_test_report", "reason": "", "refs": {}, "stage": "report", "status": "OK", "ts": "2026-03-03T11:18:45.483717Z"}
+{"action": "contract_enforced", "iteration": 0, "meta": {"lead_count": 2, "printed_count": 0, "rejected_count": 0}, "pack_id": "tmp_test_report", "reason": "", "refs": {}, "stage": "report", "status": "OK", "ts": "2026-03-03T11:19:07.817881Z"}

@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260226_154756",
+    "scan_id": "Scan #128",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-02-26T12:48:02.325274+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-02-26T12:50:37.466457+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-02-26T12:50:37.469470+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-02-26T12:51:09.783849+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-02-26T12:51:09.785492+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-02-26T12:51:21.529650+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-02-26T12:51:21.532173+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-02-26T12:51:36.090047+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-02-26T12:51:36.266229+00:00",
+    "error": "Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+    "termination_reason": null,
+    "error_code": "VALIDATOR_REJECTED",
+    "error_summary": null
+}

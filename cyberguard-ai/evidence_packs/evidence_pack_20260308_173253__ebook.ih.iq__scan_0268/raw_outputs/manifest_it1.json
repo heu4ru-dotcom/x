@@ -1,0 +1,107 @@
+{
+    "target": "ebook.ih.iq",
+    "scan_id": "0268",
+    "iteration": 1,
+    "timestamp": "2026-03-08T17:35:46.774148",
+    "files": [
+        {
+            "name": "rt1_security_headers.txt",
+            "path": "raw_outputs/rt1_security_headers.txt",
+            "tool": "curl_security_headers",
+            "bytes": 269,
+            "sha256": "3ca9920f618015dee35608635064db5c627306259e97012eff06ca7abd2c3397",
+            "execution_ref": "rt1_security_headers"
+        },
+        {
+            "name": "rt1_robots_fetch.txt",
+            "path": "raw_outputs/rt1_robots_fetch.txt",
+            "tool": "curl_robots",
+            "bytes": 46,
+            "sha256": "7a987566e969db1eafa4a360eb71add2498c500061139b9084b009be6ef73595",
+            "execution_ref": "rt1_robots_fetch"
+        },
+        {
+            "name": "rt1_sitemap_fetch.txt",
+            "path": "raw_outputs/rt1_sitemap_fetch.txt",
+            "tool": "curl_sitemap",
+            "bytes": 46,
+            "sha256": "7a987566e969db1eafa4a360eb71add2498c500061139b9084b009be6ef73595",
+            "execution_ref": "rt1_sitemap_fetch"
+        },
+        {
+            "name": "rt1_nmap_safe.txt",
+            "path": "raw_outputs/rt1_nmap_safe.txt",
+            "tool": "nmap_scripts_safe",
+            "bytes": 1550,
+            "sha256": "8a53b25f515ba2ef1bcaf33ef9c9511fdef714aedabbf1fb6ca96777eed1ea2d",
+            "execution_ref": "rt1_nmap_safe"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 6524,
+            "sha256": "b445ec24dc361430054721862b7a2f14b461c645b420c0e48628510be3604c2e",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 3591,
+            "sha256": "973caf44fb9942ab0481b5c0156df48206c2d9cf21f33e3df98a317eadbc3c89",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt1_security_headers",
+            "tool": "curl_security_headers",
+            "command": "curl -I -L -k http://ebook.ih.iq",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T17:35:46.780374",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_security_headers.txt"
+            ]
+        },
+        {
+            "id": "rt1_robots_fetch",
+            "tool": "curl_robots",
+            "command": "curl -s -L -k http://ebook.ih.iq/robots.txt",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T17:35:46.785768",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_robots_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_sitemap_fetch",
+            "tool": "curl_sitemap",
+            "command": "curl -s -L -k http://ebook.ih.iq/sitemap.xml",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T17:35:46.786836",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_sitemap_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_nmap_safe",
+            "tool": "nmap_scripts_safe",
+            "command": "nmap --script=http-title,http-headers,ssl-cert -p 80,443 ebook.ih.iq",
+            "phase": "RT1",
+            "timestamp": "2026-03-08T17:35:46.794215",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_nmap_safe.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

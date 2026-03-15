@@ -1,0 +1,2 @@
+Line 1: Target is vulnerable to SQL injection.
+Line 2: Server: Apache/2.4.41

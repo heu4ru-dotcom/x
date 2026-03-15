@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}ملفي الشخصي - CyberGuard-AI{% endblock %}
+
+{% block content %}
+<div class="view-section" id="view-profile">
+    <header class="page-header mb-10">
+        <h1>إعدادات الحساب</h1>
+        <p class="text-muted">إدارة بياناتك الشخصية وتغيير كلمة المرور الخاصة بك.</p>
+    </header>
+
+    <div class="columnar-grid">
+        <!-- General Info Section -->
+        <section class="glass-card">
+            <div class="flex items-center gap-4 mb-6">
+                <div class="avatar-initials avatar-primary">👤</div>
+                <h2>البيانات العامة</h2>
+            </div>
+
+            <form id="profile-form">
+                <div class="form-group">
+                    <label>الاسم الكامل</label>
+                    <input type="text" id="prof-fullname" required>
+                </div>
+                <div class="form-group">
+                    <label>اسم المستخدم</label>
+                    <input type="text" id="prof-username" disabled title="تعديل اسم المستخدم يتطلب تواصل مع الإدارة">
+                    <small class="text-muted">هذا الحقل غير قابل للتعديل حالياً.</small>
+                </div>
+
+                <hr class="border-t my-6 hr-muted">
+
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="avatar-initials avatar-danger">🔑</div>
+                    <h2>تغيير كلمة المرور</h2>
+                </div>
+
+                <div class="form-group">
+                    <label>كلمة المرور الحالية</label>
+                    <input type="password" id="prof-current-pass">
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور الجديدة</label>
+                    <input type="password" id="prof-new-pass" minlength="12">
+                    <small class="text-muted">على الأقل 12 حرفاً.</small>
+                </div>
+
+                <div class="mt-6">
+                    <button type="submit" class="primary w-full">حفظ جميع التغييرات</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Security Info / Session Info (Optional Extension) -->
+        <section class="glass-card">
+            <div class="flex items-center gap-4 mb-6">
+                <div class="avatar-initials avatar-warning">🛡️</div>
+                <h2>معلومات الأمان</h2>
+            </div>
+            <div class="text-sm">
+                <div class="flex justify-between mb-4 pb-4 border-t border-border pt-1rem">
+                    <span class="text-muted">رتبة المستخدم</span>
+                    <span class="badge admin" id="prof-role-badge">Admin</span>
+                </div>
+                <div class="flex justify-between mb-4 pb-4 border-t border-border pt-1rem">
+                    <span class="text-muted">تاريخ الإنشاء</span>
+                    <span id="prof-created-at">2023-10-01</span>
+                </div>
+                <div class="flex justify-between pb-4 border-t border-border pt-1rem">
+                    <span class="text-muted">آخر دخول</span>
+                    <span>اليوم، 10:45 AM</span>
+                </div>
+            </div>
+
+            <div class="mt-10 p-4 rounded-lg danger-zone-wrapper">
+                <p class="text-danger text-xs font-bold uppercase mb-2">منطقة الخطر</p>
+                <p class="text-muted text-xs mb-4">في حال فقدان الوصول لحسابك، تواصل مع المسؤول الخارق على الفور.</p>
+                <button class="secondary text-danger btn-ghost w-full">طلب تصفير الوصول</button>
+            </div>
+        </section>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/profile.js"></script>
+{% endblock %}

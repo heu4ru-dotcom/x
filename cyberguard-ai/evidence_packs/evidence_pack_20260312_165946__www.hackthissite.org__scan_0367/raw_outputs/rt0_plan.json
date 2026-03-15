@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-12T14:44:46.521366+00:00",
+  "target": "https://www.hackthissite.org/",
+  "selected_targets": [
+    "/com/report/98885",
+    "/com/report/100564",
+    "/com/report/100706",
+    "/com/report/99709",
+    "/com/report/98503",
+    "/com/report/99485",
+    "/user/view/missions/stego/3",
+    "/com/report/91712",
+    "/pages/messages/msys/send.php",
+    "/pages/messages/msys/send.php",
+    "/com/report/101584",
+    "/user/view/missions/realistic/11",
+    "/pages/programs/pages/programs/programs.php",
+    "/user/view/missions/programming/9",
+    "/com/report/100681",
+    "/user/view/missions/realistic/3",
+    "/com/report/100617",
+    "/com/report/101544",
+    "/com/report/89485",
+    "/lectures/read/554"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 212
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

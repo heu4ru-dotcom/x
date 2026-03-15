@@ -1,0 +1,62 @@
+[
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "cyberguard_test_payload",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "echo_test",
+    "confidence": 0.5,
+    "evidence": "Payload reflected in response body",
+    "timestamp": 1773068664.3038077
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "CG_RT3_PROBE_777",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "echo_test",
+    "confidence": 0.5,
+    "evidence": "Payload reflected in response body",
+    "timestamp": 1773068665.3417478
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "'><details open ontoggle=alert(1)>",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "xss",
+    "confidence": 0.9,
+    "evidence": "XSS payload reflected with active tags",
+    "timestamp": 1773068668.4069307
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "<img/**/src=x/**/onerror=alert(1)>",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "xss",
+    "confidence": 0.9,
+    "evidence": "XSS payload reflected with active tags",
+    "timestamp": 1773068669.4538593
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "javascript%3Aalert%281%29",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "xss",
+    "confidence": 0.9,
+    "evidence": "XSS payload reflected with active tags",
+    "timestamp": 1773068670.5078244
+  }
+]

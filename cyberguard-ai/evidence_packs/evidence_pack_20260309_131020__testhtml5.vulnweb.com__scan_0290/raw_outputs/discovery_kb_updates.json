@@ -1,0 +1,12 @@
+[
+  {
+    "type": "host_fingerprint",
+    "metadata": {
+      "host": "testhtml5.vulnweb.com",
+      "type": "fingerprint",
+      "item_type": "host_fingerprint",
+      "timestamp": "2026-03-09T10:11:40.616430+00:00"
+    },
+    "reason": "Stored host_fingerprint for future discovery reference"
+  }
+]

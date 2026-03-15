@@ -1,0 +1,120 @@
+{
+    "claims": [
+        {
+            "title": "Open Port: 80",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "80/tcp  open  http",
+            "tool": "nmap",
+            "status": "confirmed",
+            "file_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "evidence_source_type": "tool_generated",
+            "source": "nmap",
+            "evidence_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "source_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "verification_status": "100% Verbatim Match"
+        },
+        {
+            "title": "Open Port: 443",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "443/tcp open  https",
+            "tool": "nmap",
+            "status": "confirmed",
+            "file_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "evidence_source_type": "tool_generated",
+            "source": "nmap",
+            "evidence_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "source_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "verification_status": "100% Verbatim Match"
+        },
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 13
+                }
+            },
+            "verbatim_quote": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents XSS and data injection attacks by restricting resource origins."
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 13
+                }
+            },
+            "verbatim_quote": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Enforces HTTPS connections and prevents SSL-stripping attacks."
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 13
+                }
+            },
+            "verbatim_quote": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents MIME-type sniffing attacks. Should be set to 'nosniff'."
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 13
+                }
+            },
+            "verbatim_quote": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Controls which browser features the page can use (camera, microphone, geolocation, etc.)."
+        }
+    ]
+}

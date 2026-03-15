@@ -1,0 +1,115 @@
+{
+  "assets": {
+    "host:localhost": {
+      "id": "host:localhost",
+      "type": "host",
+      "first_seen": "2026-03-09T06:38:06.002509+00:00",
+      "last_seen": "2026-03-09T07:42:40.144463+00:00",
+      "scan_count": 3,
+      "metadata": {
+        "hostname": "localhost"
+      }
+    },
+    "host:testhtml5.vulnweb.com": {
+      "id": "host:testhtml5.vulnweb.com",
+      "type": "host",
+      "first_seen": "2026-03-10T03:55:48.531896+00:00",
+      "last_seen": "2026-03-11T08:05:02.859539+00:00",
+      "scan_count": 12,
+      "metadata": {
+        "hostname": "testhtml5.vulnweb.com"
+      }
+    },
+    "service:http:a84b72d417026512": {
+      "id": "service:http:a84b72d417026512",
+      "type": "service",
+      "first_seen": "2026-03-10T03:55:48.531896+00:00",
+      "last_seen": "2026-03-11T08:05:02.859539+00:00",
+      "scan_count": 12,
+      "metadata": {
+        "product": "http",
+        "version": "|_http-title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerabi...",
+        "port_id": "a84b72d417026512"
+      }
+    },
+    "host:www.mmebvba.com": {
+      "id": "host:www.mmebvba.com",
+      "type": "host",
+      "first_seen": "2026-03-12T12:11:29.520292+00:00",
+      "last_seen": "2026-03-12T13:33:49.794976+00:00",
+      "scan_count": 6,
+      "metadata": {
+        "hostname": "www.mmebvba.com"
+      }
+    },
+    "service:http:3e235693bc775a09": {
+      "id": "service:http:3e235693bc775a09",
+      "type": "service",
+      "first_seen": "2026-03-12T12:11:29.520292+00:00",
+      "last_seen": "2026-03-12T13:33:49.794976+00:00",
+      "scan_count": 6,
+      "metadata": {
+        "product": "http",
+        "version": "|_http-title: Did not follow redirect to https://www.mmebvba.com/",
+        "port_id": "3e235693bc775a09"
+      }
+    },
+    "service:https:f7a7149a48f4e312": {
+      "id": "service:https:f7a7149a48f4e312",
+      "type": "service",
+      "first_seen": "2026-03-12T12:11:29.520292+00:00",
+      "last_seen": "2026-03-12T13:33:49.794976+00:00",
+      "scan_count": 6,
+      "metadata": {
+        "product": "https",
+        "version": "|_http-title: 400 Bad Request",
+        "port_id": "f7a7149a48f4e312"
+      }
+    },
+    "host:hackthissite.org": {
+      "id": "host:hackthissite.org",
+      "type": "host",
+      "first_seen": "2026-03-12T14:42:30.699463+00:00",
+      "last_seen": "2026-03-14T06:23:52.049002+00:00",
+      "scan_count": 2,
+      "metadata": {
+        "hostname": "hackthissite.org"
+      }
+    },
+    "service:http:9f0ab2afe74095c2": {
+      "id": "service:http:9f0ab2afe74095c2",
+      "type": "service",
+      "first_seen": "2026-03-12T14:42:30.699463+00:00",
+      "last_seen": "2026-03-14T06:23:52.049002+00:00",
+      "scan_count": 2,
+      "metadata": {
+        "product": "http",
+        "version": "443/tcp open  https",
+        "port_id": "9f0ab2afe74095c2"
+      }
+    },
+    "host:www.hackthissite.org": {
+      "id": "host:www.hackthissite.org",
+      "type": "host",
+      "first_seen": "2026-03-12T14:47:27.626946+00:00",
+      "last_seen": "2026-03-14T07:35:24.949273+00:00",
+      "scan_count": 2,
+      "metadata": {
+        "hostname": "www.hackthissite.org"
+      }
+    },
+    "service:http:0bbdbc1e82416161": {
+      "id": "service:http:0bbdbc1e82416161",
+      "type": "service",
+      "first_seen": "2026-03-12T14:47:27.626946+00:00",
+      "last_seen": "2026-03-14T07:35:24.949273+00:00",
+      "scan_count": 2,
+      "metadata": {
+        "product": "http",
+        "version": "443/tcp open  https",
+        "port_id": "0bbdbc1e82416161"
+      }
+    }
+  },
+  "last_updated": "2026-03-14T07:35:24.949273+00:00"
+}

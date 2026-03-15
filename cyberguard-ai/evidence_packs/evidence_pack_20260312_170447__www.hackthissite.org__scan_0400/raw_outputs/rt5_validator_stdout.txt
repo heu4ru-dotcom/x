@@ -1,0 +1,19 @@
+--- STDOUT ---
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-19
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-19
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-19
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 11-11
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+Validation Result: FAIL
+Violations Logged: evidence_packs\evidence_pack_20260312_170447__www.hackthissite.org__scan_0400\validator_output.json
+
+--- STDERR ---
+
+--- RETURN CODE: 4 ---

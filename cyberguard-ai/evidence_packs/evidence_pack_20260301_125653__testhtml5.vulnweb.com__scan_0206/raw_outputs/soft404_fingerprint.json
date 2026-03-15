@@ -1,0 +1,46 @@
+{
+  "status": 404,
+  "content_length_range": [
+    208,
+    255
+  ],
+  "markers": [
+    "404",
+    "not found"
+  ],
+  "samples": [
+    {
+      "url": "http://testhtml5.vulnweb.com/cg_probe_xk7q2m_404_a",
+      "status": 404,
+      "length": 232,
+      "hash": "7dfb9a4219d20c6babc4877451844e3c",
+      "title": "404 Not Found",
+      "markers": [
+        "not found",
+        "404"
+      ]
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/cg_probe_j9h3fn_404_b",
+      "status": 404,
+      "length": 232,
+      "hash": "7dfb9a4219d20c6babc4877451844e3c",
+      "title": "404 Not Found",
+      "markers": [
+        "not found",
+        "404"
+      ]
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/cg_probe_p2w8rv_404_c",
+      "status": 404,
+      "length": 232,
+      "hash": "7dfb9a4219d20c6babc4877451844e3c",
+      "title": "404 Not Found",
+      "markers": [
+        "not found",
+        "404"
+      ]
+    }
+  ]
+}

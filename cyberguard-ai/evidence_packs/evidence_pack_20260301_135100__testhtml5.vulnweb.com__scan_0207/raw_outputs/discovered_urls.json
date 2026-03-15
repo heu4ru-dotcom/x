@@ -1,0 +1,103 @@
+{
+  "count": 14,
+  "urls": [
+    {
+      "url": "http://testhtml5.vulnweb.com/",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "katana",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/admin",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "katana",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/archive",
+      "origin": "EVIDENCE_JS",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/latest?offset=",
+      "origin": "EVIDENCE_JS",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/like?id=",
+      "origin": "EVIDENCE_JS",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/ajax/popular?offset=",
+      "origin": "EVIDENCE_JS",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/forgotpw",
+      "origin": "EVIDENCE_JS",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com/static/app/post.js",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/app.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/partials",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "katana",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/post.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://testhtml5.vulnweb.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/css/style.css",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "katana",
+      "kb_assisted": false
+    }
+  ]
+}

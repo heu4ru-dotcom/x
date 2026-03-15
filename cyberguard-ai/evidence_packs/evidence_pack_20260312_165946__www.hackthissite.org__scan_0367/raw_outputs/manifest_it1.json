@@ -1,0 +1,43 @@
+{
+    "target": "https://www.hackthissite.org/",
+    "scan_id": "0367",
+    "iteration": 1,
+    "timestamp": "2026-03-12T17:45:14.125441",
+    "files": [
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 61697,
+            "sha256": "e11f11fa6a1c47308840b83c113a5298338a56eb97f7eff60dcc66922d3717e5",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 11505,
+            "sha256": "5f5f36d2ffb4b873eb1e446f40509bff6b1ee4bb6fe2d17faddb0ea933b10281",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [],
+    "canonical_aliases": [
+        {
+            "alias": "curl_robots_itRT1.txt",
+            "points_to": "curl_robots_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_security_headers_itRT1.txt",
+            "points_to": "curl_security_headers_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_sitemap_itRT1.txt",
+            "points_to": "curl_sitemap_raw_itRT1.txt"
+        },
+        {
+            "alias": "nmap_scripts_safe_itRT1.txt",
+            "points_to": "nmap_scripts_safe_raw_itRT1.txt"
+        }
+    ]
+}

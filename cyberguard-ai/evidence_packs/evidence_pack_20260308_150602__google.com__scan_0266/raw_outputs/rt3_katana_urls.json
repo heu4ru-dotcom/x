@@ -1,0 +1,20 @@
+{
+  "engine": "katana",
+  "target": "https://google.com",
+  "depth": 1,
+  "urls_found": 2,
+  "urls_added": 1,
+  "urls": [
+    {
+      "url": "https://google.com",
+      "added": false,
+      "source": "katana"
+    },
+    {
+      "url": "https://google.com/search/howsearchworks/?fg=1",
+      "added": true,
+      "source": "katana"
+    }
+  ],
+  "raw_artifact": "raw_outputs/rt3_katana_output.txt"
+}

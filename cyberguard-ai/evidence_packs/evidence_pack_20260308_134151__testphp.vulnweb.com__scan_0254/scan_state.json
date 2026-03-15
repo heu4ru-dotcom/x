@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260308_134151__testphp.vulnweb.com__scan_0254",
+    "scan_id": "0254",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com/",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-08T10:41:51.560808+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-08T10:42:03.308006+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-08T10:42:03.309652+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-08T10:42:25.643815+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-08T10:42:25.645412+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-08T10:42:33.859644+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-08T10:42:33.861250+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-08T10:42:35.769232+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-08T10:42:37.840248+00:00",
+    "error": "name 'findings_raw_count' is not defined",
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

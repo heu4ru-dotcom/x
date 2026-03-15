@@ -1,0 +1,23 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: Internal Error",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "e6219b11458990d6d943d5408dc8de3bb56bd1ae20e925672b7f68a759060b60",
+    "contract_version": "cg.contract.scan.v1",
+    "exit_code": 4,
+    "failure_reason": null,
+    "findings_count": 20,
+    "manifest_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_134442\\raw_outputs\\manifest_it3.json",
+    "manifest_path_rel": "raw_outputs\\manifest_it3.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_134442",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260224_134442",
+    "status": "failed",
+    "target": "http://testphp.vulnweb.com",
+    "termination_reason": null,
+    "timestamp": "2026-02-24T11:05:52.797310Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "warnings": [],
+    "zip_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_134442.zip"
+}

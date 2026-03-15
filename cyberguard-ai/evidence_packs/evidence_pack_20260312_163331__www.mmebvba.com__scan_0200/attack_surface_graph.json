@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "node_type": "host",
+      "node_id": "1a2a350dd95a7817",
+      "label": "www.mmebvba.com",
+      "properties": {},
+      "source_phase": "RT0",
+      "source_tool": "scan_engine",
+      "discovered_at": "2026-03-12T13:33:33.998308+00:00",
+      "hostname": "www.mmebvba.com",
+      "ip": "www.mmebvba.com",
+      "os_guess": ""
+    },
+    {
+      "node_type": "port",
+      "node_id": "3e235693bc775a09",
+      "label": "80/tcp",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:33:44.425007+00:00",
+      "host_id": "1a2a350dd95a7817",
+      "port_number": 80,
+      "protocol": "tcp",
+      "state": "open"
+    },
+    {
+      "node_type": "service",
+      "node_id": "e80e2561014d68eb",
+      "label": "http |_http-title: Did not follow redirect to https://www.mmebvba.com/",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:33:44.425007+00:00",
+      "port_id": "3e235693bc775a09",
+      "service_name": "http",
+      "version": "|_http-title: Did not follow redirect to https://www.mmebvba.com/",
+      "banner": ""
+    },
+    {
+      "node_type": "port",
+      "node_id": "f7a7149a48f4e312",
+      "label": "443/tcp",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:33:44.425007+00:00",
+      "host_id": "1a2a350dd95a7817",
+      "port_number": 443,
+      "protocol": "tcp",
+      "state": "open"
+    },
+    {
+      "node_type": "service",
+      "node_id": "bb779ecfadfab854",
+      "label": "https |_http-title: 400 Bad Request",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:33:44.425007+00:00",
+      "port_id": "f7a7149a48f4e312",
+      "service_name": "https",
+      "version": "|_http-title: 400 Bad Request",
+      "banner": ""
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "1a2a350dd95a7817",
+      "target_id": "3e235693bc775a09",
+      "edge_type": "HOSTS_PORT",
+      "properties": {}
+    },
+    {
+      "source_id": "3e235693bc775a09",
+      "target_id": "e80e2561014d68eb",
+      "edge_type": "RUNS_SERVICE",
+      "properties": {}
+    },
+    {
+      "source_id": "1a2a350dd95a7817",
+      "target_id": "f7a7149a48f4e312",
+      "edge_type": "HOSTS_PORT",
+      "properties": {}
+    },
+    {
+      "source_id": "f7a7149a48f4e312",
+      "target_id": "bb779ecfadfab854",
+      "edge_type": "RUNS_SERVICE",
+      "properties": {}
+    }
+  ],
+  "stats": {
+    "node_count": 5,
+    "edge_count": 4
+  }
+}

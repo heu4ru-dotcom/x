@@ -1,0 +1,83 @@
+[
+  {
+    "name": "id",
+    "occurrences": 11,
+    "sources": [
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=k3yb",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Taha+Ovic",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Automatique78330",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Expressminicabs",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=kritishah"
+    ],
+    "priority": "high"
+  },
+  {
+    "name": "amp;action",
+    "occurrences": 11,
+    "sources": [
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=k3yb",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Taha+Ovic",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Automatique78330",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Expressminicabs",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=kritishah"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "g",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww",
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2FbugManagement"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;mode",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=htsuser-96416"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;order",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=htsuser-96416"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;start",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=htsuser-96416"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "nickname",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=htsuser-96416"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "os",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?os=4"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "cat",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=5"
+    ],
+    "priority": "normal"
+  }
+]

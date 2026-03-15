@@ -1,0 +1,140 @@
+[
+  {
+    "url": "http://testhtml5.vulnweb.com/",
+    "method": "GET",
+    "resource_type": "document",
+    "timestamp": "2026-03-04T11:31:30.355058+00:00"
+  },
+  {
+    "url": "http://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.1/css/bootstrap-combined.min.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "timestamp": "2026-03-04T11:31:30.869139+00:00"
+  },
+  {
+    "url": "http://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "timestamp": "2026-03-04T11:31:30.869262+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/css/style.css",
+    "method": "GET",
+    "resource_type": "stylesheet",
+    "timestamp": "2026-03-04T11:31:30.869342+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/img/logo2.png",
+    "method": "GET",
+    "resource_type": "image",
+    "timestamp": "2026-03-04T11:31:30.869420+00:00"
+  },
+  {
+    "url": "http://code.jquery.com/jquery-1.9.1.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869491+00:00"
+  },
+  {
+    "url": "http://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.1/js/bootstrap.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869567+00:00"
+  },
+  {
+    "url": "https://ajax.googleapis.com/ajax/libs/angularjs/1.0.6/angular.min.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869644+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/app/app.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869717+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869787+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/app/post.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869856+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869919+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.869980+00:00"
+  },
+  {
+    "url": "http://bxss.s3.amazonaws.com/ad.js",
+    "method": "GET",
+    "resource_type": "script",
+    "timestamp": "2026-03-04T11:31:30.870039+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/app/partials/popular.html",
+    "method": "GET",
+    "resource_type": "xhr",
+    "timestamp": "2026-03-04T11:31:31.446602+00:00"
+  },
+  {
+    "url": "http://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.1/img/glyphicons-halflings.png",
+    "method": "GET",
+    "resource_type": "image",
+    "timestamp": "2026-03-04T11:31:31.476874+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/popular?offset=0",
+    "method": "GET",
+    "resource_type": "xhr",
+    "timestamp": "2026-03-04T11:31:31.476990+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/static/app/partials/itemsList.html",
+    "method": "GET",
+    "resource_type": "xhr",
+    "timestamp": "2026-03-04T11:31:31.477064+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/forgotpw",
+    "method": "GET",
+    "resource_type": "document",
+    "timestamp": "2026-03-04T11:31:51.792843+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/popular?offset=",
+    "method": "GET",
+    "resource_type": "document",
+    "timestamp": "2026-03-04T11:31:57.086060+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/latest?offset=",
+    "method": "GET",
+    "resource_type": "document",
+    "timestamp": "2026-03-04T11:32:02.380785+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/archive",
+    "method": "GET",
+    "resource_type": "document",
+    "timestamp": "2026-03-04T11:32:07.671885+00:00"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/ajax/like?id=",
+    "method": "GET",
+    "resource_type": "document",
+    "timestamp": "2026-03-04T11:32:15.733329+00:00"
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "source_url": "https://www.hackthissite.org/",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/login",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "anonymous"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "login_username"
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": "login_password"
+      },
+      {
+        "name": "anonymous",
+        "type": "checkbox",
+        "value": "",
+        "placeholder": "",
+        "id": "login_anonymous"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/register",
+    "action_url": "/register/submit",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "password2",
+      "question",
+      "answer",
+      "answer2",
+      "email",
+      "email2",
+      "validation"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "Username",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "Passphrase",
+        "id": ""
+      },
+      {
+        "name": "password2",
+        "type": "password",
+        "value": "",
+        "placeholder": "Confirm Passphrase",
+        "id": ""
+      },
+      {
+        "name": "question",
+        "type": "text",
+        "value": "",
+        "placeholder": "Question",
+        "id": ""
+      },
+      {
+        "name": "answer",
+        "type": "text",
+        "value": "",
+        "placeholder": "Answer",
+        "id": ""
+      },
+      {
+        "name": "answer2",
+        "type": "text",
+        "value": "",
+        "placeholder": "Confirm Answer",
+        "id": ""
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "value": "",
+        "placeholder": "Email Address",
+        "id": ""
+      },
+      {
+        "name": "email2",
+        "type": "email",
+        "value": "",
+        "placeholder": "Confirm Email Address",
+        "id": ""
+      },
+      {
+        "name": "validation",
+        "type": "text",
+        "value": "",
+        "placeholder": "Image Validation",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/resetpass",
+    "action_url": "/user/resetpass",
+    "method": "POST",
+    "input_names": [
+      "formkey",
+      "reset_request",
+      "username",
+      "captcha"
+    ],
+    "input_details": [
+      {
+        "name": "formkey",
+        "type": "hidden",
+        "value": "2k44ujttiHf9t8om3Hmg1bj7Zw7FqG0Zps7OdtupnG",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "reset_request",
+        "type": "hidden",
+        "value": "true",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "reset_username"
+      },
+      {
+        "name": "captcha",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "reset_captcha"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/forgotusername",
+    "action_url": "/user/forgotusername",
+    "method": "POST",
+    "input_names": [
+      "formkey",
+      "email",
+      "captcha"
+    ],
+    "input_details": [
+      {
+        "name": "formkey",
+        "type": "hidden",
+        "value": "RFPYBSPK4bx6u4orxxbch09KDmwUSNoWhjINVeI5pr",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "email",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "forgot_email"
+      },
+      {
+        "name": "captcha",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "forgot_captcha"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/articles/article.php",
+    "action_url": "/pages/articles/article.php",
+    "method": "POST",
+    "input_names": [
+      "txtSearch",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "txtSearch",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Search",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/lectures",
+    "action_url": "adminlecture.php",
+    "method": "POST",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/irc/stats.php",
+    "action_url": "/pages/irc/stats.php?nickname=&start=0",
+    "method": "POST",
+    "input_names": [
+      "mode",
+      "order",
+      "submit"
+    ],
+    "input_details": [
+      {
+        "name": "mode",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "order",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "submit",
+        "type": "submit",
+        "value": "Sort",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/irc/stats.php",
+    "action_url": "/pages/irc/stats.php?mode=words&order=DESC",
+    "method": "POST",
+    "input_names": [
+      "nickname",
+      "Submit"
+    ],
+    "input_details": [
+      {
+        "name": "nickname",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "Submit",
+        "type": "submit",
+        "value": "Search",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/search",
+    "action_url": "",
+    "method": "POST",
+    "input_names": [
+      "username"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "username"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/online",
+    "action_url": "/user/online/",
+    "method": "POST",
+    "input_names": [
+      "intCurrentPage",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "intCurrentPage",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Show Page",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/hof",
+    "action_url": "/hof",
+    "method": "POST",
+    "input_names": [
+      "intCurrentPage",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "intCurrentPage",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Show Page",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Kage",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  }
+]

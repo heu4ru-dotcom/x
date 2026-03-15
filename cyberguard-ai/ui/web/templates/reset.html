@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استعادة كلمة المرور - CyberGuard</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <script src="/static/js/reset.js" defer></script>
+</head>
+
+<body>
+    <div class="login-container card">
+        <h2 class="text-center">استعادة كلمة المرور</h2>
+
+        <!-- Step 1: Request Reset -->
+        <form id="reset-request-form">
+            <div class="mb-4">
+                <p class="text-sm text-muted">أدخل اسم المستخدم لطلب استعادة كلمة المرور. سيتم إرسال طلب موافقة للمدير.
+                </p>
+                <label for="username">اسم المستخدم</label>
+                <input type="text" id="reset-username" name="username" required autocomplete="username">
+            </div>
+            <button type="submit" id="reset-request-btn" class="btn-primary w-full">طلب استعادة</button>
+            <p class="text-center mt-2"><a href="/login">عودة للوراء</a></p>
+        </form>
+
+        <!-- Step 2: Polling -->
+        <div id="polling-section" class="hidden text-center">
+            <h3>⏳ بانتظار الموافقة</h3>
+            <p>تم إرسال الطلب. يرجى انتظار موافقة المدير...</p>
+            <div class="spinner mx-auto my-4"></div>
+            <p id="reset-status" class="text-muted">جاري التحقق...</p>
+        </div>
+
+        <!-- Step 3: Set New Password -->
+        <form id="new-password-form" class="hidden">
+            <div class="mb-4">
+                <label for="new-password">كلمة المرور الجديدة</label>
+                <input type="password" id="new-password" name="new_password" required minlength="12"
+                    autocomplete="new-password">
+                <p class="text-xs text-muted">يجب أن تكون 12 حرفاً على الأقل.</p>
+            </div>
+            <button type="submit" id="reset-complete-btn" class="btn-primary w-full">حفظ كلمة المرور</button>
+        </form>
+
+        <!-- Messages -->
+        <div id="message-box" class="alert hidden mt-4"></div>
+    </div>
+</body>
+
+</html>

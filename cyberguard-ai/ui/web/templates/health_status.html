@@ -1,0 +1,399 @@
+{% extends "base.html" %}
+
+{% block title %}حالة النظام — CyberGuard-AI{% endblock %}
+
+{% block head %}
+<style>
+    .health-status-container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+    }
+    
+    .health-component {
+        background: rgba(17, 24, 39, 0.5);
+        border: 1px solid rgba(99, 102, 241, 0.2);
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
+    }
+    
+    .health-component:hover {
+        border-color: rgba(99, 102, 241, 0.5);
+        box-shadow: 0 0 20px rgba(99, 102, 241, 0.15);
+    }
+    
+    .health-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+    }
+    
+    .health-name {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #fff;
+    }
+    
+    .health-status-badge {
+        padding: 0.4rem 0.8rem;
+        border-radius: 6px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+    }
+    
+    .status-online {
+        background: rgba(16, 185, 129, 0.2);
+        color: #6ee7b7;
+        border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    
+    .status-offline {
+        background: rgba(239, 68, 68, 0.2);
+        color: #fecaca;
+        border: 1px solid rgba(239, 68, 68, 0.3);
+    }
+    
+    .status-idle {
+        background: rgba(234, 179, 8, 0.2);
+        color: #fef08a;
+        border: 1px solid rgba(234, 179, 8, 0.3);
+    }
+    
+    .status-timeout {
+        background: rgba(249, 115, 22, 0.2);
+        color: #fed7aa;
+        border: 1px solid rgba(249, 115, 22, 0.3);
+    }
+    
+    .status-error {
+        background: rgba(239, 68, 68, 0.2);
+        color: #fecaca;
+        border: 1px solid rgba(239, 68, 68, 0.3);
+    }
+    
+    .status-unavailable {
+        background: rgba(107, 114, 128, 0.2);
+        color: #d1d5db;
+        border: 1px solid rgba(107, 114, 128, 0.3);
+    }
+    
+    .health-details {
+        font-size: 0.9rem;
+        color: rgba(209, 213, 219, 0.7);
+        line-height: 1.8;
+    }
+    
+    .detail-row {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .detail-label {
+        color: rgba(156, 163, 175, 0.8);
+        font-weight: 500;
+    }
+    
+    .detail-value {
+        color: rgba(209, 213, 219, 0.9);
+        font-family: monospace;
+        word-break: break-all;
+    }
+    
+    .error-message {
+        background: rgba(239, 68, 68, 0.1);
+        border: 1px solid rgba(239, 68, 68, 0.3);
+        border-radius: 6px;
+        padding: 0.8rem;
+        color: #fecaca;
+        margin-top: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .success-icon {
+        display: inline-block;
+        animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+    }
+    
+    .health-summary {
+        background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(139, 92, 246, 0.2) 100%);
+        border: 1px solid rgba(99, 102, 241, 0.3);
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .summary-card {
+        text-align: center;
+    }
+    
+    .summary-value {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #fff;
+    }
+    
+    .summary-label {
+        font-size: 0.8rem;
+        color: rgba(156, 163, 175, 0.8);
+        margin-top: 0.4rem;
+    }
+    
+    .refresh-button {
+        background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+        border: none;
+        color: white;
+        padding: 0.8rem 1.5rem;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+    
+    .refresh-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+    }
+    
+    .refresh-button:active {
+        transform: translateY(0);
+    }
+    
+    .loading-spinner {
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border: 2px solid rgba(99, 102, 241, 0.3);
+        border-top-color: #6366f1;
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+    }
+    
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="health-status-container">
+    <header class="page-header mb-10">
+        <h1>💊 حالة النظام</h1>
+        <p class="text-muted">مراقبة شاملة لجميع مكونات النظام والاتصالات</p>
+    </header>
+
+    <!-- Summary Cards -->
+    <div class="health-summary">
+        <div class="summary-card">
+            <div class="summary-value" id="summary-online">-</div>
+            <div class="summary-label">متصلة</div>
+        </div>
+        <div class="summary-card">
+            <div class="summary-value" id="summary-total">5</div>
+            <div class="summary-label">إجمالي المكونات</div>
+        </div>
+        <div class="summary-card">
+            <div class="summary-value" id="summary-status">معروض</div>
+            <div class="summary-label">الحالة العامة</div>
+        </div>
+        <div class="summary-card">
+            <div class="summary-value" id="summary-timestamp">--:--</div>
+            <div class="summary-label">آخر تحديث</div>
+        </div>
+    </div>
+
+    <!-- Refresh Button -->
+    <div style="text-align: center; margin-bottom: 2rem;">
+        <button class="refresh-button" onclick="refreshHealthStatus()">
+            🔄 تحديث الآن
+        </button>
+    </div>
+
+    <!-- Health Components -->
+    <div id="health-components-container">
+        <!-- Loaded dynamically -->
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Load health status on page load
+    document.addEventListener('DOMContentLoaded', refreshHealthStatus);
+    
+    // Refresh every 30 seconds
+    setInterval(refreshHealthStatus, 30000);
+    
+    async function refreshHealthStatus() {
+        const container = document.getElementById('health-components-container');
+        container.innerHTML = `<div style="text-align: center; padding: 2rem;"><div class="loading-spinner"></div> جاري التحديث...</div>`;
+        
+        try {
+            const response = await fetch('/api/health/status');
+            const data = await response.json();
+            
+            if (data.error) {
+                displayError(data.error);
+                return;
+            }
+            
+            renderHealthStatus(data);
+            updateSummary(data);
+        } catch (error) {
+            displayError('Failed to fetch health status: ' + error.message);
+            console.error('Health check error:', error);
+        }
+    }
+    
+    function renderHealthStatus(data) {
+        const container = document.getElementById('health-components-container');
+        const components = data.components || {};
+        
+        let html = '';
+        
+        // Ollama
+        html += renderComponent('Ollama', '🦙', components.ollama);
+        
+        // Database
+        html += renderComponent('قاعدة البيانات', '🗄️', components.database);
+        
+        // Telegram 2FA
+        html += renderComponent('Telegram 2FA', '📱', components.telegram_2fa);
+        
+        // Gemini API
+        html += renderComponent('Gemini API', '✨', components.gemini_api);
+        
+        // Redis
+        html += renderComponent('Redis', '⚡', components.redis);
+        
+        container.innerHTML = html;
+    }
+    
+    function renderComponent(name, icon, status) {
+        const statusText = status.status || 'unknown';
+        const badgeClass = `status-${statusText}`;
+        const statusLabel = getStatusLabel(statusText);
+        
+        let details = '';
+        
+        // Add response time if available
+        if (status.response_time_ms) {
+            details += `<div class="detail-row">
+                <span class="detail-label">وقت الاستجابة</span>
+                <span class="detail-value">${status.response_time_ms}ms</span>
+            </div>`;
+        }
+        
+        // Add models count for Ollama
+        if (status.models !== undefined) {
+            details += `<div class="detail-row">
+                <span class="detail-label">النماذج</span>
+                <span class="detail-value">${status.models} نموذج</span>
+            </div>`;
+        }
+        
+        // Add endpoint
+        if (status.endpoint) {
+            details += `<div class="detail-row">
+                <span class="detail-label">Endpoint</span>
+                <span class="detail-value">${status.endpoint}</span>
+            </div>`;
+        }
+        
+        // Add configuration status
+        if (status.configured !== undefined) {
+            details += `<div class="detail-row">
+                <span class="detail-label">الإعدادات</span>
+                <span class="detail-value">${status.configured ? '✓ معينة' : '✗ غير معينة'}</span>
+            </div>`;
+        }
+        
+        // Add error message if available
+        let errorHtml = '';
+        if (status.error) {
+            errorHtml = `<div class="error-message">
+                ❌ ${status.error}
+            </div>`;
+        }
+        
+        return `
+            <div class="health-component">
+                <div class="health-header">
+                    <span class="health-name">${icon} ${name}</span>
+                    <span class="health-status-badge ${badgeClass}">
+                        <span class="success-icon">${getStatusIcon(statusText)}</span>
+                        ${statusLabel}
+                    </span>
+                </div>
+                <div class="health-details">
+                    ${details}
+                </div>
+                ${errorHtml}
+            </div>
+        `;
+    }
+    
+    function getStatusLabel(status) {
+        const labels = {
+            'online': '✓ متصل',
+            'offline': '✗ غير متصل',
+            'timeout': '⏱️ انتهت انتظار',
+            'error': '⚠️ خطأ',
+            'idle': '⏸️ معطل',
+            'unavailable': 'غير متاح'
+        };
+        return labels[status] || status;
+    }
+    
+    function getStatusIcon(status) {
+        const icons = {
+            'online': '●',
+            'offline': '●',
+            'timeout': '●',
+            'error': '●',
+            'idle': '●',
+            'unavailable': '●'
+        };
+        return icons[status] || '●';
+    }
+    
+    function updateSummary(data) {
+        const components = data.components || {};
+        const onlineCount = Object.values(components).filter(c => c.status === 'online').length;
+        
+        document.getElementById('summary-online').textContent = onlineCount;
+        document.getElementById('summary-status').textContent = data.overall_status === 'healthy' ? '✓ سليم' : '⚠️ متدهور';
+        
+        const time = new Date();
+        document.getElementById('summary-timestamp').textContent = time.toLocaleTimeString('ar-SA');
+    }
+    
+    function displayError(message) {
+        const container = document.getElementById('health-components-container');
+        container.innerHTML = `
+            <div class="health-component" style="border-color: #ef4444; background: rgba(239, 68, 68, 0.05);">
+                <div style="color: #fecaca;">
+                    <strong>⚠️ خطأ في جلب معلومات الحالة</strong><br>
+                    ${message}
+                </div>
+            </div>
+        `;
+    }
+</script>
+{% endblock %}

@@ -1,0 +1,59 @@
+{
+    "target": "https://www.hackthissite.org/",
+    "scan_id": "0364",
+    "iteration": 2,
+    "timestamp": "2026-03-12T17:08:49.500587",
+    "files": [
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 62152,
+            "sha256": "8a699251e8c08212764adc85110d522e8373f5aaa72b244da124a756dbc72f98",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 30637,
+            "sha256": "4dded77cc7f115da6dddccc0ca20f32726c50fcc94ae7deb33eda58bbec6425b",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [],
+    "canonical_aliases": [
+        {
+            "alias": "curl_auth_check_itRT2.txt",
+            "points_to": "curl_auth_check_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_home_body_itRT2.txt",
+            "points_to": "curl_home_body_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_login_check_itRT2.txt",
+            "points_to": "curl_login_check_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_options_itRT2.txt",
+            "points_to": "curl_options_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_robots_itRT1.txt",
+            "points_to": "curl_robots_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_security_headers_itRT1.txt",
+            "points_to": "curl_security_headers_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_sitemap_itRT1.txt",
+            "points_to": "curl_sitemap_raw_itRT1.txt"
+        },
+        {
+            "alias": "nmap_scripts_safe_itRT1.txt",
+            "points_to": "nmap_scripts_safe_raw_itRT1.txt"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "detected_techs": [
+    "nginx",
+    "angular"
+  ],
+  "matched_strategies": [
+    "angular"
+  ],
+  "adaptive_paths_count": 13,
+  "priority_checks": [
+    "source_maps",
+    "api_routes",
+    "config_exposure"
+  ],
+  "force_headless": true,
+  "max_recursive_rounds": 1
+}

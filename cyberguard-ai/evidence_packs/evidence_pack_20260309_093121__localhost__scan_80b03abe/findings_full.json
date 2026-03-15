@@ -1,0 +1,184 @@
+{
+    "claims": [
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 1
+                }
+            },
+            "verbatim_quote": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents XSS and data injection attacks by restricting resource origins.",
+            "id": "FND-2372",
+            "evidence_quotes": [
+                "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 1
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 1
+                }
+            },
+            "verbatim_quote": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Enforces HTTPS connections and prevents SSL-stripping attacks.",
+            "id": "FND-9142",
+            "evidence_quotes": [
+                "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 1
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing X-Frame-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 1
+                }
+            },
+            "verbatim_quote": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents clickjacking by controlling whether the page can be embedded in frames.",
+            "id": "FND-5818",
+            "evidence_quotes": [
+                "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 1
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 1
+                }
+            },
+            "verbatim_quote": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents MIME-type sniffing attacks. Should be set to 'nosniff'.",
+            "id": "FND-262",
+            "evidence_quotes": [
+                "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 1
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 1
+                }
+            },
+            "verbatim_quote": "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Controls which browser features the page can use (camera, microphone, geolocation, etc.).",
+            "id": "FND-3547",
+            "evidence_quotes": [
+                "curl: (7) Failed to connect to localhost port 1 after 2 ms: Could not connect to server"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 1
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        }
+    ]
+}

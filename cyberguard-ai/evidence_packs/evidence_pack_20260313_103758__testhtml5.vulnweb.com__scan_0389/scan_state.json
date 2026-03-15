@@ -1,0 +1,22 @@
+{
+    "pack_id": "evidence_pack_20260313_103758__testhtml5.vulnweb.com__scan_0389",
+    "scan_id": "0389",
+    "scan_notes": "",
+    "target": "testhtml5.vulnweb.com",
+    "rt_phase": "RT0",
+    "rt_label": "Route Discovery",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-13T07:38:44.805725+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 10,
+    "last_action": "Route Discovery",
+    "status": "RUNNING",
+    "updated_at": "2026-03-13T07:38:44.805725+00:00",
+    "error": null,
+    "termination_reason": null
+}

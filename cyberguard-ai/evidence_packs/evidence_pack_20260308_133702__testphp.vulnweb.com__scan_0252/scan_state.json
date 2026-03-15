@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260308_133702__testphp.vulnweb.com__scan_0252",
+    "scan_id": "0252",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com/",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-08T10:37:02.832609+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-08T10:37:22.599221+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-08T10:37:22.601334+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-08T10:37:44.616874+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-08T10:37:44.617918+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-08T10:37:48.811120+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-08T10:37:48.812677+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-08T10:37:50.738203+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-08T10:37:50.762639+00:00",
+    "error": "'NoneType' object has no attribute 'emit'",
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

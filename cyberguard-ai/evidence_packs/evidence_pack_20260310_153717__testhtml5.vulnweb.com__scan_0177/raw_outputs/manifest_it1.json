@@ -1,0 +1,92 @@
+{
+    "target": "http://testhtml5.vulnweb.com",
+    "scan_id": "0177",
+    "iteration": 1,
+    "timestamp": "2026-03-10T15:37:42.861892",
+    "files": [
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 78,
+            "sha256": "a9ca75080ea641d2db0344e1346b469bd4cf109dc059173d184cb0da92b11aa7",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 4448,
+            "sha256": "f03a8ac2b2183a456aac09bca3c1096aa31904d3ac3454847758a4fdbb75a911",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt1_security_headers",
+            "tool": "curl_security_headers",
+            "command": "",
+            "phase": "RT1",
+            "timestamp": "2026-03-10T15:37:42.861892",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "curl_security_headers_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "rt1_robots_fetch",
+            "tool": "curl_robots",
+            "command": "",
+            "phase": "RT1",
+            "timestamp": "2026-03-10T15:37:42.861892",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "curl_robots_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "rt1_sitemap_fetch",
+            "tool": "curl_sitemap",
+            "command": "",
+            "phase": "RT1",
+            "timestamp": "2026-03-10T15:37:42.861892",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "curl_sitemap_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "rt1_nmap_safe",
+            "tool": "nmap_scripts_safe",
+            "command": "",
+            "phase": "RT1",
+            "timestamp": "2026-03-10T15:37:42.861892",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "nmap_scripts_safe_raw_it0.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": [
+        {
+            "alias": "curl_robots_itRT1.txt",
+            "points_to": "curl_robots_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_security_headers_itRT1.txt",
+            "points_to": "curl_security_headers_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_sitemap_itRT1.txt",
+            "points_to": "curl_sitemap_raw_itRT1.txt"
+        },
+        {
+            "alias": "nmap_scripts_safe_itRT1.txt",
+            "points_to": "nmap_scripts_safe_raw_itRT1.txt"
+        }
+    ]
+}

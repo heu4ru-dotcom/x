@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-03-08T12:10:36.275213+00:00",
+  "target": "https://google.com",
+  "selected_targets": [
+    "/",
+    "/",
+    "/",
+    "/websearch/answer/14177408",
+    "/websearch/answer/14177408",
+    "/websearch/answer/14177408",
+    "/technologies/product-privacy",
+    "/technologies/product-privacy",
+    "/websearch/answer/106230",
+    "/websearch/answer/106230",
+    "/websearch/answer/106230",
+    "/webhp",
+    "/websearch/answer/13650142",
+    "/websearch/answer/13650142",
+    "/websearch/answer/13650142",
+    "/websearch/answer/464",
+    "/websearch/answer/464",
+    "/websearch/answer/464",
+    "/websearch/answer/7682439",
+    "/websearch/answer/7682439"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 0
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ],
+  "rt3_targeting_logic": "POST-parameter injection via discovered forms"
+}

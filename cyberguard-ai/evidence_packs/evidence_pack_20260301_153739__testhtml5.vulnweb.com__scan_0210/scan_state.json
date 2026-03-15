@@ -1,0 +1,24 @@
+{
+    "pack_id": "evidence_pack_20260301_153739__testhtml5.vulnweb.com__scan_0210",
+    "scan_id": "0210",
+    "scan_notes": "",
+    "target": "testhtml5.vulnweb.com",
+    "rt_phase": "RT0",
+    "rt_label": "Route Discovery",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-01T12:37:39.870069+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 0,
+    "last_action": "Initializing Pipeline",
+    "status": "RUNNING",
+    "updated_at": "2026-03-01T12:37:39.879528+00:00",
+    "error": null,
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

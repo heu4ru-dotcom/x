@@ -1,0 +1,127 @@
+[
+  {
+    "name": "q",
+    "param": "q",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search",
+    "base_url": "/search",
+    "url": "/search",
+    "method": "GET",
+    "source": "html_form",
+    "discovered_on": "https://google.com/webhp?tab=ww",
+    "evidence_refs": [
+      "https://google.com/webhp?tab=ww",
+      "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral&utm_source=about.google",
+      "https://google.com"
+    ],
+    "injectable": true,
+    "is_form": true,
+    "confidence_score": 13,
+    "confidence": "high",
+    "reasons": [
+      "risky_name",
+      "form_input"
+    ],
+    "full_url": "/search"
+  },
+  {
+    "name": "q",
+    "param": "q",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/websearch/search?hl=ar-IQ",
+    "base_url": "/websearch/search?hl=ar-IQ",
+    "url": "/websearch/search?hl=ar-IQ",
+    "method": "GET",
+    "source": "html_form",
+    "discovered_on": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+    "evidence_refs": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ],
+    "injectable": true,
+    "is_form": true,
+    "confidence_score": 13,
+    "confidence": "high",
+    "reasons": [
+      "risky_name",
+      "form_input"
+    ],
+    "full_url": "/websearch/search?hl=ar-IQ"
+  },
+  {
+    "name": "q",
+    "param": "q",
+    "param_type": "query",
+    "sample_value": "https://support.google.com/websearch/?p=ws_results_help&hl=ar-IQ&fg=1",
+    "value": "https://support.google.com/websearch/?p=ws_results_help&hl=ar-IQ&fg=1",
+    "endpoint_path": "/url",
+    "base_url": "/url",
+    "url": "/url",
+    "method": "GET",
+    "source": "url_query",
+    "discovered_on": "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+    "evidence_refs": [
+      "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ],
+    "injectable": true,
+    "is_form": false,
+    "confidence_score": 10,
+    "confidence": "high",
+    "reasons": [
+      "risky_name"
+    ],
+    "full_url": "/url"
+  },
+  {
+    "name": "announcements_id",
+    "param": "announcements_id",
+    "param_type": "path",
+    "sample_value": "15914790",
+    "value": "15914790",
+    "endpoint_path": "/websearch/announcements/15914790",
+    "base_url": "/websearch/announcements/15914790",
+    "url": "/websearch/announcements/15914790",
+    "method": "GET",
+    "source": "rest_pattern",
+    "discovered_on": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+    "evidence_refs": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ],
+    "injectable": true,
+    "is_form": false,
+    "confidence_score": 5,
+    "confidence": "medium",
+    "reasons": [
+      "numeric_id"
+    ],
+    "full_url": "/websearch/announcements/15914790"
+  },
+  {
+    "name": "answer_id",
+    "param": "answer_id",
+    "param_type": "path",
+    "sample_value": "6096136",
+    "value": "6096136",
+    "endpoint_path": "/websearch/answer/6096136",
+    "base_url": "/websearch/answer/6096136",
+    "url": "/websearch/answer/6096136",
+    "method": "GET",
+    "source": "rest_pattern",
+    "discovered_on": "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+    "evidence_refs": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1"
+    ],
+    "injectable": true,
+    "is_form": false,
+    "confidence_score": 5,
+    "confidence": "medium",
+    "reasons": [
+      "numeric_id"
+    ],
+    "full_url": "/websearch/answer/6096136"
+  }
+]

@@ -1,0 +1,22 @@
+--- STDOUT ---
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-4
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-4
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-4
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-4
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: unknown.raw_refs
+RT5_LINE_LOCATOR_VALID: 1-4
+RT5_METADATA_FIELD_ACCEPTED: unknown.reproduction_steps
+Validation Result: FAIL
+Violations Logged: evidence_packs\evidence_pack_20260312_154821__www.mmebvba.com__scan_0199\validator_output.json
+
+--- STDERR ---
+
+--- RETURN CODE: 4 ---

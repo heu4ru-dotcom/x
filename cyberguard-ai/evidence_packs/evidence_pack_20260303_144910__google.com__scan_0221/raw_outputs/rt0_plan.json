@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-03T11:52:19.204049+00:00",
+  "target": "https://google.com",
+  "selected_targets": [],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 0
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ],
+  "rt3_targeting_logic": "POST-parameter injection via discovered forms"
+}

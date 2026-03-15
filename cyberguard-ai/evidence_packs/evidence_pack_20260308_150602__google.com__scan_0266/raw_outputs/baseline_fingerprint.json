@@ -1,0 +1,24 @@
+{
+  "server": "gws",
+  "x_powered_by": "",
+  "content_type": "text/html; charset=ISO-8859-1",
+  "technologies": [],
+  "status": 200,
+  "headers_snapshot": {
+    "Date": "Sun, 08 Mar 2026 12:06:45 GMT",
+    "Expires": "-1",
+    "Cache-Control": "private, max-age=0",
+    "Content-Type": "text/html; charset=ISO-8859-1",
+    "Content-Security-Policy-Report-Only": "object-src 'none';base-uri 'self';script-src 'nonce-asJkK8UNtk_pacqjuCAjPQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp",
+    "Reporting-Endpoints": "default=\"//www.google.com/httpservice/retry/jserror?ei=VWatabfmKI6ei-gPw7XGyA8&cad=crash&error=Page%20Crash&jsel=1&bver=2392&dpf=h8oWrA8rA0kTXHt1KD9-OVBoeMxRWIgbc2Hjkt3Xd9c\"",
+    "Accept-CH": "Sec-CH-Prefers-Color-Scheme",
+    "P3P": "CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"",
+    "Content-Encoding": "gzip",
+    "Server": "gws",
+    "X-XSS-Protection": "0",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Set-Cookie": "__Secure-STRP=AEEP7gIeHQ6_jMabSBrkdS6baUmT1YhOmKx_v0mr4inr6WmnlTKhFGzkhX96hmVRlg_J0v7vcskIhqe5KH0AqpCTPAqHd6ZcoqXg; expires=Sun, 08-Mar-2026 12:11:45 GMT; path=/; domain=.google.com; Secure; SameSite=strict, AEC=AaJma5s9hxYTsE2wIFeQsNEMudhAMhH8oJBY01ObKK55myUncuHrQqlgbg; expires=Fri, 04-Sep-2026 12:06:45 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax, NID=529=E-Rc6xK-HOzqrOKfik7NJiql17tkPtv7b8k83Qc3fe3daGzUjQmUTVoyxfDB1TQObHa8RhocsTEaMRCZDtFYfu5B3qjpqzlssGrnTxopW91SiLioo_Rg4lfh3f6elcGP4lWdiLh1KqXLMm_psSPXfKDTvnl565iYaZfmQAbLmA53zfT7J32Ob_ybzxe1Z9IGBSbsVwPjIGDKAX1yBjSVV_gub-Lv4FdFtms; expires=Mon, 07-Sep-2026 12:06:45 GMT; path=/; domain=.google.com; HttpOnly, __Secure-BUCKET=CHg; expires=Fri, 04-Sep-2026 12:06:45 GMT; path=/; domain=.google.com; Secure; HttpOnly",
+    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "Transfer-Encoding": "chunked"
+  }
+}

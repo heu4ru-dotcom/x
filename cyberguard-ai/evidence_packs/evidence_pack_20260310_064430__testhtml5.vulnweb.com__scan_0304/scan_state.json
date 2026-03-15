@@ -1,0 +1,78 @@
+{
+    "pack_id": "evidence_pack_20260310_064430__testhtml5.vulnweb.com__scan_0304",
+    "scan_id": "0304",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-10T03:45:11.577275+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-10T03:45:57.853121+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-10T03:45:57.861465+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-10T03:49:04.987359+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-10T03:49:04.995250+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-10T03:51:26.566297+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-10T03:51:44.537755+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-10T03:52:41.569605+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "START",
+            "ts": "2026-03-10T03:52:41.578348+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "DONE",
+            "ts": "2026-03-10T03:53:03.545135+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-03-10T03:55:48.435054+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "FAILED",
+            "reason": "Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+            "ts": "2026-03-10T03:55:48.525886+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 95,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-10T03:55:48.541432+00:00",
+    "error": "Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+    "termination_reason": null
+}

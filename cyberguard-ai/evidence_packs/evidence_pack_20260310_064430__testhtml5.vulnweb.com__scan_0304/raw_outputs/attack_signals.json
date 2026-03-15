@@ -1,0 +1,50 @@
+[
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "cyberguard_test_payload",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "echo_test",
+    "confidence": 0.5,
+    "evidence": "Payload reflected in response body",
+    "timestamp": 1773114765.9311006
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "<img src=x onerror=alert(1)>",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "xss",
+    "confidence": 0.9,
+    "evidence": "XSS payload reflected with active tags",
+    "timestamp": 1773114769.9926345
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "JAVASCRIPT:ALERT(1)",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "xss",
+    "confidence": 0.9,
+    "evidence": "XSS payload reflected with active tags",
+    "timestamp": 1773114771.0004017
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "payload": "%253Csvg%2520onload%253Dalert%25281%2529%253E",
+    "baseline_status": 200,
+    "test_status": 200,
+    "reflection_found": true,
+    "error_found": false,
+    "signal_type": "xss",
+    "confidence": 0.9,
+    "evidence": "XSS payload reflected with active tags",
+    "timestamp": 1773114772.0394685
+  }
+]

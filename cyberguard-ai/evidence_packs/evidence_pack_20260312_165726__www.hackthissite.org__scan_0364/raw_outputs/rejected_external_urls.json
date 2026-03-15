@@ -1,0 +1,15 @@
+[
+  ":///",
+  ":///pages/irc/stats.php?mode=words&order=DESC",
+  ":///hof",
+  ":///user/forgotusername",
+  ":///pages/irc/stats.php?nickname=&start=0",
+  ":///user/resetpass",
+  "://adminlecture.php",
+  ":///user/login",
+  ":///register/submit",
+  "://",
+  ":///pages/articles/article.php",
+  ":///user/online",
+  ":///pages/comments/com_delete.php"
+]

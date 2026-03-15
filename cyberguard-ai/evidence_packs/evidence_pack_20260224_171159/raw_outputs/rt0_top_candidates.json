@@ -1,0 +1,114 @@
+[
+  {
+    "url": "http://testphp.vulnweb.com/search.php?test=query",
+    "base_url": "http://testphp.vulnweb.com/search.php",
+    "param": "searchFor",
+    "value": "",
+    "method": "POST",
+    "is_form": true,
+    "param_location": "form_input",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/categories.php",
+      "http://testphp.vulnweb.com/artists.php",
+      "http://testphp.vulnweb.com/disclaimer.php",
+      "http://testphp.vulnweb.com/cart.php",
+      "http://testphp.vulnweb.com/guestbook.php",
+      "http://testphp.vulnweb.com/login.php",
+      "http://testphp.vulnweb.com/userinfo.php",
+      "http://testphp.vulnweb.com/index.php",
+      "http://testphp.vulnweb.com"
+    ],
+    "discovered_on": "http://testphp.vulnweb.com/categories.php",
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "http://testphp.vulnweb.com/search.php?test=query"
+  },
+  {
+    "url": "http://testphp.vulnweb.com/search.php?test=query",
+    "base_url": "http://testphp.vulnweb.com/search.php",
+    "param": "goButton",
+    "value": "",
+    "method": "POST",
+    "is_form": true,
+    "param_location": "form_input",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/categories.php",
+      "http://testphp.vulnweb.com/artists.php",
+      "http://testphp.vulnweb.com/disclaimer.php",
+      "http://testphp.vulnweb.com/cart.php",
+      "http://testphp.vulnweb.com/guestbook.php",
+      "http://testphp.vulnweb.com/login.php",
+      "http://testphp.vulnweb.com/userinfo.php",
+      "http://testphp.vulnweb.com/index.php",
+      "http://testphp.vulnweb.com"
+    ],
+    "discovered_on": "http://testphp.vulnweb.com/categories.php",
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "http://testphp.vulnweb.com/search.php?test=query"
+  },
+  {
+    "url": "http://testphp.vulnweb.com/guestbook.php",
+    "base_url": "http://testphp.vulnweb.com/guestbook.php",
+    "param": "name",
+    "value": "",
+    "method": "POST",
+    "is_form": true,
+    "param_location": "form_input",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/guestbook.php"
+    ],
+    "discovered_on": "http://testphp.vulnweb.com/guestbook.php",
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "http://testphp.vulnweb.com/guestbook.php"
+  },
+  {
+    "url": "http://testphp.vulnweb.com/guestbook.php",
+    "base_url": "http://testphp.vulnweb.com/guestbook.php",
+    "param": "submit",
+    "value": "",
+    "method": "POST",
+    "is_form": true,
+    "param_location": "form_input",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/guestbook.php"
+    ],
+    "discovered_on": "http://testphp.vulnweb.com/guestbook.php",
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "http://testphp.vulnweb.com/guestbook.php"
+  },
+  {
+    "url": "http://testphp.vulnweb.com/userinfo.php",
+    "base_url": "http://testphp.vulnweb.com/userinfo.php",
+    "param": "uname",
+    "value": "",
+    "method": "POST",
+    "is_form": true,
+    "param_location": "form_input",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/login.php",
+      "http://testphp.vulnweb.com/userinfo.php"
+    ],
+    "discovered_on": "http://testphp.vulnweb.com/login.php",
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "http://testphp.vulnweb.com/userinfo.php"
+  }
+]

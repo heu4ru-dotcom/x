@@ -1,0 +1,25 @@
+{
+  "scan_id": "step2_ve",
+  "total_duration_sec": 29.68,
+  "phases": {
+    "RT0": {
+      "start": 1773153387.87475,
+      "end": 1773153395.708721,
+      "duration": 7.83397102355957,
+      "status": "done"
+    },
+    "RT1": {
+      "start": 1773153395.7097757
+    },
+    "RT5": {
+      "start": 1773153417.5503585,
+      "end": 1773153417.5503585,
+      "duration": 0.0,
+      "status": "done"
+    }
+  },
+  "tool_summary": {
+    "count": 0,
+    "avg_duration": 0
+  }
+}

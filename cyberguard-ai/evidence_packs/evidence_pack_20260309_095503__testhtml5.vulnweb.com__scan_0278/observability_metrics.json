@@ -1,0 +1,31 @@
+{
+  "scan_id": "0278",
+  "total_duration_sec": 1189.26,
+  "phases": {
+    "RT0": {
+      "start": 1773039339.6765969,
+      "end": 1773040128.229485,
+      "duration": 788.5528881549835,
+      "status": "done"
+    },
+    "RT1": {
+      "start": 1773040128.2372386,
+      "end": 1773040242.408709,
+      "duration": 114.17147040367126,
+      "status": "done"
+    },
+    "RT2": {
+      "start": 1773040242.415722
+    },
+    "RT5": {
+      "start": 1773040528.9335134,
+      "end": 1773040528.9335134,
+      "duration": 0.0,
+      "status": "done"
+    }
+  },
+  "tool_summary": {
+    "count": 0,
+    "avg_duration": 0
+  }
+}

@@ -1,0 +1,64 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-10T06:55:48.512823",
+    "target": "testhtml5.vulnweb.com",
+    "input_summary": {
+        "count": 2,
+        "sources": [
+            "security_headers_analyzer",
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=def14c0d6cff98d2c8de86bdb82394eba5644f1d92c09734a0968d67dfa344ba",
+            "raw_outputs/rt1_security_headers.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 2,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 1,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 1,
+        "metadata_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "12-12",
+                "reason": "Token '12-12' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": [
+            {
+                "id": "FND-6887",
+                "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            }
+        ],
+        "metadata_validation": [
+            {
+                "id": "FND-6230",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            },
+            {
+                "id": "FND-6887",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            }
+        ]
+    }
+}

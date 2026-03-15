@@ -1,0 +1,57 @@
+{
+    "policy_snapshot": {
+        "allowed_statuses_for_report": [
+            "CONFIRMED",
+            "VALIDATED"
+        ],
+        "excluded_statuses": [
+            "LEAD",
+            "REJECTED",
+            "POTENTIAL"
+        ],
+        "contract_filters_enabled": true,
+        "minimum_confidence_for_report": "MEDIUM",
+        "lead_exclusion_enabled": true
+    },
+    "decision_diagnostics": [
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Missing X-Frame-Options Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "status": "CONFIRMED",
+            "is_reportable": true,
+            "decision_reason": "Policy Match"
+        }
+    ],
+    "summary_counts": {
+        "total_finalized": 5,
+        "reportable_count": 5,
+        "non_reportable_count": 0,
+        "counts_by_status": {
+            "CONFIRMED": 5
+        },
+        "counts_by_reason": {}
+    }
+}

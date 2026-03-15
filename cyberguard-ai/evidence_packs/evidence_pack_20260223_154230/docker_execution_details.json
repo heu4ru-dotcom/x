@@ -1,0 +1,82 @@
+[
+    {
+        "tool": "curl_security_headers",
+        "iteration": 1,
+        "stdout": "curl: (7) Failed to connect to testphp.vulnweb.com port 443 after 21145 ms: Could not connect to server\r\n\n",
+        "command": "curl -I -L -k https://testphp.vulnweb.com",
+        "custom_filename": "rt1_security_headers.txt",
+        "phase": "RT1",
+        "task_id": "rt1_security_headers",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_robots",
+        "iteration": 1,
+        "stdout": "\n",
+        "command": "curl -s -L -k https://testphp.vulnweb.com/robots.txt",
+        "custom_filename": "rt1_robots_fetch.txt",
+        "phase": "RT1",
+        "task_id": "rt1_robots_fetch",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_sitemap",
+        "iteration": 1,
+        "stdout": "\n",
+        "command": "curl -s -L -k https://testphp.vulnweb.com/sitemap.xml",
+        "custom_filename": "rt1_sitemap_fetch.txt",
+        "phase": "RT1",
+        "task_id": "rt1_sitemap_fetch",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "nmap_scripts_safe",
+        "iteration": 1,
+        "stdout": "Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-23 12:43 +0000\r\nNmap scan report for testphp.vulnweb.com (44.228.249.3)\r\nHost is up (0.038s latency).\r\n\r\nPORT    STATE    SERVICE\r\n80/tcp  open     http\r\n|_http-title: Home of Acunetix Art\r\n| http-headers: \r\n|   Server: nginx/1.19.0\r\n|   Date: Mon, 23 Feb 2026 12:43:51 GMT\r\n|   Content-Type: text/html; charset=UTF-8\r\n|   Connection: close\r\n|   X-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\r\n|   \r\n|_  (Request type: HEAD)\r\n443/tcp filtered https\r\n\r\nNmap done: 1 IP address (1 host up) scanned in 4.38 seconds\r\n\n",
+        "command": "nmap --script=http-title,http-headers,ssl-cert -p 80,443 testphp.vulnweb.com",
+        "custom_filename": "rt1_nmap_safe.txt",
+        "phase": "RT1",
+        "task_id": "rt1_nmap_safe",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_options",
+        "iteration": 2,
+        "stdout": "curl: (7) Failed to connect to testphp.vulnweb.com port 443 after 21041 ms: Could not connect to server\r\n\n",
+        "command": "curl -X OPTIONS -I -k https://testphp.vulnweb.com",
+        "custom_filename": "rt2_http_options.txt",
+        "phase": "RT2",
+        "task_id": "rt2_http_options",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_auth_check",
+        "iteration": 2,
+        "stdout": "curl: (7) Failed to connect to testphp.vulnweb.com port 443 after 21150 ms: Could not connect to server\r\n\n",
+        "command": "curl -I -k https://testphp.vulnweb.com/admin",
+        "custom_filename": "rt2_admin_head.txt",
+        "phase": "RT2",
+        "task_id": "rt2_admin_head",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_login_check",
+        "iteration": 2,
+        "stdout": "curl: (7) Failed to connect to testphp.vulnweb.com port 443 after 21127 ms: Could not connect to server\r\n\n",
+        "command": "curl -I -k https://testphp.vulnweb.com/login",
+        "custom_filename": "rt2_login_head.txt",
+        "phase": "RT2",
+        "task_id": "rt2_login_head",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_home_body",
+        "iteration": 2,
+        "stdout": "\n",
+        "command": "curl -s -L -k https://testphp.vulnweb.com/",
+        "custom_filename": "rt2_home_html.txt",
+        "phase": "RT2",
+        "task_id": "rt2_home_html",
+        "execution_mode": "docker_v5"
+    }
+]

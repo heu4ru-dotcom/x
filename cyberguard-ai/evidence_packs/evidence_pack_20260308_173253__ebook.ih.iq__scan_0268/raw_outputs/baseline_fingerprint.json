@@ -1,0 +1,23 @@
+{
+  "server": "nginx",
+  "x_powered_by": "",
+  "content_type": "text/html; charset=utf-8",
+  "technologies": [
+    "nginx"
+  ],
+  "status": 200,
+  "headers_snapshot": {
+    "Server": "nginx",
+    "Date": "Sun, 08 Mar 2026 14:33:33 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Last-Modified": "Tue, 03 Feb 2026 14:19:22 GMT",
+    "Vary": "Accept-Encoding",
+    "ETag": "W/\"698203ea-21c\"",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Pragma": "no-cache",
+    "Expires": "0",
+    "Content-Encoding": "gzip"
+  }
+}

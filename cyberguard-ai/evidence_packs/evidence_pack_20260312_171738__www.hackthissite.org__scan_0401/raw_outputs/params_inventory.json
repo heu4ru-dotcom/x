@@ -1,0 +1,66 @@
+[
+  {
+    "name": "g",
+    "occurrences": 4,
+    "sources": [
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2Fadmin%2Frss",
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2FbugManagement",
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fincludes",
+      "http://www.hackthissite.org/pages/showsource/viewhts.php?f=stats.php&g=pages%2Firc%2F"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "mode",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470",
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=0"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "order",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470",
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=0"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "start",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470",
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=0"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "class",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=1",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=2"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "cat",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=1",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=5"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "f",
+    "occurrences": 1,
+    "sources": [
+      "http://www.hackthissite.org/pages/showsource/viewhts.php?f=stats.php&g=pages%2Firc%2F"
+    ],
+    "priority": "normal"
+  }
+]

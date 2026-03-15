@@ -1,0 +1,6 @@
+{
+    "new_version": "cyberguard-kali:vTest",
+    "tools": [
+        "curl"
+    ]
+}

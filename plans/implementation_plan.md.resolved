@@ -1,0 +1,41 @@
+# Batch 7 Implementation Plan - System Hardening & Regression Protection
+
+This batch focuses on creating a regression and hardening layer to protect the improvements made in Batches 1–6. This includes automated system integrity checks and focused regression tests for discovery, attack promotion, report consistency, and RT5 validator logic.
+
+## Proposed Changes
+
+### 1. Integrity Verification Script [NEW] [scripts/verify_system_integrity.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/scripts/verify_system_integrity.py)
+Create a standalone script to validate evidence pack health:
+- **Artifact Existence**: Check for [findings.json](file:///g:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260225_175517/findings.json), [report_final.md](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_135952__testphp.vulnweb.com__scan_0258/report_final.md), [discovery_pipeline_metrics.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_143740__testphp.vulnweb.com__scan_0264/raw_outputs/discovery_pipeline_metrics.json), [report_consistency_check.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_142929__testphp.vulnweb.com__scan_0260/report_consistency_check.json), etc.
+- **Data Integrity**: Parse JSON artifacts and verify field existence and basic constraints.
+- **Consistency Audit**: Verify report/findings alignment using [report_consistency_check.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_142929__testphp.vulnweb.com__scan_0260/report_consistency_check.json).
+- **Diagnostics Validation**: Confirm [reportability_diagnostics.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_143526__testphp.vulnweb.com__scan_0262/reportability_diagnostics.json) has policy snapshots and decision logs.
+
+### 2. Regression Test Suite [NEW] [tests/regression/](file:///g:/shanon%20ai%20agent/cyberguard-ai/tests/regression/)
+- **[tests/regression/test_discovery.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/tests/regression/test_discovery.py)**: Verify [parameter_candidates.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_142929__testphp.vulnweb.com__scan_0260/raw_outputs/parameter_candidates.json) and metric tracking.
+- **[tests/regression/test_attack.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/tests/regression/test_attack.py)**: Verify attack promotion signals and RT3 metrics.
+- **[tests/regression/test_reporting_integrity.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/tests/regression/test_reporting_integrity.py)**: Verify findings/report title and count matching.
+- **[tests/regression/test_rt5_metadata_reg.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/tests/regression/test_rt5_metadata_reg.py)**: Verify metadata field recognition and grounding isolation.
+- **[tests/regression/test_dashboard_contract.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/tests/regression/test_dashboard_contract.py)**: Verify API response contracts for post-scan states.
+
+### 3. Hardening Improvements [MODIFY]
+- **[core/report_generator.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/core/report_generator.py)**: Add safer JSON parsing with defaults.
+- **[core/validator_helpers.py](file:///g:/shanon%20ai%20agent/cyberguard-ai/core/validator_helpers.py)**: (If exists) Add explicit exception types for artifact failures.
+
+## Artifact Health Model
+`verify_system_integrity.py` uses a tiered health model:
+- **CRITICAL**: Missing SSOT artifacts ([findings.json](file:///g:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260225_175517/findings.json), [report_final.md](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_135952__testphp.vulnweb.com__scan_0258/report_final.md)).
+- **WARNING**: Missing non-blocking diagnostic artifacts ([reportability_diagnostics.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_143526__testphp.vulnweb.com__scan_0262/reportability_diagnostics.json), [discovery_pipeline_metrics.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_143740__testphp.vulnweb.com__scan_0264/raw_outputs/discovery_pipeline_metrics.json)).
+- **INCONSISTENT**: Data mismatch between report and findings (detected via [report_consistency_check.json](file:///G:/shanon%20ai%20agent/cyberguard-ai/evidence_packs/evidence_pack_20260308_142929__testphp.vulnweb.com__scan_0260/report_consistency_check.json)).
+
+## Protected Behaviors (Batches 1–6)
+- **Batch 1/2**: Discovery metrics and attack promotion signals.
+- **Batch 3**: Finding-to-Report consistency and diagnostic audit trail.
+- **Batch 4**: Unified dashboard API contracts (report/pdf booleans).
+- **Batch 5**: PDF artifact presence and download metadata.
+- **Batch 6**: RT5 metadata-aware validation rules.
+
+## Verification Plan
+1. Run `python scripts/verify_system_integrity.py --pack <existing_pack_path>` and verify output.
+2. Run `pytest tests/regression/` and verify all tests pass.
+3. Simulate a failure (e.g., delete an artifact) and confirm detection.

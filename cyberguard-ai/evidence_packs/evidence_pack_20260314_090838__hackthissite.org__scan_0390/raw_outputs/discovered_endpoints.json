@@ -1,0 +1,2636 @@
+[
+  {
+    "path": "/",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/articles/list/1/1",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/pages/articles/article.php"
+    ]
+  },
+  {
+    "path": "/articles/list/11/1",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/pages/articles/article.php"
+    ]
+  },
+  {
+    "path": "/articles/list/7/1",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/pages/articles/article.php"
+    ]
+  },
+  {
+    "path": "/articles/read/1145",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/pages/articles/article.php"
+    ]
+  },
+  {
+    "path": "/articles/read/1149",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/pages/articles/article.php"
+    ]
+  },
+  {
+    "path": "/articles/read/1154",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/assets/sentry.0c7d02df18658200.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/discord/join"
+    ]
+  },
+  {
+    "path": "/blogs",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/com/report/100515",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Night-Mist"
+    ]
+  },
+  {
+    "path": "/com/report/100523",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/jack3134"
+    ]
+  },
+  {
+    "path": "/com/report/100527",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/jack3134"
+    ]
+  },
+  {
+    "path": "/com/report/100531",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/lily2808"
+    ]
+  },
+  {
+    "path": "/com/report/100533",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/lily2808"
+    ]
+  },
+  {
+    "path": "/com/report/100535",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/lily2808"
+    ]
+  },
+  {
+    "path": "/com/report/100536",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/j44r4"
+    ]
+  },
+  {
+    "path": "/com/report/100538",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/kanejoyce"
+    ]
+  },
+  {
+    "path": "/com/report/100551",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/assignment_help"
+    ]
+  },
+  {
+    "path": "/com/report/100554",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/kritishah"
+    ]
+  },
+  {
+    "path": "/com/report/100555",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/kritishah"
+    ]
+  },
+  {
+    "path": "/com/report/100556",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/2890967814"
+    ]
+  },
+  {
+    "path": "/com/report/100558",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/2890967814"
+    ]
+  },
+  {
+    "path": "/com/report/100562",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/vanguardcp"
+    ]
+  },
+  {
+    "path": "/com/report/100563",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/vanguardcp"
+    ]
+  },
+  {
+    "path": "/com/report/100564",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/vanguardcp"
+    ]
+  },
+  {
+    "path": "/com/report/100565",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/vanguardcp"
+    ]
+  },
+  {
+    "path": "/com/report/100567",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/kaneloyed"
+    ]
+  },
+  {
+    "path": "/com/report/100573",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/joelgriffin"
+    ]
+  },
+  {
+    "path": "/com/report/100574",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/joelgriffin"
+    ]
+  },
+  {
+    "path": "/com/report/100583",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/dinodeny"
+    ]
+  },
+  {
+    "path": "/com/report/100591",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/pgslot-thai"
+    ]
+  },
+  {
+    "path": "/com/report/100600",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/canon01"
+    ]
+  },
+  {
+    "path": "/com/report/100610",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/zoomslot88"
+    ]
+  },
+  {
+    "path": "/com/report/100614",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/cdraustralia123"
+    ]
+  },
+  {
+    "path": "/com/report/100621",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Sk creations"
+    ]
+  },
+  {
+    "path": "/com/report/100627",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/THE K2"
+    ]
+  },
+  {
+    "path": "/com/report/100628",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/THE K2"
+    ]
+  },
+  {
+    "path": "/com/report/100630",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Johntobert123"
+    ]
+  },
+  {
+    "path": "/com/report/100644",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Security00"
+    ]
+  },
+  {
+    "path": "/com/report/100645",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Security00"
+    ]
+  },
+  {
+    "path": "/com/report/100668",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/aaGS_1128"
+    ]
+  },
+  {
+    "path": "/com/report/100678",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/luvesito00"
+    ]
+  },
+  {
+    "path": "/com/report/100679",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/luvesito00"
+    ]
+  },
+  {
+    "path": "/com/report/100680",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Taha Ovic"
+    ]
+  },
+  {
+    "path": "/com/report/100692",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/black faceusa"
+    ]
+  },
+  {
+    "path": "/com/report/100699",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/E i s s a"
+    ]
+  },
+  {
+    "path": "/com/report/100705",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Blods7ygx"
+    ]
+  },
+  {
+    "path": "/com/report/100710",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Hackerspands 123"
+    ]
+  },
+  {
+    "path": "/com/report/100713",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/MOMO_BEN"
+    ]
+  },
+  {
+    "path": "/com/report/100718",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/CZ96K47M"
+    ]
+  },
+  {
+    "path": "/com/report/100724",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/CZ96K47M"
+    ]
+  },
+  {
+    "path": "/com/report/100728",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Iduhemmanuel_57"
+    ]
+  },
+  {
+    "path": "/com/report/100733",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Gazaking500"
+    ]
+  },
+  {
+    "path": "/com/report/100740",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Roysingh12"
+    ]
+  },
+  {
+    "path": "/com/report/100746",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Sofasaif"
+    ]
+  },
+  {
+    "path": "/com/report/100753",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/BoyPloethe"
+    ]
+  },
+  {
+    "path": "/com/report/100754",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/BoyPloethe"
+    ]
+  },
+  {
+    "path": "/com/report/100757",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/BoyPloethe"
+    ]
+  },
+  {
+    "path": "/com/report/100759",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Hacker_505"
+    ]
+  },
+  {
+    "path": "/com/report/100767",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Parker6"
+    ]
+  },
+  {
+    "path": "/com/report/100769",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/jameszner27"
+    ]
+  },
+  {
+    "path": "/com/report/100771",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/saulvillavicencio_"
+    ]
+  },
+  {
+    "path": "/com/report/101408",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/com/report/101545",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/2/30"
+    ]
+  },
+  {
+    "path": "/com/report/101612",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/2/30"
+    ]
+  },
+  {
+    "path": "/com/report/101773",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/com/report/101859",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/com/report/101860",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/com/report/101944",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/com/report/101987",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/com/report/102132",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/com/report/102149",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/com/report/102299",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/com/report/102310",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/com/report/102319",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Rajuchoudhury241"
+    ]
+  },
+  {
+    "path": "/com/report/102395",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Zetex23"
+    ]
+  },
+  {
+    "path": "/com/report/102650",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/com/report/102729",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/4/30"
+    ]
+  },
+  {
+    "path": "/com/report/26258",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Night-Mist"
+    ]
+  },
+  {
+    "path": "/com/report/34892",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Night-Mist"
+    ]
+  },
+  {
+    "path": "/com/report/39635",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Night-Mist"
+    ]
+  },
+  {
+    "path": "/com/report/87795",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/com/report/88085",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/com/report/90356",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/com/report/91134",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/com/report/97645",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Johntobert123"
+    ]
+  },
+  {
+    "path": "/com/report/97677",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/com/report/97681",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/com/report/97729",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/com/report/97867",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/com/report/97972",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/com/report/98248",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/com/report/98273",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/com/report/98503",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/2/30"
+    ]
+  },
+  {
+    "path": "/com/report/98714",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/com/report/98748",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/alex030508030508030508"
+    ]
+  },
+  {
+    "path": "/com/report/98771",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/com/report/98804",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/com/report/99024",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/com/report/99155",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/com/report/99221",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/2/30"
+    ]
+  },
+  {
+    "path": "/com/report/99502",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/com/report/99646",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/com/report/99698",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/2/30"
+    ]
+  },
+  {
+    "path": "/com/report/99701",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/2/30"
+    ]
+  },
+  {
+    "path": "/com/report/99704",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/com/report/99709",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/donate",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/irc/ssl",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/pages/irc/reference.php"
+    ]
+  },
+  {
+    "path": "/killing/all/humans",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/lectures/read/880",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/lectures"
+    ]
+  },
+  {
+    "path": "/missions",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_ROBOTS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "robots.txt"
+    ]
+  },
+  {
+    "path": "/missions/javascript",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/missions/playit/extbasic/ebooks",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/missions/playit/extbasic/0"
+    ]
+  },
+  {
+    "path": "/news",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/news/24",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news"
+    ]
+  },
+  {
+    "path": "/news/view/703",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/news/view/718",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/news/view/725/2/30",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/news/view/725/2/ebooks",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/2/30"
+    ]
+  },
+  {
+    "path": "/news/view/726",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news"
+    ]
+  },
+  {
+    "path": "/news/view/728",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/news/view/728/3/30",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/pages/articles/article.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/pages/messages/msys/send.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "amp;action",
+      "id"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 12,
+    "sources": [
+      "https://hackthissite.org/user/view/edoepoe1",
+      "https://hackthissite.org/user/view/2890967814",
+      "https://hackthissite.org/user/view/Iduhemmanuel_57",
+      "https://hackthissite.org/user/view/E i s s a",
+      "https://hackthissite.org/user/view/Rajuchoudhury241"
+    ]
+  },
+  {
+    "path": "/pages/programs/pages/programs/programs.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "class",
+      "os"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 3,
+    "sources": [
+      "https://hackthissite.org/pages/programs/programs.php",
+      "https://hackthissite.org/pages/programs/programs.php",
+      "https://hackthissite.org/pages/programs/programs.php"
+    ]
+  },
+  {
+    "path": "/pages/programs/programs.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org"
+    ]
+  },
+  {
+    "path": "/pages/showsource/viewhts.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "g"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 3,
+    "sources": [
+      "https://hackthissite.org/pages/showsource/loopdeloop.php",
+      "https://hackthissite.org/pages/showsource/loopdeloop.php",
+      "https://hackthissite.org/pages/showsource/loopdeloop.php"
+    ]
+  },
+  {
+    "path": "/user/view/ALPHA SCOUT",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/user/view/Abdalhfahim",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/user/view/Alfiansybr",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/THE K2"
+    ]
+  },
+  {
+    "path": "/user/view/Alzer12",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/user/view/Bilal1379",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/andihhamdani"
+    ]
+  },
+  {
+    "path": "/user/view/CZ96K47M",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/user/view/DINESH_PRAJAPATI",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/alex030508030508030508"
+    ]
+  },
+  {
+    "path": "/user/view/E i s s a",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/user/view/FGCID_184865",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/user/view/GALIB1234",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/4/30"
+    ]
+  },
+  {
+    "path": "/user/view/Iamsrk",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/3/30"
+    ]
+  },
+  {
+    "path": "/user/view/Jackking_70",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/3/30"
+    ]
+  },
+  {
+    "path": "/user/view/Jsakuliinerr",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/user/view/Kage",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/blogs"
+    ]
+  },
+  {
+    "path": "/user/view/KthProg",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/user/view/LeeBack",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/user/view/Lpopp",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/user/view/MOMO_BEN",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/user/view/New456",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/user/view/NewtonPL",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/Night-Mist",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/user/view/Nuticulus",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/hof"
+    ]
+  },
+  {
+    "path": "/user/view/Saif_mijinyawa",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/3/30"
+    ]
+  },
+  {
+    "path": "/user/view/StenoPlasma",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/hof"
+    ]
+  },
+  {
+    "path": "/user/view/Uje176",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/2/30"
+    ]
+  },
+  {
+    "path": "/user/view/Vivian19",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/2/30"
+    ]
+  },
+  {
+    "path": "/user/view/abcassignmenthelp01",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728"
+    ]
+  },
+  {
+    "path": "/user/view/black faceusa",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/user/view/d0ct0r",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Night-Mist"
+    ]
+  },
+  {
+    "path": "/user/view/drabbani2",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/ebooks",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/edoepoe1",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725"
+    ]
+  },
+  {
+    "path": "/user/view/hackingbondoo7",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/hooksmorgan",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/2/30"
+    ]
+  },
+  {
+    "path": "/user/view/missions/basic/3",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/basic/5",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/extbasic/4",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/extbasic/9",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/forensic/1",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/javascript/1",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/javascript/3",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/programming/6",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/sisyang"
+    ]
+  },
+  {
+    "path": "/user/view/missions/realistic/1",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/realistic/5",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/realistic/6",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/missions/stego/12",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/user/view/missions/stego/15",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/user/view/mrXziro",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/3/30"
+    ]
+  },
+  {
+    "path": "/user/view/photo",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/raqtanvir",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/3/30"
+    ]
+  },
+  {
+    "path": "/user/view/sisyang",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Amelia"
+    ]
+  },
+  {
+    "path": "/user/view/test_user_12345678",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/thao1774",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/user/view/tom60090",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/724"
+    ]
+  },
+  {
+    "path": "/user/view/user/view/Kage/2/30",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/wallyngam",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/725/3/30"
+    ]
+  },
+  {
+    "path": "/user/view/weekend hacker",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/info/staff"
+    ]
+  },
+  {
+    "path": "/user/view/yasar kadri313",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/user/view/Kage"
+    ]
+  },
+  {
+    "path": "/user/view/zphisher",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "https://hackthissite.org/news/view/728/2/30"
+    ]
+  }
+]

@@ -1,0 +1,299 @@
+{
+    "claims": [
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "type": "Missing Content-Security-Policy (CSP) Header",
+            "severity": "Medium",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "reproduction_steps": "Not yet provided",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 4
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Prevents XSS and data injection attacks by restricting resource origins."
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "type": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "severity": "Medium",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "reproduction_steps": "Not yet provided",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 4
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Enforces HTTPS connections and prevents SSL-stripping attacks."
+        },
+        {
+            "title": "Missing X-Frame-Options Header",
+            "type": "Missing X-Frame-Options Header",
+            "severity": "Low",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "reproduction_steps": "Not yet provided",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 4
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Prevents clickjacking by controlling whether the page can be embedded in frames."
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "type": "Missing X-Content-Type-Options Header",
+            "severity": "Low",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "reproduction_steps": "Not yet provided",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 4
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Prevents MIME-type sniffing attacks. Should be set to 'nosniff'."
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "type": "Missing Permissions-Policy Header",
+            "severity": "Low",
+            "confidence": "CONFIRMED",
+            "status": "confirmed",
+            "evidence_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 4
+                    }
+                }
+            ],
+            "reproduction_steps": "Not yet provided",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated.",
+            "validation_state": "initial",
+            "candidate_state": "none",
+            "promotion_gate": "none",
+            "validator_ready": false,
+            "dedup_key": null,
+            "prevalidation_rank": null,
+            "intel_matches": [],
+            "intel_match_count": 0,
+            "intel_priority_hint": null,
+            "matched_sources": [],
+            "known_exploited_match": false,
+            "matched_cves": [],
+            "matched_cwes": [],
+            "matched_attack_techniques": [],
+            "intel_priority_score": 0,
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "tool": "security_headers_analyzer",
+            "file_path": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "raw_ref": {
+                "file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 4
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 403 Forbidden\nDate: Thu, 12 Mar 2026 12:27:37 GMT\nServer: Apache\nContent-Type: text/html; charset=iso-8859-1",
+            "source_file": "raw_outputs/curl_security_headers_raw_itRT1.txt",
+            "recommendation": "Controls which browser features the page can use (camera, microphone, geolocation, etc.)."
+        }
+    ]
+}

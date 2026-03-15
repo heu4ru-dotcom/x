@@ -1,0 +1,27 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: name 'findings_raw_count' is not defined",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "b561e962408f3ddea2622ad1c7e79f6ffdc2dcf23024cf6ee922da8ff83a63a8",
+    "contract_version": "cg.contract.scan.v1",
+    "exit_code": 1,
+    "failure_reason": "name 'findings_raw_count' is not defined",
+    "findings_count": 6,
+    "manifest_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260308_134151__testphp.vulnweb.com__scan_0254\\raw_outputs\\manifest_it2.json",
+    "manifest_path_rel": "raw_outputs\\manifest_it2.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260308_134151__testphp.vulnweb.com__scan_0254",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260308_134151__testphp.vulnweb.com__scan_0254",
+    "scan_id": "0254",
+    "status": "failed",
+    "target": "http://testphp.vulnweb.com/",
+    "termination_reason": null,
+    "timestamp": "2026-03-08T10:42:37.841800Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "validated_count": 6,
+    "warnings": [
+        "TLS_PROBE_UNVERIFIABLE"
+    ],
+    "zip_path_abs": null
+}

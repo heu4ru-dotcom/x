@@ -1,0 +1,10 @@
+{
+  "phase": "RT3",
+  "scan_id": "80b03abe",
+  "target": "http://localhost:1",
+  "claims_count": 0,
+  "evidence_count": 8,
+  "gate_warnings": [
+    "TLS_PROBE_UNVERIFIABLE"
+  ]
+}

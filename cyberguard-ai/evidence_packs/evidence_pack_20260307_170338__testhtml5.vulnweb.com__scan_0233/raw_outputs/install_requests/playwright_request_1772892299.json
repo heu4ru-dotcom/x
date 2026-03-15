@@ -1,0 +1,11 @@
+{
+    "binary": "playwright",
+    "install_method": "apt",
+    "timestamp": "2026-03-07T17:04:59.432707",
+    "approved": true,
+    "choice": "3",
+    "reason": "global_approve_all_flag",
+    "global_mode": "auto-approve",
+    "decision_scope": "global",
+    "tool_mode": "none"
+}

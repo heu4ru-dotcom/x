@@ -1,0 +1,65 @@
+{
+    "pack_id": "evidence_pack_20260301_153255__testhtml5.vulnweb.com__scan_0209",
+    "scan_id": "0209",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-01T12:33:33.981599+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "FAILED",
+            "reason": "unexpected character after line continuation character (multi_vector_analyzer.py, line 30)",
+            "ts": "2026-03-01T12:34:11.537416+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-01T12:34:11.539470+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-01T12:36:08.529856+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-01T12:36:08.532546+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-01T12:38:10.971594+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-01T12:38:10.974102+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-01T12:38:10.987514+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-03-01T12:38:11.154007+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "SUCCESS",
+    "updated_at": "2026-03-01T12:38:11.163879+00:00",
+    "error": null,
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

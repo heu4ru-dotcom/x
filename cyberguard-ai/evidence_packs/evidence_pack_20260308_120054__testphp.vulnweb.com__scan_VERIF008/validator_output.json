@@ -1,0 +1,39 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-08T12:01:36.484535",
+    "target": "http://testphp.vulnweb.com/",
+    "input_summary": {
+        "count": 6,
+        "sources": [
+            "security_headers_analyzer",
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=e5cbf8eac050d3edd30fb01b0b8281163953ef17ac171371bd3e78c4db8f865c",
+            "raw_outputs/rt1_security_headers.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": true,
+        "validated_ok": 6,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 1
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": [
+            {
+                "id": "C-0",
+                "title": "Open Port: 80",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            }
+        ]
+    }
+}

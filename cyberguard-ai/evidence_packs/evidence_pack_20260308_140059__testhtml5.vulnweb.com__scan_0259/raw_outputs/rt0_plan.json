@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-03-08T11:28:43.923170+00:00",
+  "target": "http://testhtml5.vulnweb.com/",
+  "selected_targets": [
+    "/login",
+    "/login",
+    "/ajax/popular",
+    "/ajax/latest",
+    "/ajax/like"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 0
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ],
+  "rt3_targeting_logic": "POST-parameter injection via discovered forms"
+}

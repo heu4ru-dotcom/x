@@ -1,0 +1,10 @@
+{
+  "discovered_endpoints": 4,
+  "extracted_params": 0,
+  "promoted_attack_candidates": 5,
+  "executed_attacks": 0,
+  "findings_by_source_before_rt5": {
+    "security_headers_analyzer": 6
+  },
+  "timestamp_utc": "2026-03-11T07:00:11.647394+00:00"
+}

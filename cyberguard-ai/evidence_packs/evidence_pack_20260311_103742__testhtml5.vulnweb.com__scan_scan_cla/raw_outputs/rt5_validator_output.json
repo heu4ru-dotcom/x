@@ -1,0 +1,25 @@
+{
+  "rt5": {
+    "all_pass": false,
+    "return_code": 4,
+    "failed_gate_id": "C1",
+    "failed_gate_name": "GLOBAL_TOKEN_GATE",
+    "failure_reason": "HALLUCINATION_TOKEN",
+    "hallucination_tokens": [
+      {
+        "token": "AngularJS",
+        "reason": "Token 'AngularJS' found in report but NOT in evidence or schema fields (Hallucination)."
+      }
+    ],
+    "raw_validator_output_path": "raw_outputs/rt5_validator_stdout.txt",
+    "notes": []
+  },
+  "counts": {
+    "rt5_input_count": 6,
+    "mas_refiner_validated_count": 6,
+    "rt5_item_accepted_count": 1,
+    "rt5_item_rejected_count": 0
+  },
+  "inconsistency_detected": false,
+  "timestamp_utc": "2026-03-11T07:38:20.507741+00:00"
+}

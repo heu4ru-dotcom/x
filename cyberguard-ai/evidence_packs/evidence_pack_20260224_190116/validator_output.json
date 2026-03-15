@@ -1,0 +1,49 @@
+{
+    "validator_version": "4.3-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-24T19:23:22.889210",
+    "target": "http://testphp.vulnweb.com",
+    "input_summary": {
+        "count": 0,
+        "sources": [],
+        "file_refs": []
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 0,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0,
+        "hallucination_violations_count": 6,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": []
+    }
+}

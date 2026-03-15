@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-03-09T09:00:33.095582+00:00",
+  "status": "healthy",
+  "resources": {
+    "cpu_percent": 0.0,
+    "memory_mb": 389.52,
+    "fd_count": -1
+  },
+  "system": {
+    "load_avg": [
+      0,
+      0,
+      0
+    ],
+    "docker_status": "unknown"
+  }
+}

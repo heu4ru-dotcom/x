@@ -1,0 +1,32 @@
+HTTP/2 301 
+[1mlocation[0m: ]8;;https://www.google.com/\https://www.google.com/
+]8;;\[1mcontent-type[0m: text/html; charset=UTF-8
+[1mcontent-security-policy-report-only[0m: object-src 'none';base-uri 'self';script-src 'nonce-4fgULb_yCy_lJtFBm83eOA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+[1mreporting-endpoints[0m: default="//www.google.com/httpservice/retry/jserror?ei=PWetafP3DZzB5OUP8NbCqAo&cad=crash&error=Page%20Crash&jsel=1&bver=2392&dpf=h8oWrA8rA0kTXHt1KD9-OVBoeMxRWIgbc2Hjkt3Xd9c"
+[1mdate[0m: Sun, 08 Mar 2026 12:10:37 GMT
+[1mexpires[0m: Tue, 07 Apr 2026 12:10:37 GMT
+[1mcache-control[0m: public, max-age=2592000
+[1mserver[0m: gws
+[1mcontent-length[0m: 220
+[1mx-xss-protection[0m: 0
+[1mx-frame-options[0m: SAMEORIGIN
+[1malt-svc[0m: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+HTTP/2 200 
+[1mcontent-type[0m: text/html; charset=ISO-8859-1
+[1mcontent-security-policy-report-only[0m: object-src 'none';base-uri 'self';script-src 'nonce-p2J5nCLPLOL4eM_2kbJkfw' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+[1mreporting-endpoints[0m: default="//www.google.com/httpservice/retry/jserror?ei=PWetad-zKoPL1sQPic2NyQk&cad=crash&error=Page%20Crash&jsel=1&bver=2392&dpf=h8oWrA8rA0kTXHt1KD9-OVBoeMxRWIgbc2Hjkt3Xd9c"
+[1maccept-ch[0m: Sec-CH-Prefers-Color-Scheme
+[1mp3p[0m: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+[1mdate[0m: Sun, 08 Mar 2026 12:10:37 GMT
+[1mserver[0m: gws
+[1mx-xss-protection[0m: 0
+[1mx-frame-options[0m: SAMEORIGIN
+[1mexpires[0m: Sun, 08 Mar 2026 12:10:37 GMT
+[1mcache-control[0m: private
+[1mset-cookie[0m: AEC=AaJma5ucCgMzyGxsqDffpu8y9gYmJ8KHXmJUCPpQAdJ5f6p88fN70pfVZQ; expires=Fri, 04-Sep-2026 12:10:37 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
+[1mset-cookie[0m: NID=529=dG9IFDd5WqQnIAEQGFuwIoPwin3laeJ-KrXrRqyuOaqVyZHEKgwap4J1wdAtmuRQ6Wtn1mTUkF_I-Wf8z1pPRCVDkETS3th58g2OZYDosXZ4qqiZUhgH6I9pU-8yFjLj2JUA6YXZSCiWKN5gfNhQWc_oO5NA_v8tP2MkCuFLDqjXvst3K4G7IkF1xbfiwjHAJywxObPJKGYTzQUgnE6UvD2OtYOaLw; expires=Mon, 07-Sep-2026 12:10:37 GMT; path=/; domain=.google.com; HttpOnly
+[1mset-cookie[0m: __Secure-BUCKET=CLgB; expires=Fri, 04-Sep-2026 12:10:37 GMT; path=/; domain=.google.com; Secure; HttpOnly
+[1malt-svc[0m: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+

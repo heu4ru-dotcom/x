@@ -1,0 +1,9 @@
+[
+  "/ajax/latest",
+  ":///login",
+  ":///ajax/popular",
+  ":///ajax/like",
+  "/ajax/like",
+  "/ajax/popular",
+  ":///ajax/latest"
+]

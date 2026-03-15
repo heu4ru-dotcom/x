@@ -1,0 +1,86 @@
+{
+    "target": "testhtml5.vulnweb.com",
+    "iteration": 3,
+    "timestamp": "2026-02-26T01:21:59.447345",
+    "files": [
+        {
+            "name": "rt3_sqlmap_0.txt",
+            "path": "raw_outputs/rt3_sqlmap_0.txt",
+            "tool": "sqlmap",
+            "bytes": 1334,
+            "sha256": "1fceebe338428958799b60765921f9b81beb0365ec4d1244fdb0be6e3735c1ab",
+            "execution_ref": "sqlmap_0"
+        },
+        {
+            "name": "rt3_sqlmap_1.txt",
+            "path": "raw_outputs/rt3_sqlmap_1.txt",
+            "tool": "sqlmap",
+            "bytes": 1299,
+            "sha256": "d86c3a171acc0b50d592a99aabe768ed2c8a32893fd115b0215e9b99b901975c",
+            "execution_ref": "sqlmap_1"
+        },
+        {
+            "name": "rt3_sqlmap_2.txt",
+            "path": "raw_outputs/rt3_sqlmap_2.txt",
+            "tool": "sqlmap",
+            "bytes": 1093,
+            "sha256": "1c8bc72a6a9d6e9110eaa200026808132f059a6ec242dcf207233257473bcd33",
+            "execution_ref": "sqlmap_2"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 2230,
+            "sha256": "830bfc057e281bd7451e2772bd8b4c3495a58c7d6cd3207980d9b6b2a746771b",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 20537,
+            "sha256": "cd4b3c794b44ad043625352a004d408e734d55bdbc370788bdce67c2111b5ae0",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "sqlmap_0",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testhtml5.vulnweb.com/login\" --data=\"username=test\" --batch --random-agent --level=2 --risk=1 --forms",
+            "phase": "RT3",
+            "timestamp": "2026-02-26T01:21:59.456785",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_0.txt"
+            ]
+        },
+        {
+            "id": "sqlmap_1",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testhtml5.vulnweb.com/login\" --data=\"password=test\" --batch --random-agent --level=2 --risk=1 --forms",
+            "phase": "RT3",
+            "timestamp": "2026-02-26T01:21:59.465039",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_1.txt"
+            ]
+        },
+        {
+            "id": "sqlmap_2",
+            "tool": "sqlmap",
+            "command": "sqlmap -u \"http://testhtml5.vulnweb.com/ajax/like?id=\" --forms --batch --random-agent --level=1 --risk=1",
+            "phase": "RT3",
+            "timestamp": "2026-02-26T01:21:59.471779",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt3_sqlmap_2.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

@@ -1,0 +1,13 @@
+{
+    "total_requests": 14,
+    "max_requests": 400,
+    "total_errors": 2,
+    "status_counts": {
+        "200": 12,
+        "404": 2
+    },
+    "exhausted": false,
+    "current_rate": 2.0,
+    "backoff_multiplier": 1.0,
+    "timestamp": 1771950202.757278
+}

@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260224_180048",
+    "scan_id": "Scan #46",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-02-24T15:00:53.590494+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-02-24T15:01:02.138057+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-02-24T15:01:02.145612+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-02-24T15:01:10.271689+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-02-24T15:01:10.274234+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-02-24T15:01:14.333687+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-02-24T15:01:14.334700+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-02-24T15:35:37.083913+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-02-24T15:35:37.268577+00:00",
+    "error": "Validator Rejected Findings (Zero-Hallucination Violation)",
+    "termination_reason": null,
+    "error_code": "HALLUCINATION_DETECTED",
+    "error_summary": null
+}

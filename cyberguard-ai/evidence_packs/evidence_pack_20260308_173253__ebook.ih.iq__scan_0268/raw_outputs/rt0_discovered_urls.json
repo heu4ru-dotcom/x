@@ -1,0 +1,200 @@
+{
+  "url_list": [
+    "http://ebook.ih.iq/",
+    "http://ebook.ih.iq/assets/favicon-DX8OcEbI.ico",
+    "http://ebook.ih.iq/assets/index-BZge3Cw1.js",
+    "http://ebook.ih.iq/assets/index-CIU5yBzH.css",
+    "https://ebook.ih.iq/",
+    "https://ebook.ih.iq/assets/AtabaNameNight-Ds_jFSgH.svg",
+    "https://ebook.ih.iq/assets/Group-MOCfSJgR.svg",
+    "https://ebook.ih.iq/assets/VCol-BbGG--Tp.js",
+    "https://ebook.ih.iq/assets/VContainer-DyHdaXpv.js",
+    "https://ebook.ih.iq/assets/VForm-ChYFHMOg.js",
+    "https://ebook.ih.iq/assets/app_logo-BUifvs3I.svg",
+    "https://ebook.ih.iq/assets/ebook_svg2-Bbw03AcB.svg",
+    "https://ebook.ih.iq/assets/favicon-DX8OcEbI.ico",
+    "https://ebook.ih.iq/assets/google-4LHa7scr.woff2",
+    "https://ebook.ih.iq/assets/index-BZge3Cw1.js",
+    "https://ebook.ih.iq/assets/index-CIU5yBzH.css",
+    "https://ebook.ih.iq/assets/login-DM95fWpi.js",
+    "https://ebook.ih.iq/assets/login-N5ZpmpGQ.css",
+    "https://ebook.ih.iq/assets/login.store-CXYbKLP6.js",
+    "https://ebook.ih.iq/assets/logo-DptD5PcM.svg",
+    "https://ebook.ih.iq/assets/logonigth-CE82LPYj.svg",
+    "https://ebook.ih.iq/assets/materialdesignicons-webfont-Dp5v-WZN.woff2?v=7.4.47",
+    "https://ebook.ih.iq/assets/showConnection-Cc5_S-U6.css",
+    "https://ebook.ih.iq/assets/showConnection.vue_vue_type_script_setup_true_lang-BT3Cr66s.js"
+  ],
+  "param_templates": [],
+  "count": 24,
+  "urls": [
+    {
+      "url": "http://ebook.ih.iq/",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://ebook.ih.iq/assets/favicon-DX8OcEbI.ico",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://ebook.ih.iq",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://ebook.ih.iq/assets/index-BZge3Cw1.js",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://ebook.ih.iq",
+      "kb_assisted": false
+    },
+    {
+      "url": "http://ebook.ih.iq/assets/index-CIU5yBzH.css",
+      "origin": "EVIDENCE_HTML",
+      "confidence": "medium",
+      "source": "http://ebook.ih.iq",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/AtabaNameNight-Ds_jFSgH.svg",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/Group-MOCfSJgR.svg",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/VCol-BbGG--Tp.js",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/VContainer-DyHdaXpv.js",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/VForm-ChYFHMOg.js",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/app_logo-BUifvs3I.svg",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/ebook_svg2-Bbw03AcB.svg",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/favicon-DX8OcEbI.ico",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/google-4LHa7scr.woff2",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/index-BZge3Cw1.js",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/index-CIU5yBzH.css",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/login-DM95fWpi.js",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/login-N5ZpmpGQ.css",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/login.store-CXYbKLP6.js",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/logo-DptD5PcM.svg",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/logonigth-CE82LPYj.svg",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/materialdesignicons-webfont-Dp5v-WZN.woff2?v=7.4.47",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/showConnection-Cc5_S-U6.css",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://ebook.ih.iq/assets/showConnection.vue_vue_type_script_setup_true_lang-BT3Cr66s.js",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "headless_container",
+      "kb_assisted": false
+    }
+  ]
+}

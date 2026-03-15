@@ -1,0 +1,29 @@
+{
+    "finalized_findings_count": 4,
+    "reportable_findings_count": 4,
+    "report_markdown_count": 4,
+    "findings_titles": [
+        "Missing X-Frame-Options Header",
+        "Missing X-Content-Type-Options Header",
+        "Missing Permissions-Policy Header",
+        "Overly Permissive CORS: Access-Control-Allow-Origin: *"
+    ],
+    "report_titles": [
+        "Missing X-Frame-Options Header",
+        "Missing X-Content-Type-Options Header",
+        "Missing Permissions-Policy Header",
+        "Overly Permissive CORS: Access-Control-Allow-Origin: *"
+    ],
+    "missing_titles": [],
+    "extra_titles": [],
+    "findings_severity_distribution": {
+        "low": 3,
+        "medium": 1
+    },
+    "report_severity_distribution": {
+        "low": 3,
+        "medium": 1
+    },
+    "match_status": true,
+    "generation_timestamp": "2026-03-14T06:23:51.868878+00:00"
+}

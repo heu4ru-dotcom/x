@@ -1,0 +1,12 @@
+--- STDOUT ---
+RT5_METADATA_FIELD_ACCEPTED: FND-6230.raw_refs
+RT5_LINE_LOCATOR_VALID: 12-12
+RT5_METADATA_FIELD_ACCEPTED: FND-6230.reproduction_steps
+RT5_METADATA_FIELD_ACCEPTED: FND-6887.raw_refs
+RT5_LINE_LOCATOR_VALID: 6-6
+Validation Result: FAIL
+Violations Logged: evidence_packs\evidence_pack_20260310_064430__testhtml5.vulnweb.com__scan_0304\validator_output.json
+
+--- STDERR ---
+
+--- RETURN CODE: 4 ---

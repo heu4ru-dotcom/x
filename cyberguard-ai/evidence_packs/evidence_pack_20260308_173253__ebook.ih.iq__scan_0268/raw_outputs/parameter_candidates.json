@@ -1,0 +1,66 @@
+[
+  {
+    "name": "/gi,(i,s,o,l)",
+    "source_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?",
+    "endpoint": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "static_js",
+    "confidence": "high",
+    "high_priority": false,
+    "sample_value": ">{const c=parseInt(l);return e",
+    "sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  },
+  {
+    "name": "c>",
+    "source_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?",
+    "endpoint": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "static_js",
+    "confidence": "high",
+    "high_priority": false,
+    "sample_value": "85||!e",
+    "sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  },
+  {
+    "name": "c<",
+    "source_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?",
+    "endpoint": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "static_js",
+    "confidence": "high",
+    "high_priority": false,
+    "sample_value": "15?",
+    "sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  },
+  {
+    "name": "v",
+    "source_url": "headless_container",
+    "endpoint": "/assets/materialdesignicons-webfont-Dp5v-WZN.woff2",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "url_query",
+    "confidence": "high",
+    "high_priority": false,
+    "sample_value": "7.4.47",
+    "sources": [
+      "EVIDENCE_XHR"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  }
+]

@@ -1,0 +1,47 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-09T18:07:53.964788",
+    "target": "testhtml5.vulnweb.com",
+    "input_summary": {
+        "count": 1,
+        "sources": [
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=114446ee35f3248ef1c5807a0d3f4f518106257f7c72e933ed414893b63efb60"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 1,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 1,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 0,
+        "metadata_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "12-12",
+                "reason": "Token '12-12' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": [],
+        "metadata_validation": [
+            {
+                "id": "FND-5855",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            }
+        ]
+    }
+}

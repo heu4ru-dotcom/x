@@ -1,0 +1,9 @@
+HTTP/1.1 301 Moved Permanently
+[1mServer[0m: nginx/1.19.0
+[1mDate[0m: Tue, 24 Feb 2026 10:45:05 GMT
+[1mContent-Type[0m: text/html
+[1mContent-Length[0m: 169
+[1mLocation[0m: ]8;;http://testphp.vulnweb.com/admin/\http://testphp.vulnweb.com/admin/
+]8;;\[1mConnection[0m: keep-alive
+
+

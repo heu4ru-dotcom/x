@@ -1,0 +1,1 @@
+{"event_id": "98bdafb0-1680-4749-ba8f-f1cdf0e63eb4", "session_id": 202, "ts": "2026-03-12T14:42:33.195429+00:00", "type": "scan_failed", "phase": "ERROR", "message": "Scan workflow crashed: 'NoneType' object has no attribute 'group'", "severity": "ERROR", "meta": {}}

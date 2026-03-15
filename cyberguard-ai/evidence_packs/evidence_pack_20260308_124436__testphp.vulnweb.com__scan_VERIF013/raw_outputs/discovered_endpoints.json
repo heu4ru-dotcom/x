@@ -1,0 +1,215 @@
+[
+  {
+    "path": "/AJAX/index.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/AJAX/styles.css",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com/AJAX/index.php"
+    ]
+  },
+  {
+    "path": "/Mod_Rewrite_Shop",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/artists.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/cart.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/categories.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/disclaimer.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/guestbook.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/hpp",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "pp"
+    ],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 2,
+    "sources": [
+      "http://testphp.vulnweb.com",
+      "http://testphp.vulnweb.com/hpp"
+    ]
+  },
+  {
+    "path": "/index.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/login.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/privacy.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  },
+  {
+    "path": "/signup.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com/login.php"
+    ]
+  },
+  {
+    "path": "/style.css",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com/index.php"
+    ]
+  },
+  {
+    "path": "/userinfo.php",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_HTML"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testphp.vulnweb.com"
+    ]
+  }
+]

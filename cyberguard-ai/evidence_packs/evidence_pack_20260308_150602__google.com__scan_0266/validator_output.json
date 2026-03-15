@@ -1,0 +1,39 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-08T15:25:14.223700",
+    "target": "https://google.com",
+    "input_summary": {
+        "count": 2,
+        "sources": [
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=7af62fc4a644f3c3a804690a46979ad2774c7c2caea82fb0bfd9f116c26f5480"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 2,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 2,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "12-12",
+                "reason": "Token '12-12' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "48-48",
+                "reason": "Token '48-48' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": []
+    }
+}

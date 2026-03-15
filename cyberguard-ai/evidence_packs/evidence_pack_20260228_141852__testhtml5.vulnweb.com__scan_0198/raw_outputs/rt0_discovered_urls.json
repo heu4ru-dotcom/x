@@ -1,0 +1,22 @@
+{
+  "base_url": "http://testhtml5.vulnweb.com",
+  "timestamp": "2026-02-28T14:19:20.100889",
+  "url_list": [
+    "http://testhtml5.vulnweb.com/static/app/app.js",
+    "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+    "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+    "http://testhtml5.vulnweb.com/static/app/post.js",
+    "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+  ],
+  "count": 5,
+  "forms_detected_total": 0,
+  "forms_detected_unique": 0,
+  "forms_detected": 0,
+  "forms_unique": 0,
+  "js_urls_detected": 0,
+  "pages_crawled": 5,
+  "url_sources": [],
+  "param_templates": [],
+  "sitemap_count": 0,
+  "robots_rules_count": 0
+}

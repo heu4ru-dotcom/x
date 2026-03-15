@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-08T08:03:39.194456+00:00",
+  "target": "http://testphp.vulnweb.com/",
+  "selected_targets": [],
+  "traffic_budget": {
+    "max_requests": 100,
+    "used": 0
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ],
+  "rt3_targeting_logic": "POST-parameter injection via discovered forms"
+}

@@ -1,0 +1,41 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-08 14:35 +0000
+Nmap scan report for ebook.ih.iq (185.158.21.252)
+Host is up (0.0016s latency).
+
+PORT    STATE SERVICE
+80/tcp  open  http
+|_http-title: Site doesn't have a title (text/html; charset=utf-8, text/plain; charset=UTF-8).
+| http-headers: 
+|   Server: nginx
+|   Date: Sun, 08 Mar 2026 14:35:47 GMT
+|   Content-Type: text/html; charset=utf-8
+|   Content-Length: 44
+|   Connection: close
+|   Content-Type: text/plain; charset=UTF-8
+|   
+|_  (Request type: GET)
+443/tcp open  https
+| ssl-cert: Subject: commonName=ih.iq
+| Subject Alternative Name: DNS:*.ih.iq, DNS:ih.iq
+| Issuer: commonName=R13/organizationName=Let's Encrypt/countryName=US
+| Public Key type: rsa
+| Public Key bits: 4096
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-02-08T20:02:18
+| Not valid after:  2026-05-09T20:02:17
+| MD5:     dc20 e678 118d 11dd 6e8e 400a 32f7 285f
+| SHA-1:   2373 b000 5cce 70c0 d312 5bc8 0952 aee6 722e 82be
+|_SHA-256: e177 9fb4 ffa2 288c 5700 9071 b7d1 a72f 907f 3bdd 7e27 49ef 0131 6ede 547d 4b4c
+| http-headers: 
+|   Server: nginx
+|   Date: Sun, 08 Mar 2026 14:35:47 GMT
+|   Content-Type: text/html; charset=utf-8
+|   Content-Length: 44
+|   Connection: close
+|   Content-Type: text/plain; charset=UTF-8
+|   
+|_  (Request type: GET)
+|_http-title: Site doesn't have a title (text/html; charset=utf-8, text/plain; charset=UTF-8).
+
+Nmap done: 1 IP address (1 host up) scanned in 1.24 seconds
+

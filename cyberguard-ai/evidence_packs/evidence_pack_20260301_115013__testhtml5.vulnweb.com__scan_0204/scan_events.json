@@ -1,0 +1,1 @@
+{"event_id": "6a668e66-9d59-466f-9199-0bfa31c667bf", "session_id": 204, "ts": "2026-03-12T13:56:39.555285+00:00", "type": "session_started", "phase": "RT0", "message": "Starting scan session for https://example.com/", "severity": "INFO", "meta": {"model": "llama3.3:70b", "red_team": true}}

@@ -1,0 +1,21 @@
+[
+  {
+    "source_url": "http://testhtml5.vulnweb.com",
+    "action_url": "http://testhtml5.vulnweb.com/login",
+    "method": "POST",
+    "input_names": [
+      "password",
+      "username"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text"
+      },
+      {
+        "name": "password",
+        "type": "password"
+      }
+    ]
+  }
+]

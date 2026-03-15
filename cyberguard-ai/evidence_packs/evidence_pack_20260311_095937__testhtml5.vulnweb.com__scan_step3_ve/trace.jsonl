@@ -1,0 +1,2 @@
+{"action": "start", "iteration": 0, "meta": {}, "pack_id": "evidence_pack_20260311_095937__testhtml5.vulnweb.com__scan_step3_ve", "reason": "Scan session initialized (ScanEngine v2)", "refs": {}, "stage": "system", "status": "OK", "ts": "2026-03-11T06:59:37.269506Z"}
+{"action": "contract_enforced", "iteration": 0, "meta": {"lead_count": 0, "printed_count": 1, "rejected_count": 0}, "pack_id": "evidence_pack_20260311_095937__testhtml5.vulnweb.com__scan_step3_ve", "reason": "", "refs": {}, "stage": "report", "status": "OK", "ts": "2026-03-11T07:00:11.638325Z"}

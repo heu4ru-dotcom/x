@@ -1,0 +1,131 @@
+[
+  {
+    "name": "pp",
+    "source_url": "http://testphp.vulnweb.com/hpp",
+    "endpoint": "/hpp",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "url_query",
+    "confidence": "high",
+    "high_priority": true,
+    "sample_value": "12",
+    "sources": [
+      "EVIDENCE_HTML",
+      "url_query"
+    ],
+    "source_count": 2,
+    "evidence_count": 2
+  },
+  {
+    "name": "searchFor",
+    "source_url": "http://testphp.vulnweb.com/categories.php",
+    "endpoint": "/search.php?test=query",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": false,
+    "sample_value": "",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 9
+  },
+  {
+    "name": "goButton",
+    "source_url": "http://testphp.vulnweb.com/categories.php",
+    "endpoint": "/search.php?test=query",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": false,
+    "sample_value": "go",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 9
+  },
+  {
+    "name": "name",
+    "source_url": "http://testphp.vulnweb.com/guestbook.php",
+    "endpoint": "/guestbook.php",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": true,
+    "sample_value": "anonymous user",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  },
+  {
+    "name": "text",
+    "source_url": "http://testphp.vulnweb.com/guestbook.php",
+    "endpoint": "/guestbook.php",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": true,
+    "sample_value": "",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  },
+  {
+    "name": "submit",
+    "source_url": "http://testphp.vulnweb.com/guestbook.php",
+    "endpoint": "/guestbook.php",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": false,
+    "sample_value": "add message",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  },
+  {
+    "name": "uname",
+    "source_url": "http://testphp.vulnweb.com/login.php",
+    "endpoint": "/userinfo.php",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": false,
+    "sample_value": "",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  },
+  {
+    "name": "pass",
+    "source_url": "http://testphp.vulnweb.com/login.php",
+    "endpoint": "/userinfo.php",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": true,
+    "sample_value": "",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  }
+]

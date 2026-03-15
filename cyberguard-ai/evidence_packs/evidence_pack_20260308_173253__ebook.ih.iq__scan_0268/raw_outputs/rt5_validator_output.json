@@ -1,0 +1,31 @@
+{
+  "rt5": {
+    "all_pass": false,
+    "return_code": 4,
+    "failed_gate_id": "C1",
+    "failed_gate_name": "GLOBAL_TOKEN_GATE",
+    "failure_reason": "HALLUCINATION_TOKEN",
+    "hallucination_tokens": [
+      {
+        "token": "12-12",
+        "reason": "Token '12-12' found in report but NOT in evidence or schema fields (Hallucination)."
+      },
+      {
+        "token": "34-34",
+        "reason": "Token '34-34' found in report but NOT in evidence or schema fields (Hallucination)."
+      }
+    ],
+    "raw_validator_output_path": "raw_outputs/rt5_validator_stdout.txt",
+    "notes": [
+      "CONSISTENCY_ALERT: All 2 findings snippets validated OK, but RT5 rejected due to 2 report token(s): ['12-12', '34-34']. See rt5_validator_output.json for details."
+    ]
+  },
+  "counts": {
+    "rt5_input_count": 2,
+    "mas_refiner_validated_count": 7,
+    "rt5_item_accepted_count": 2,
+    "rt5_item_rejected_count": 0
+  },
+  "inconsistency_detected": true,
+  "timestamp_utc": "2026-03-08T14:40:08.902476+00:00"
+}

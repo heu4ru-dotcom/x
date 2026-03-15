@@ -1,0 +1,28 @@
+{
+    "validator_version": "4.3-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-26T12:09:24.023496",
+    "target": "http://testhtml5.vulnweb.com",
+    "input_summary": {
+        "count": 1,
+        "sources": [
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=a49a0d9d1e12bbe2abfaa9964ae0da05eac97804a0ceeca68b64c9ad5bec9a5e"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": true,
+        "validated_ok": 1,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [],
+        "mojibake": []
+    }
+}

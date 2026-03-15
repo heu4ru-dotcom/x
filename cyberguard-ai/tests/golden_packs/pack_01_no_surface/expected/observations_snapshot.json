@@ -1,0 +1,12 @@
+{
+    "by_type": {
+        "HTTP_STATUS": 1,
+        "HTTP_HEADER": 1
+    },
+    "by_confidence": {
+        "CONFIRMED": 1,
+        "LIKELY": 1,
+        "UNCONFIRMED": 0
+    },
+    "termination_code": "NO_SURFACE_AFTER_RECON"
+}

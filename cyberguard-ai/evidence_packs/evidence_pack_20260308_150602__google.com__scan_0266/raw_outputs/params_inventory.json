@@ -1,0 +1,166 @@
+[
+  {
+    "name": "q",
+    "occurrences": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ],
+    "priority": "high"
+  },
+  {
+    "name": "hl",
+    "occurrences": 86,
+    "sources": [
+      "https://google.com/?hl=%2A",
+      "https://google.com/?gws_rd=ssl%24&hl=%2A",
+      "https://google.com/?%2A=&gws_rd=ssl&hl=%2A",
+      "https://google.com/websearch/answer/14177408?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "https://google.com/technologies/product-privacy?amp%3Bfg=1&hl=ar-IQ"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;ref_topic",
+    "occurrences": 68,
+    "sources": [
+      "https://google.com/websearch/answer/14177408?amp%3Bref_topic=3036132&hl=ar-IQ",
+      "https://google.com/websearch/answer/106230?amp%3Bref_topic=3378866&hl=ar-IQ",
+      "https://google.com/websearch/answer/13650142?amp%3Bref_topic=3285072&hl=ar-IQ",
+      "https://google.com/websearch/answer/464?amp%3Bref_topic=3036131&hl=ar-IQ",
+      "https://google.com/websearch/answer/7682439?amp%3Bref_topic=3378866&hl=ar-IQ"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;fg",
+    "occurrences": 11,
+    "sources": [
+      "https://google.com/technologies/product-privacy?amp%3Bfg=1&hl=ar-IQ",
+      "https://google.com/technologies/location-data?amp%3Bfg=1&hl=ar-IQ",
+      "https://google.com/privacy/archive?amp%3Bfg=1&hl=ar-IQ",
+      "https://google.com/technologies/partner-sites?amp%3Bfg=1&hl=ar-IQ",
+      "https://google.com/technologies/cookies?amp%3Bfg=1&hl=ar-IQ"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "gws_rd",
+    "occurrences": 3,
+    "sources": [
+      "https://google.com/?gws_rd=ssl%24&hl=%2A",
+      "https://google.com/?%2A=&gws_rd=ssl&hl=%2A",
+      "https://google.com/?gws_rd=ssl%24"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "*zoom",
+    "occurrences": 2,
+    "sources": [
+      "https://google.com/books/content?%2Azoom=5",
+      "https://google.com/books/content?%2Azoom=1"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;opi",
+    "occurrences": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;sa",
+    "occurrences": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;usg",
+    "occurrences": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;ved",
+    "occurrences": 2,
+    "sources": [
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw3Yi6SAVEBk5MGc6E3Zr2Fe&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8KwCCAI&q=https%3A%2F%2Fsupport.google.com%2Fwebsearch%2F%3Fp%3Dws_results_help%26hl%3Dar-IQ%26fg%3D1",
+      "https://google.com/url?amp%3Bopi=89978449&amp%3Bsa=U&amp%3Busg=AOvVaw25hjuZYxdmycLw25WmJpyd&amp%3Bved=0ahUKEwiRysv3oZCTAxUwRvEDHQjpLGsQ8awCCAM&q=https%3A%2F%2Fpolicies.google.com%2Fprivacy%3Fhl%3Dar-IQ%26fg%3D1"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "tab",
+    "occurrences": 1,
+    "sources": [
+      "https://google.com/webhp?tab=ww"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;utm_campaign",
+    "occurrences": 1,
+    "sources": [
+      "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;utm_medium",
+    "occurrences": 1,
+    "sources": [
+      "http://google.com/?amp%3Butm_campaign=global-footer&amp%3Butm_medium=referral"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "entry",
+    "occurrences": 1,
+    "sources": [
+      "https://google.com/maps?entry=wc"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "*tbm",
+    "occurrences": 1,
+    "sources": [
+      "https://google.com/search?%2Atbm=map"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;authuser",
+    "occurrences": 1,
+    "sources": [
+      "https://google.com/advanced_search?amp%3Bauthuser=0&hl=ar-IQ"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "view_op",
+    "occurrences": 1,
+    "sources": [
+      "https://google.com/citations?view_op=top_venues"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "fg",
+    "occurrences": 1,
+    "sources": [
+      "https://google.com/search/howsearchworks?fg=1"
+    ],
+    "priority": "normal"
+  }
+]

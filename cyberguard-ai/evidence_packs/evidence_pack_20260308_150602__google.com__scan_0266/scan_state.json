@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260308_150602__google.com__scan_0266",
+    "scan_id": "0266",
+    "scan_notes": "",
+    "target": "https://google.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-08T12:06:04.328988+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-08T12:10:36.273784+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-08T12:10:36.275213+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-08T12:14:34.983451+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-08T12:14:34.984985+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-08T12:15:45.747153+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-08T12:15:45.748712+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-08T12:15:49.205795+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-08T12:25:14.254907+00:00",
+    "error": "Validator Rejected: GLOBAL_TOKEN_GATE gate failed (2 token(s)); all 2 evidence snippets validated OK; see rt5_validator_output.json",
+    "termination_reason": null,
+    "error_code": "VALIDATOR_REJECTED",
+    "error_summary": null
+}

@@ -1,0 +1,2 @@
+{"event_id": "edb5b696-dfbd-434d-8305-04536044d837", "session_id": 191, "ts": "2026-03-12T09:01:25.624577+00:00", "type": "session_started", "phase": "RT0", "message": "Starting scan session for testhtml5.vulnweb.com", "severity": "INFO", "meta": {"model": "llama3.3:70b", "red_team": true}}
+{"event_id": "6435c174-52c6-429f-a851-dfa09478cde7", "session_id": 191, "ts": "2026-03-12T09:01:31.866824+00:00", "type": "scan_failed", "phase": "ERROR", "message": "Scan workflow crashed: 'NoneType' object has no attribute 'group'", "severity": "ERROR", "meta": {}}

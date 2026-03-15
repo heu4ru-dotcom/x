@@ -1,0 +1,79 @@
+{
+    "claims": [
+        {
+            "title": "Open Port: 80",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "80/tcp  open     http",
+            "evidence_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=494262677aacc7343ffc51f64e1303692f2b77d1bdbc5c6b598b00cb6dd0b3f7",
+            "tool": "nmap",
+            "status": "confirmed",
+            "file_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=494262677aacc7343ffc51f64e1303692f2b77d1bdbc5c6b598b00cb6dd0b3f7",
+            "evidence_source_type": "tool_generated",
+            "reproduction_steps": "Run nmap scan: nmap -p 80 <target>",
+            "raw_refs": [
+                {
+                    "file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=494262677aacc7343ffc51f64e1303692f2b77d1bdbc5c6b598b00cb6dd0b3f7",
+                    "locator": {
+                        "line_start": 12,
+                        "line_end": 12
+                    }
+                }
+            ],
+            "source": "nmap",
+            "evidence_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=494262677aacc7343ffc51f64e1303692f2b77d1bdbc5c6b598b00cb6dd0b3f7",
+            "raw_ref": {
+                "file": "rt1_nmap_safe.txt",
+                "locator": {
+                    "line_start": 6,
+                    "line_end": 6
+                }
+            },
+            "verbatim_quote": "80/tcp  open     http",
+            "source_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=494262677aacc7343ffc51f64e1303692f2b77d1bdbc5c6b598b00cb6dd0b3f7",
+            "verification_status": "100% Verbatim Match",
+            "id": "FND-1806",
+            "evidence_quotes": [
+                "80/tcp  open     http"
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "Access-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "confirmed",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 6,
+                    "line_end": 6
+                }
+            },
+            "verbatim_quote": "Access-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Restrict CORS to specific trusted origins instead of allowing all origins with '*'.",
+            "reproduction_steps": "1. Send HTTP request to the target website\n2. Examine response headers\n3. Verify Access-Control-Allow-Origin header is set to '*'\n4. Confirm that CORS policy allows requests from any origin",
+            "id": "FND-8867",
+            "evidence_quotes": [
+                "Access-Control-Allow-Origin: *"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 6,
+                        "line_end": 6
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        }
+    ]
+}

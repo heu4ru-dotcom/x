@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Date: Thu, 19 Feb 2026 12:05:00 GMT
+Server: Apache/2.4.41 (Ubuntu)
+Content-Type: text/html; charset=UTF-8
+Connection: close
+
+<html><body>Hello World</body></html>

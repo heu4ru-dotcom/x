@@ -1,0 +1,42 @@
+{
+  "status": 404,
+  "content_length_range": [
+    13455,
+    16619
+  ],
+  "markers": [
+    "404"
+  ],
+  "samples": [
+    {
+      "url": "https://www.hackthissite.org/cg_probe_xk7q2m_404_a",
+      "status": 404,
+      "length": 14951,
+      "hash": "f80bb6e48ddc96e49378ef7361b13b4e",
+      "title": "Hack This Site",
+      "markers": [
+        "404"
+      ]
+    },
+    {
+      "url": "https://www.hackthissite.org/cg_probe_j9h3fn_404_b",
+      "status": 404,
+      "length": 15109,
+      "hash": "47f0e525e139119baee84d5199fa8491",
+      "title": "Hack This Site",
+      "markers": [
+        "404"
+      ]
+    },
+    {
+      "url": "https://www.hackthissite.org/cg_probe_p2w8rv_404_c",
+      "status": 404,
+      "length": 15103,
+      "hash": "96829eaa9fb9a7919ef93f9e3e2f8526",
+      "title": "Hack This Site",
+      "markers": [
+        "404"
+      ]
+    }
+  ]
+}

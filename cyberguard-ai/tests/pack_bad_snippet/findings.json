@@ -1,0 +1,10 @@
+{
+    "claims": [
+        {
+            "id": "F1",
+            "title": "Port Leak",
+            "evidence_snippet": "PORT 21 OPEN",
+            "status": "suspected"
+        }
+    ]
+}

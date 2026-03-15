@@ -1,0 +1,19 @@
+{
+  "server": "nginx/1.19.0",
+  "x_powered_by": "",
+  "content_type": "text/html; charset=utf-8",
+  "technologies": [
+    "nginx",
+    "angular"
+  ],
+  "status": 200,
+  "headers_snapshot": {
+    "Server": "nginx/1.19.0",
+    "Date": "Sat, 07 Mar 2026 08:33:10 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Encoding": "gzip"
+  }
+}

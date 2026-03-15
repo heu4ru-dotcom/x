@@ -1,0 +1,59 @@
+{
+    "pack_id": "evidence_pack_20260308_173253__ebook.ih.iq__scan_0268",
+    "scan_id": "0268",
+    "scan_notes": "",
+    "target": "http://ebook.ih.iq",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-08T14:32:53.556585+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-08T14:35:45.073156+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-08T14:35:45.074165+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-08T14:37:22.075238+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-08T14:37:22.076831+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-08T14:37:56.390341+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-08T14:37:56.392375+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-08T14:37:56.404419+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-08T14:40:08.912828+00:00",
+    "error": "Validator Rejected: GLOBAL_TOKEN_GATE gate failed (2 token(s)); all 2 evidence snippets validated OK; see rt5_validator_output.json",
+    "termination_reason": null,
+    "error_code": "VALIDATOR_REJECTED",
+    "error_summary": null
+}

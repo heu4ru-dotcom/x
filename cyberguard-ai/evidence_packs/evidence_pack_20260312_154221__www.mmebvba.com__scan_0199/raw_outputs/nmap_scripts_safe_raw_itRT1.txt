@@ -1,0 +1,40 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-12 12:42 +0000
+Nmap scan report for www.mmebvba.com (31.3.96.40)
+Host is up (0.029s latency).
+
+PORT    STATE SERVICE
+80/tcp  open  http
+| http-headers: 
+|   Date: Thu, 12 Mar 2026 12:42:33 GMT
+|   Server: Apache
+|   Location: https://www.mmebvba.com/
+|   Content-Length: 232
+|   Connection: close
+|   Content-Type: text/html; charset=iso-8859-1
+|   
+|_  (Request type: GET)
+|_http-title: Did not follow redirect to https://www.mmebvba.com/
+443/tcp open  https
+| http-headers: 
+|   Date: Thu, 12 Mar 2026 12:42:33 GMT
+|   Server: Apache
+|   Content-Length: 362
+|   Connection: close
+|   Content-Type: text/html; charset=iso-8859-1
+|   
+|_  (Request type: GET)
+| ssl-cert: Subject: commonName=mmebv.be
+| Subject Alternative Name: DNS:mmebv.be, DNS:mmebv.com, DNS:mmebvba.com, DNS:mmesec.be, DNS:mmesec.com, DNS:www.mmebv.be, DNS:www.mmebv.com, DNS:www.mmebvba.com, DNS:www.mmesec.be, DNS:www.mmesec.com
+| Issuer: commonName=R13/organizationName=Let's Encrypt/countryName=US
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-02-02T10:38:25
+| Not valid after:  2026-05-03T10:38:24
+| MD5:     3dd2 a13e 5287 acbb 7e75 06a4 02a5 9e7b
+| SHA-1:   ab3e d8dc c755 af23 1b2c 01d7 a51a 94fe 6232 586a
+|_SHA-256: a5c8 90a7 b14b 33e6 b3bb 3be4 b97c 3bd3 2163 950c bd00 44b9 2f68 9d3a c870 ae24
+|_http-title: 400 Bad Request
+
+Nmap done: 1 IP address (1 host up) scanned in 2.90 seconds
+

@@ -1,0 +1,108 @@
+{
+    "target": "http://testhtml5.vulnweb.com",
+    "scan_id": "0177",
+    "iteration": 2,
+    "timestamp": "2026-03-10T15:37:47.891865",
+    "files": [
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 78,
+            "sha256": "a9ca75080ea641d2db0344e1346b469bd4cf109dc059173d184cb0da92b11aa7",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 18798,
+            "sha256": "e17a0fb195a932ca99cfd04ca119b87d05158da83d88cacf3e087cd7f268656a",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt2_http_options",
+            "tool": "curl_options",
+            "command": "",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T15:37:47.891865",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "curl_options_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "rt2_admin_head",
+            "tool": "curl_auth_check",
+            "command": "",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T15:37:47.891865",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "curl_auth_check_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "rt2_login_head",
+            "tool": "curl_login_check",
+            "command": "",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T15:37:47.891865",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "curl_login_check_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "rt2_home_html",
+            "tool": "curl_home_body",
+            "command": "",
+            "phase": "RT2",
+            "timestamp": "2026-03-10T15:37:47.891865",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "curl_home_body_raw_it0.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": [
+        {
+            "alias": "curl_auth_check_itRT2.txt",
+            "points_to": "curl_auth_check_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_home_body_itRT2.txt",
+            "points_to": "curl_home_body_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_login_check_itRT2.txt",
+            "points_to": "curl_login_check_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_options_itRT2.txt",
+            "points_to": "curl_options_raw_itRT2.txt"
+        },
+        {
+            "alias": "curl_robots_itRT1.txt",
+            "points_to": "curl_robots_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_security_headers_itRT1.txt",
+            "points_to": "curl_security_headers_raw_itRT1.txt"
+        },
+        {
+            "alias": "curl_sitemap_itRT1.txt",
+            "points_to": "curl_sitemap_raw_itRT1.txt"
+        },
+        {
+            "alias": "nmap_scripts_safe_itRT1.txt",
+            "points_to": "nmap_scripts_safe_raw_itRT1.txt"
+        }
+    ]
+}

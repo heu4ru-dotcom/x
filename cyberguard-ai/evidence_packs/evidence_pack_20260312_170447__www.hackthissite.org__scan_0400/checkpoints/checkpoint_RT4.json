@@ -1,0 +1,8 @@
+{
+  "phase": "RT4",
+  "scan_id": "0400",
+  "target": "https://www.hackthissite.org/",
+  "claims_count": 0,
+  "evidence_count": 8,
+  "gate_warnings": []
+}

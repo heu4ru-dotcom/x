@@ -1,0 +1,21 @@
+{
+    "validator_version": "4.1-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-19T17:39:16.515085",
+    "target": "kf.iq",
+    "validation_summary": {
+        "all_pass": false,
+        "hallucination_violations_count": 1,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "Solaris",
+                "reason": "Token 'Solaris' found in report but NOT in evidence or allowlist (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": []
+    }
+}

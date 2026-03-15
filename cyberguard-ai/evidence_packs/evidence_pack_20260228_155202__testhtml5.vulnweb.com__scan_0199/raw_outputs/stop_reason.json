@@ -1,0 +1,11 @@
+{
+  "global": "COMPLETED",
+  "phases": {
+    "phase0": "COMPLETED",
+    "phase1": "COMPLETED",
+    "phase2": "COMPLETED",
+    "phase3": "ALL_HEADLESS_ENGINES_FAILED",
+    "phase4": "SKIPPED",
+    "phase5": "COMPLETED"
+  }
+}

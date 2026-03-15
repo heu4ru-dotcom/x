@@ -1,0 +1,21 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-10 07:11 +0000
+Nmap scan report for testhtml5.vulnweb.com (44.228.249.3)
+Host is up (0.0014s latency).
+
+PORT    STATE    SERVICE
+80/tcp  open     http
+| http-headers: 
+|   Server: nginx/1.19.0
+|   Date: Tue, 10 Mar 2026 07:11:33 GMT
+|   Content-Type: text/html; charset=utf-8
+|   Content-Length: 6940
+|   Access-Control-Allow-Origin: *
+|   Age: 0
+|   Connection: close
+|   
+|_  (Request type: HEAD)
+|_http-title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerabi...
+443/tcp filtered https
+
+Nmap done: 1 IP address (1 host up) scanned in 4.47 seconds
+

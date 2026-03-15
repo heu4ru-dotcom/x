@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+[1mServer[0m: nginx/1.19.0
+[1mDate[0m: Sun, 01 Mar 2026 08:50:12 GMT
+[1mContent-Type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 0
+[1mAllow[0m: HEAD, OPTIONS, GET
+[1mAge[0m: 1
+[1mConnection[0m: keep-alive
+
+

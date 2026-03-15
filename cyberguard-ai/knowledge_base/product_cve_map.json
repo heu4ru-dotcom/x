@@ -1,0 +1,25 @@
+{
+    "Apache HTTP Server": {
+        "2.4.49": {
+            "cves": [
+                "CVE-2021-41773"
+            ],
+            "notes": "Critical path traversal and file disclosure vulnerability found in Apache 2.4.49.",
+            "remediation": "Update to Apache HTTP Server 2.4.51 or later. Disabling 'Require all granted' in configurations may mitigate risk if update is impossible."
+        },
+        "2.4.50": {
+            "cves": [
+                "CVE-2021-42013"
+            ],
+            "notes": "Incomplete fix for CVE-2021-41773 in Apache 2.4.50.",
+            "remediation": "Update to Apache HTTP Server 2.4.51 or later."
+        }
+    },
+    "OpenSSH": {
+        "8.2p1": {
+            "cves": [],
+            "notes": "OpenSSH 8.2p1 detected. Standard SSH daemon configuration.",
+            "remediation": "Ensure 'PermitRootLogin' is restricted and 'PasswordAuthentication' is disabled in favor of key-based auth."
+        }
+    }
+}

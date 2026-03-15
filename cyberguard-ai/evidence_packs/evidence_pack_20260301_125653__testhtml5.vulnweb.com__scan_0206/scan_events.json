@@ -1,0 +1,1 @@
+{"event_id": "a478b74d-f979-46c8-958b-129ede6b7f5f", "session_id": 206, "ts": "2026-03-12T13:59:38.240695+00:00", "type": "session_started", "phase": "RT0", "message": "Starting scan session for https://www.hackthissite.org/", "severity": "INFO", "meta": {"model": "gemini-2.0-flash", "red_team": true}}

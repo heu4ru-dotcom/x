@@ -1,0 +1,22 @@
+{
+    "validator_version": "4.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-11T18:16:36.525069",
+    "target": "kf.iq",
+    "validation_summary": {
+        "all_pass": false,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 1,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [
+            {
+                "id": "F1",
+                "snippet": "PORT 21 OPEN",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file."
+            }
+        ],
+        "mojibake": []
+    }
+}

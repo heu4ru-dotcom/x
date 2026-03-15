@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+
+{% block title %}الإدارة - CyberGuard-AI{% endblock %}
+
+{% block content %}
+<div class="view-section" id="view-admin">
+    <header class="page-header mb-10">
+        <div class="flex justify-between items-end">
+            <div>
+                <h1>إدارة النظام</h1>
+                <p class="text-muted">التحكم الكامل في المستخدمين، الصلاحيات، وسجلات الأمان المتقدمة.</p>
+            </div>
+            <div class="system-status-chip badge active">
+                <span class="pulse-dot"></span> النظام مـؤمّن
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Stats Overview -->
+    <div class="admin-stats-overview">
+        <div class="admin-stat-card">
+            <div class="stat-header">
+                <span class="stat-label">إجمالي المستخدمين</span>
+                <span class="stat-icon">👥</span>
+            </div>
+            <div class="stat-main-value" id="stats-total-users">--</div>
+        </div>
+        <div class="admin-stat-card">
+            <div class="stat-header">
+                <span class="stat-label">المسؤولون</span>
+                <span class="stat-icon">🛡️</span>
+            </div>
+            <div class="stat-main-value" id="stats-total-admins">--</div>
+        </div>
+        <div class="admin-stat-card">
+            <div class="stat-header">
+                <span class="stat-label">سجلات اليوم</span>
+                <span class="stat-icon">📜</span>
+            </div>
+            <div class="stat-main-value" id="stats-today-audit">--</div>
+        </div>
+        <div class="admin-stat-card">
+            <div class="stat-header">
+                <span class="stat-label">قوة التشفير</span>
+                <span class="stat-icon">🔐</span>
+            </div>
+            <div class="stat-main-value">AES-256</div>
+        </div>
+    </div>
+
+    <!-- Tabs Header -->
+    <div class="tabs-header">
+        <button class="tab-btn active" data-tab="users">
+            <span class="tab-icon">👥</span> إدارة المستخدمين
+        </button>
+        <button class="tab-btn" data-tab="approvers">
+            <span class="tab-icon">📱</span> المصادقة الثنائية (2FA)
+        </button>
+        <button class="tab-btn" data-tab="audit">
+            <span class="tab-icon">📋</span> سجلات المراجعة
+        </button>
+    </div>
+
+    <!-- Tab Content: Users -->
+    <div id="tab-users" class="tab-content">
+        <div class="glass-card mb-6">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h3 class="mb-1">قائمة الوصول الأمنية</h3>
+                    <p class="text-xs text-muted">إدارة هوية المستخدمين وصلاحيات الوصول للنظام.</p>
+                </div>
+                <button id="create-user-btn" class="primary">+ مستخدم جديد</button>
+            </div>
+
+            <div class="table-container">
+                <table id="users-table">
+                    <thead>
+                        <tr>
+                            <th>المعرف</th>
+                            <th>المستخدم</th>
+                            <th>الاسم الكامل</th>
+                            <th>الرتبة</th>
+                            <th>الصلاحيات</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab Content: Approvers -->
+    <div id="tab-approvers" class="tab-content hidden">
+        <div class="glass-card mb-6">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h3 class="mb-1">المصادقون المعتمدون</h3>
+                    <p class="text-xs text-muted">إدارة حسابات تليجرام المربوطة للمصادقة الثنائية.</p>
+                </div>
+                <button id="refresh-approvers-btn" class="secondary">تحديث القائمة</button>
+            </div>
+            <div id="approvers-list" class="columnar-grid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab Content: Audit -->
+    <div id="tab-audit" class="tab-content hidden">
+        <div class="glass-card mb-6">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h3 class="mb-1">سجل العمليات النظامية</h3>
+                    <p class="text-xs text-muted">تتبع جميع التغييرات والعمليات الحساسة في النظام.</p>
+                </div>
+                <button id="refresh-audit-btn" class="secondary">تحديث السجلات</button>
+            </div>
+            <div class="table-container">
+                <table id="audit-table">
+                    <thead>
+                        <tr>
+                            <th>الوقت</th>
+                            <th>المستخدم</th>
+                            <th>العملية</th>
+                            <th>الرتبة</th>
+                            <th>IP</th>
+                            <th>التفاصيل</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Reusable User Modal -->
+<dialog id="user-modal" class="modal">
+    <div class="modal-content glass-card">
+        <div class="modal-header mb-6">
+            <h2 id="modal-title" class="mb-1">إدارة المستخدم</h2>
+            <p class="text-xs text-muted">قم بتعبئة بيانات المستخدم وتحديد الصلاحيات المطلوبة.</p>
+        </div>
+        <form id="user-form">
+            <input type="hidden" id="edit-user-id">
+
+            <div class="columnar-grid mb-4">
+                <div class="form-group">
+                    <label>اسم المستخدم</label>
+                    <input type="text" id="user-username" required autocomplete="off" placeholder="Username">
+                </div>
+                <div class="form-group">
+                    <label>الاسم الكامل</label>
+                    <input type="text" id="user-fullname" autocomplete="off" placeholder="Full Name">
+                </div>
+            </div>
+
+            <div class="form-group mb-4">
+                <label>كلمة المرور <small class="text-muted">(اتركها فارغة للإبقاء على الحالية)</small></label>
+                <input type="password" id="user-password" autocomplete="new-password" placeholder="••••••••">
+            </div>
+
+            <div class="columnar-grid mb-4">
+                <div class="form-group">
+                    <label>الرتبة</label>
+                    <select id="user-role">
+                        <option value="member">عضو (Member)</option>
+                        <option value="admin">مسؤول (Admin)</option>
+                        <option value="super_admin">مسؤول خارق (Super Admin)</option>
+                    </select>
+                    <small class="role-hint" id="role-hint">سيتم تعيين الصلاحيات الافتراضية حسب الرتبة</small>
+                </div>
+                <div class="form-group">
+                    <label>الحالة</label>
+                    <select id="user-active">
+                        <option value="true">نشط</option>
+                        <option value="false">معطل</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group mb-6">
+                <label>الصلاحيات (Permissions)</label>
+                <div id="user-perms-container" class="perms-grid">
+                    <!-- Populated by JS renderPermissionCheckboxes() -->
+                </div>
+            </div>
+
+            <div class="flex justify-start gap-4">
+                <button type="submit" class="primary">حفظ البيانات</button>
+                <button type="button" id="close-modal-btn" class="secondary">إلغاء</button>
+            </div>
+        </form>
+    </div>
+</dialog>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/admin.js"></script>
+{% endblock %}

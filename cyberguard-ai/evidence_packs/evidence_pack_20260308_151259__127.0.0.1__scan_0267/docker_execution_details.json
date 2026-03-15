@@ -1,0 +1,82 @@
+[
+    {
+        "tool": "curl_security_headers",
+        "iteration": 1,
+        "stdout": "curl: (7) Failed to connect to 127.0.0.1 port 80 after 0 ms: Could not connect to server\r\n\n",
+        "command": "curl -I -L -k http://127.0.0.1",
+        "custom_filename": "rt1_security_headers.txt",
+        "phase": "RT1",
+        "task_id": "rt1_security_headers",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_robots",
+        "iteration": 1,
+        "stdout": "\n",
+        "command": "curl -s -L -k http://127.0.0.1/robots.txt",
+        "custom_filename": "rt1_robots_fetch.txt",
+        "phase": "RT1",
+        "task_id": "rt1_robots_fetch",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_sitemap",
+        "iteration": 1,
+        "stdout": "\n",
+        "command": "curl -s -L -k http://127.0.0.1/sitemap.xml",
+        "custom_filename": "rt1_sitemap_fetch.txt",
+        "phase": "RT1",
+        "task_id": "rt1_sitemap_fetch",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "nmap_scripts_safe",
+        "iteration": 1,
+        "stdout": "Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-08 12:15 +0000\r\nNmap scan report for localhost (127.0.0.1)\r\nHost is up (0.00012s latency).\r\n\r\nPORT    STATE  SERVICE\r\n80/tcp  closed http\r\n443/tcp closed https\r\n\r\nNmap done: 1 IP address (1 host up) scanned in 0.15 seconds\r\n\n",
+        "command": "nmap --script=http-title,http-headers,ssl-cert -p 80,443 127.0.0.1",
+        "custom_filename": "rt1_nmap_safe.txt",
+        "phase": "RT1",
+        "task_id": "rt1_nmap_safe",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_options",
+        "iteration": 2,
+        "stdout": "curl: (7) Failed to connect to 127.0.0.1 port 80 after 0 ms: Could not connect to server\r\n\n",
+        "command": "curl -X OPTIONS -I -k http://127.0.0.1",
+        "custom_filename": "rt2_http_options.txt",
+        "phase": "RT2",
+        "task_id": "rt2_http_options",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_auth_check",
+        "iteration": 2,
+        "stdout": "curl: (7) Failed to connect to 127.0.0.1 port 80 after 0 ms: Could not connect to server\r\n\n",
+        "command": "curl -I -k http://127.0.0.1/admin",
+        "custom_filename": "rt2_admin_head.txt",
+        "phase": "RT2",
+        "task_id": "rt2_admin_head",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_login_check",
+        "iteration": 2,
+        "stdout": "curl: (7) Failed to connect to 127.0.0.1 port 80 after 0 ms: Could not connect to server\r\n\n",
+        "command": "curl -I -k http://127.0.0.1/login",
+        "custom_filename": "rt2_login_head.txt",
+        "phase": "RT2",
+        "task_id": "rt2_login_head",
+        "execution_mode": "docker_v5"
+    },
+    {
+        "tool": "curl_home_body",
+        "iteration": 2,
+        "stdout": "\n",
+        "command": "curl -s -L -k http://127.0.0.1/",
+        "custom_filename": "rt2_home_html.txt",
+        "phase": "RT2",
+        "task_id": "rt2_home_html",
+        "execution_mode": "docker_v5"
+    }
+]

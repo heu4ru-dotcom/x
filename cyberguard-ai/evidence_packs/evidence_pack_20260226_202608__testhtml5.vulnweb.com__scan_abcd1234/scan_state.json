@@ -1,0 +1,9 @@
+{
+    "rt_phase": "RT0",
+    "progress": 5,
+    "last_action": "Initializing Evidence Pack",
+    "status": "RUNNING",
+    "scan_id": "abcd1234",
+    "timestamp": "2026-02-26T20:26:08.101981",
+    "pack_id": "evidence_pack_20260226_202608__testhtml5.vulnweb.com__scan_abcd1234"
+}

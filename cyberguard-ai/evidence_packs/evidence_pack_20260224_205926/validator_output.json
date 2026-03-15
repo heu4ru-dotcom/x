@@ -1,0 +1,40 @@
+{
+    "validator_version": "4.3-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-24T21:11:49.336319",
+    "target": "http://testphp.vulnweb.com",
+    "input_summary": {
+        "count": 41,
+        "sources": [
+            "nmap",
+            "sqlmap"
+        ],
+        "file_refs": [
+            "rt3_sqlmap_0.txt tool=sqlmap sha256=8517f4b6ffb3005bd4e10ca0e7b95daa4b65a92f172f74832e60e40fde95a12f",
+            "rt3_sqlmap_1.txt tool=sqlmap sha256=b1cebbf5ea0d32e48211be2c02f10a8dde48f5dc8655db92476824e8349ed5a9",
+            "rt3_sqlmap_2.txt tool=sqlmap sha256=682bdb5e119bc325420f5cb3ee891b4a85f68ab699b5a00511a21c138d5c8c56",
+            "rt3_sqlmap_3.txt tool=sqlmap sha256=add1b24d9eb8c0802cad4f5c05c454f00ea03021153a6ec8b2f11a229d077d64",
+            "rt3_sqlmap_4.txt tool=sqlmap sha256=f1ac0e30e2031a13be8e28821e11f55c9a4aa87d24830b1b5058a5ec33e6332f",
+            "observations.jsonl tool=observations_layer sha256=1e0ac013a28334c08c2e9af06dad9f4a40c1c81d0544d043c82901f3583e3662"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": true,
+        "validated_ok": 40,
+        "validated_fail": 1,
+        "integrity_fail_ratio": 0.024390243902439025,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 1,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [
+            {
+                "id": "C-28",
+                "snippet": "80/tcp  open     http\", \"protocol\": \"tcp\", \"normalized_summary\": \"Open Port: 80\"}, \"schema_version\": 3, \"timestamp\": \"2026-02-24T20:59:48.053134\", \"key_id\": \"cyberguard_v1\", \"hmac_alg\": \"HS256\", \"observation_id\": \"22eac6715955b27134b198c508afb3b490544e4a0e710e2e3a23df141f61503d\", \"hmac_signature\": \"1a539b2cf865fa850eece9a58b025ff551ddfec6f743b749e6076c14d80ddea4\"}",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            }
+        ],
+        "mojibake": []
+    }
+}

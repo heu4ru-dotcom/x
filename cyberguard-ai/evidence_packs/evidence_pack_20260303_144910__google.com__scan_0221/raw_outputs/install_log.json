@@ -1,0 +1,15 @@
+[
+  {
+    "tool": "playwright",
+    "phase": 3,
+    "available": true,
+    "timestamp": "2026-03-03T11:51:12.348112+00:00"
+  },
+  {
+    "tool": "katana",
+    "phase": 3,
+    "available": true,
+    "role": "playwright_fallback",
+    "timestamp": "2026-03-03T11:51:12.619728+00:00"
+  }
+]

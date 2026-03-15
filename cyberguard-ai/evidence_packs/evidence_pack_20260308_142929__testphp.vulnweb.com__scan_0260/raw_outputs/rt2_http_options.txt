@@ -1,0 +1,9 @@
+HTTP/1.1 405 Not Allowed
+[1mServer[0m: nginx/1.19.0
+[1mDate[0m: Sun, 08 Mar 2026 11:30:05 GMT
+[1mContent-Type[0m: text/html
+[1mContent-Length[0m: 157
+[1mAge[0m: 0
+[1mConnection[0m: keep-alive
+
+

@@ -1,0 +1,30 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: 'task_id'",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "55cd8c814508339fec7a719460a9a759e0687ed70c2909e510130fdf3835bcd5",
+    "contract_version": "cg.contract.scan.v1",
+    "engine_version": "v2",
+    "execution_integrity_verified": true,
+    "exit_code": 1,
+    "failure_reason": "'task_id'",
+    "findings_count": 7,
+    "manifest_path_rel": "raw_outputs\\manifest_it2.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260309_104158__testhtml5.vulnweb.com__scan_0284",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260309_104158__testhtml5.vulnweb.com__scan_0284",
+    "proxy_enabled": false,
+    "scan_id": "0284",
+    "sessions_captured": 0,
+    "status": "failed",
+    "target": "http://testhtml5.vulnweb.com",
+    "termination_reason": null,
+    "timestamp": "2026-03-09T07:50:15.266185Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "validated_count": 7,
+    "warnings": [
+        "TLS_PROBE_UNVERIFIABLE"
+    ],
+    "zip_path_abs": null
+}

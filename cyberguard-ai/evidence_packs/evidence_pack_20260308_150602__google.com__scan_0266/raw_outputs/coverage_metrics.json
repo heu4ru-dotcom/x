@@ -1,0 +1,88 @@
+{
+  "pages_crawled": 13,
+  "urls_total": 222,
+  "unique_paths": 194,
+  "params_total": 188,
+  "forms_total": 6,
+  "js_files_total": 0,
+  "assets_total": 0,
+  "xhr_endpoints_total": 1,
+  "enum_attempted": 0,
+  "enum_found": 0,
+  "soft404_hits": 0,
+  "dedup_dropped": 28,
+  "sourcemaps_found": 0,
+  "js_secrets_suspects": 0,
+  "spa_markers": [],
+  "profile": "standard",
+  "phases_completed": [
+    "phase0",
+    "phase1",
+    "phase2",
+    "phase3",
+    "phase4",
+    "phase5"
+  ],
+  "phase_metrics": {
+    "phase0": {
+      "requests": 3,
+      "urls_added": 20,
+      "elapsed_sec": 2.43
+    },
+    "phase1": {
+      "requests": 0,
+      "urls_added": 200,
+      "elapsed_sec": 12.97
+    },
+    "phase2": {
+      "requests": 2,
+      "urls_added": 1,
+      "js_files_analyzed": 1,
+      "endpoints_found": 1,
+      "elapsed_sec": 1.82
+    },
+    "phase3": {
+      "requests": 0,
+      "urls_added": 1,
+      "engine": "katana",
+      "elapsed_sec": 214.16
+    },
+    "phase4": {
+      "skipped": true
+    },
+    "phase5": {
+      "unique_forms": 4,
+      "unique_params": 18,
+      "high_priority_params": 1,
+      "elapsed_sec": 0.0
+    }
+  },
+  "stop_reason": "COMPLETED",
+  "phase_stop_reasons": {
+    "phase0": "PHASE_URLS_EXCEEDED",
+    "phase1": "PHASE_URLS_EXCEEDED",
+    "phase2": "COMPLETED",
+    "phase3": "PHASE_TIME_EXCEEDED",
+    "phase4": "SKIPPED",
+    "phase5": "COMPLETED"
+  },
+  "discovery_rounds": 1,
+  "round_metrics": [
+    {
+      "round": 1,
+      "urls_before": 20,
+      "urls_after": 222,
+      "new_urls": 202,
+      "gain_pct": 0.9099
+    }
+  ],
+  "scan_strategy": {
+    "detected_techs": [],
+    "matched_strategies": [],
+    "adaptive_paths_count": 0,
+    "priority_checks": [],
+    "force_headless": false,
+    "max_recursive_rounds": 1
+  },
+  "elapsed_seconds": 231.39
+}

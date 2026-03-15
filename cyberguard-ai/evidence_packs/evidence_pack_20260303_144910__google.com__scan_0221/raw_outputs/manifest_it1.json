@@ -1,0 +1,107 @@
+{
+    "target": "google.com",
+    "scan_id": "0221",
+    "iteration": 1,
+    "timestamp": "2026-03-03T14:52:27.108581",
+    "files": [
+        {
+            "name": "rt1_security_headers.txt",
+            "path": "raw_outputs/rt1_security_headers.txt",
+            "tool": "curl_security_headers",
+            "bytes": 2553,
+            "sha256": "98c30cfc08dcbdf9acd1bd434da09fbe47bd28569f1765de3875775b5b6482c2",
+            "execution_ref": "rt1_security_headers"
+        },
+        {
+            "name": "rt1_robots_fetch.txt",
+            "path": "raw_outputs/rt1_robots_fetch.txt",
+            "tool": "curl_robots",
+            "bytes": 7020,
+            "sha256": "c7a78a64f95434e50d0059d3e7e8d2bfea0ca7f942df7f861453d832b5c0c2b6",
+            "execution_ref": "rt1_robots_fetch"
+        },
+        {
+            "name": "rt1_sitemap_fetch.txt",
+            "path": "raw_outputs/rt1_sitemap_fetch.txt",
+            "tool": "curl_sitemap",
+            "bytes": 1839,
+            "sha256": "007b3a78a77b4a40df094a520f0f5d38792ee59ff507244fb00bdebcb96645df",
+            "execution_ref": "rt1_sitemap_fetch"
+        },
+        {
+            "name": "rt1_nmap_safe.txt",
+            "path": "raw_outputs/rt1_nmap_safe.txt",
+            "tool": "nmap_scripts_safe",
+            "bytes": 5527,
+            "sha256": "f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "execution_ref": "rt1_nmap_safe"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 5022,
+            "sha256": "e501d20e41c7d265c3fe5dc51253edfdbdf546be4f6c7011c553fe6d54aa0431",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 23180,
+            "sha256": "f9c913f115e91fb894a51b85c334c8d98969342bf884fc5999b93ba72a6e115d",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt1_security_headers",
+            "tool": "curl_security_headers",
+            "command": "curl -I -L -k https://google.com",
+            "phase": "RT1",
+            "timestamp": "2026-03-03T14:52:27.117678",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_security_headers.txt"
+            ]
+        },
+        {
+            "id": "rt1_robots_fetch",
+            "tool": "curl_robots",
+            "command": "curl -s -L -k https://google.com/robots.txt",
+            "phase": "RT1",
+            "timestamp": "2026-03-03T14:52:27.124790",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_robots_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_sitemap_fetch",
+            "tool": "curl_sitemap",
+            "command": "curl -s -L -k https://google.com/sitemap.xml",
+            "phase": "RT1",
+            "timestamp": "2026-03-03T14:52:27.134283",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_sitemap_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_nmap_safe",
+            "tool": "nmap_scripts_safe",
+            "command": "nmap --script=http-title,http-headers,ssl-cert -p 80,443 google.com",
+            "phase": "RT1",
+            "timestamp": "2026-03-03T14:52:27.141891",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_nmap_safe.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

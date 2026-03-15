@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-03-11T07:37:47.490509+00:00",
+  "target": "http://testhtml5.vulnweb.com",
+  "selected_targets": [
+    "/login",
+    "/login"
+  ],
+  "traffic_budget": {
+    "max_requests": 4,
+    "used": 4
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

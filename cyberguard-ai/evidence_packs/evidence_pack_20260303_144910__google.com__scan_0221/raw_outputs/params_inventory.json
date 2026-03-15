@@ -1,0 +1,30 @@
+[
+  {
+    "name": "hl",
+    "occurrences": 3,
+    "sources": [
+      "https://google.com/?hl=%2A",
+      "https://google.com/?gws_rd=ssl%24&hl=%2A",
+      "https://google.com/?%2A=&gws_rd=ssl&hl=%2A"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "gws_rd",
+    "occurrences": 3,
+    "sources": [
+      "https://google.com/?gws_rd=ssl%24&hl=%2A",
+      "https://google.com/?%2A=&gws_rd=ssl&hl=%2A",
+      "https://google.com/?gws_rd=ssl%24"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "fg",
+    "occurrences": 1,
+    "sources": [
+      "https://google.com/search/howsearchworks?fg=1"
+    ],
+    "priority": "normal"
+  }
+]

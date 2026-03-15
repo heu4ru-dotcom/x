@@ -1,0 +1,19 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-23 14:16 +0000
+Nmap scan report for testphp.vulnweb.com (44.228.249.3)
+Host is up (0.040s latency).
+
+PORT    STATE    SERVICE
+80/tcp  open     http
+|_http-title: Home of Acunetix Art
+| http-headers: 
+|   Server: nginx/1.19.0
+|   Date: Mon, 23 Feb 2026 14:16:37 GMT
+|   Content-Type: text/html; charset=UTF-8
+|   Connection: close
+|   X-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1
+|   
+|_  (Request type: HEAD)
+443/tcp filtered https
+
+Nmap done: 1 IP address (1 host up) scanned in 4.48 seconds
+

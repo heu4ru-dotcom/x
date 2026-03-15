@@ -1,0 +1,63 @@
+{
+    "target": "testhtml5.vulnweb.com",
+    "scan_id": "0308",
+    "iteration": 3,
+    "timestamp": "2026-03-10T10:14:19.730462",
+    "files": [
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 2086,
+            "sha256": "26e53459b841dcf18d6c6a87d1527d9dd9bad4987b3f51622dca77523cfd49c9",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 18798,
+            "sha256": "a711ed54fb9fdf4ad1dd2f5e421133d0f4ff9c6c15e620339d1d1808d89d3eb1",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773126844.547268,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it3.txt"
+            ]
+        },
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773126844.547268,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it3.txt"
+            ]
+        },
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773126844.547268,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it3.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

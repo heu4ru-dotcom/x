@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "node_type": "host",
+      "node_id": "be9a933ac371819c",
+      "label": "example.com",
+      "properties": {},
+      "source_phase": "RT0",
+      "source_tool": "scan_engine",
+      "discovered_at": "2026-03-12T13:57:48.581132+00:00",
+      "hostname": "example.com",
+      "ip": "example.com",
+      "os_guess": ""
+    },
+    {
+      "node_type": "port",
+      "node_id": "65ff3edfec2e4ce9",
+      "label": "80/tcp",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:57:56.987954+00:00",
+      "host_id": "be9a933ac371819c",
+      "port_number": 80,
+      "protocol": "tcp",
+      "state": "open"
+    },
+    {
+      "node_type": "service",
+      "node_id": "05aae4872a5bd5e7",
+      "label": "http | http-headers:",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:57:56.987954+00:00",
+      "port_id": "65ff3edfec2e4ce9",
+      "service_name": "http",
+      "version": "| http-headers:",
+      "banner": ""
+    },
+    {
+      "node_type": "port",
+      "node_id": "83fb4e11a8e578df",
+      "label": "443/tcp",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:57:56.987954+00:00",
+      "host_id": "be9a933ac371819c",
+      "port_number": 443,
+      "protocol": "tcp",
+      "state": "open"
+    },
+    {
+      "node_type": "service",
+      "node_id": "87d0a1cd16b97274",
+      "label": "https |_http-title: Example Domain",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T13:57:56.987954+00:00",
+      "port_id": "83fb4e11a8e578df",
+      "service_name": "https",
+      "version": "|_http-title: Example Domain",
+      "banner": ""
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "be9a933ac371819c",
+      "target_id": "65ff3edfec2e4ce9",
+      "edge_type": "HOSTS_PORT",
+      "properties": {}
+    },
+    {
+      "source_id": "65ff3edfec2e4ce9",
+      "target_id": "05aae4872a5bd5e7",
+      "edge_type": "RUNS_SERVICE",
+      "properties": {}
+    },
+    {
+      "source_id": "be9a933ac371819c",
+      "target_id": "83fb4e11a8e578df",
+      "edge_type": "HOSTS_PORT",
+      "properties": {}
+    },
+    {
+      "source_id": "83fb4e11a8e578df",
+      "target_id": "87d0a1cd16b97274",
+      "edge_type": "RUNS_SERVICE",
+      "properties": {}
+    }
+  ],
+  "stats": {
+    "node_count": 5,
+    "edge_count": 4
+  }
+}

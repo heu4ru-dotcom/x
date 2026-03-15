@@ -1,0 +1,51 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-03 11:52 +0000
+Nmap scan report for google.com (172.217.16.142)
+Host is up (0.012s latency).
+Other addresses for google.com (not scanned): 2a00:1450:4017:811::200e
+
+PORT    STATE SERVICE
+80/tcp  open  http
+|_http-title: Did not follow redirect to http://www.google.com/sorry/index?continue=http://google.com/&q=EgRoHJr6GPqWm80GIinsTt_JSvItxT8svF7DvL5X6Tr1Ir2n4u5_cBBOWdqd-YDyrl-B82HkgTICclJaAUM
+| http-headers: 
+|   Location: http://www.google.com/sorry/index?continue=http://google.com/&q=EgRoHJr6GPqWm80GIinsTt_JSvItxT8svF7DvL5X6Tr1Ir2n4u5_cBBOWdqd-YDyrl-B82HkgTICclJaAUM
+|   Date: Tue, 03 Mar 2026 11:52:26 GMT
+|   Pragma: no-cache
+|   Expires: Fri, 01 Jan 1990 00:00:00 GMT
+|   Cache-Control: no-store, no-cache, must-revalidate
+|   Content-Type: text/html; charset=UTF-8
+|   Server: scaffolding on HTTPServer2
+|   Content-Length: 348
+|   X-XSS-Protection: 0
+|   Connection: close
+|   
+|_  (Request type: GET)
+443/tcp open  https
+| ssl-cert: Subject: commonName=*.google.com
+| Subject Alternative Name: DNS:*.google.com, DNS:*.appengine.google.com, DNS:*.bdn.dev, DNS:*.origin-test.bdn.dev, DNS:*.cloud.google.com, DNS:*.crowdsource.google.com, DNS:*.datacompute.google.com, DNS:*.google.ca, DNS:*.google.cl, DNS:*.google.co.in, DNS:*.google.co.jp, DNS:*.google.co.uk, DNS:*.google.com.ar, DNS:*.google.com.au, DNS:*.google.com.br, DNS:*.google.com.co, DNS:*.google.com.mx, DNS:*.google.com.tr, DNS:*.google.com.vn, DNS:*.google.de, DNS:*.google.es, DNS:*.google.fr, DNS:*.google.hu, DNS:*.google.it, DNS:*.google.nl, DNS:*.google.pl, DNS:*.google.pt, DNS:*.googleapis.cn, DNS:*.gstatic.cn, DNS:*.gstatic-cn.com, DNS:googlecnapps.cn, DNS:*.googlecnapps.cn, DNS:googleapps-cn.com, DNS:*.googleapps-cn.com, DNS:gkecnapps.cn, DNS:*.gkecnapps.cn, DNS:googledownloads.cn, DNS:*.googledownloads.cn, DNS:recaptcha.net.cn, DNS:*.recaptcha.net.cn, DNS:recaptcha-cn.net, DNS:*.recaptcha-cn.net, DNS:widevine.cn, DNS:*.widevine.cn, DNS:ampproject.org.cn, DNS:*.ampproject.org.cn, DNS:ampproject.net.cn, DNS:*.ampproject.net.cn, DNS:google-analytics-cn.com, DNS:*.google-analytics-cn.com, DNS:googleadservices-cn.com, DNS:*.googleadservices-cn.com, DNS:googlevads-cn.com, DNS:*.googlevads-cn.com, DNS:googleapis-cn.com, DNS:*.googleapis-cn.com, DNS:googleoptimize-cn.com, DNS:*.googleoptimize-cn.com, DNS:doubleclick-cn.net, DNS:*.doubleclick-cn.net, DNS:*.fls.doubleclick-cn.net, DNS:*.g.doubleclick-cn.net, DNS:doubleclick.cn, DNS:*.doubleclick.cn, DNS:*.fls.doubleclick.cn, DNS:*.g.doubleclick.cn, DNS:dartsearch-cn.net, DNS:*.dartsearch-cn.net, DNS:googletraveladservices-cn.com, DNS:*.googletraveladservices-cn.com, DNS:googletagservices-cn.com, DNS:*.googletagservices-cn.com, DNS:googletagmanager-cn.com, DNS:*.googletagmanager-cn.com, DNS:googlesyndication-cn.com, DNS:*.googlesyndication-cn.com, DNS:*.safeframe.googlesyndication-cn.com, DNS:app-measurement-cn.com, DNS:*.app-measurement-cn.com, DNS:gvt1-cn.com, DNS:*.gvt1-cn.com, DNS:gvt2-cn.com, DNS:*.gvt2-cn.com, DNS:2mdn-cn.net, DNS:*.2mdn-cn.net, DNS:googleflights-cn.net, DNS:*.googleflights-cn.net, DNS:admob-cn.com, DNS:*.admob-cn.com, DNS:*.gemini.cloud.google.com, DNS:googlesandbox-cn.com, DNS:*.googlesandbox-cn.com, DNS:*.safenup.googlesandbox-cn.com, DNS:*.gstatic.com, DNS:*.metric.gstatic.com, DNS:*.gvt1.com, DNS:*.gcpcdn.gvt1.com, DNS:*.gvt2.com, DNS:*.gcp.gvt2.com, DNS:*.url.google.com, DNS:*.youtube-nocookie.com, DNS:*.ytimg.com, DNS:ai.android, DNS:android.com, DNS:*.android.com, DNS:*.flash.android.com, DNS:g.cn, DNS:*.g.cn, DNS:g.co, DNS:*.g.co, DNS:goo.gl, DNS:www.goo.gl, DNS:google-analytics.com, DNS:*.google-analytics.com, DNS:google.com, DNS:googlecommerce.com, DNS:*.googlecommerce.com, DNS:ggpht.cn, DNS:*.ggpht.cn, DNS:urchin.com, DNS:*.urchin.com, DNS:youtu.be, DNS:youtube.com, DNS:*.youtube.com, DNS:music.youtube.com, DNS:*.music.youtube.com, DNS:youtubeeducation.com, DNS:*.youtubeeducation.com, DNS:youtubekids.com, DNS:*.youtubekids.com, DNS:yt.be, DNS:*.yt.be, DNS:android.clients.google.com, DNS:*.android.google.cn, DNS:*.chrome.google.cn, DNS:*.developers.google.cn, DNS:*.aistudio.google.com
+| Issuer: commonName=WE2/organizationName=Google Trust Services/countryName=US
+| Public Key type: ec
+| Public Key bits: 256
+| Signature Algorithm: ecdsa-with-SHA256
+| Not valid before: 2026-02-02T08:36:42
+| Not valid after:  2026-04-27T08:36:41
+| MD5:     ff08 bdbc ac5b 449c d9e8 38d2 f86b ba50
+| SHA-1:   f887 8b2d bdf4 2fee bbc6 1582 a265 bf88 ba75 eefb
+|_SHA-256: 370d fc5c 8fa5 2dfc 5569 bb50 87ec b35f 620e e590 5d6d 23e5 272d ec1d d21c 7af0
+| http-headers: 
+|   Location: https://www.google.com/sorry/index?continue=https://google.com/&q=EgRoHJr6GPqWm80GIimxHaz2-yNP47H_qv2ePpv4Nit7vqKEhiPwD9rOerOU456crCjIV3ILKzICclJaAUM
+|   Date: Tue, 03 Mar 2026 11:52:27 GMT
+|   Pragma: no-cache
+|   Expires: Fri, 01 Jan 1990 00:00:00 GMT
+|   Cache-Control: no-store, no-cache, must-revalidate
+|   Content-Type: text/html; charset=UTF-8
+|   Server: scaffolding on HTTPServer2
+|   Content-Length: 350
+|   X-XSS-Protection: 0
+|   Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+|   Connection: close
+|   
+|_  (Request type: GET)
+|_http-title: Did not follow redirect to https://www.google.com/sorry/index?continue=https://google.com/&q=EgRoHJr6GPmWm80GIilx6qSl_dKfILcoMGqcufSY8e7AkL_AyXF7AxsDA_3dezaKGMeGONjTzzICclJaAUM
+
+Nmap done: 1 IP address (1 host up) scanned in 2.83 seconds
+

@@ -1,0 +1,10 @@
+{
+    "claims": [
+        {
+            "id": "F1",
+            "title": "Info",
+            "evidence_snippet": "21/tcp",
+            "status": "info"
+        }
+    ]
+}

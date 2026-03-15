@@ -1,0 +1,10 @@
+[
+  {
+    "name": "pp",
+    "occurrences": 1,
+    "sources": [
+      "http://testphp.vulnweb.com/hpp?pp=12"
+    ],
+    "priority": "normal"
+  }
+]

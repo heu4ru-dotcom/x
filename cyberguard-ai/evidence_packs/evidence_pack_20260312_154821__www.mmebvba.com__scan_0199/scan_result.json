@@ -1,0 +1,28 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: Validator Rejected: GLOBAL_TOKEN_GATE",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "3aa858e53b389db6886e811724f233fb853b931d63df88b3244576aed3e27947",
+    "contract_version": "cg.contract.scan.v1",
+    "engine_version": "v2",
+    "execution_integrity_verified": true,
+    "exit_code": 4,
+    "failure_reason": "Validator Rejected: GLOBAL_TOKEN_GATE",
+    "findings_count": 5,
+    "manifest_path_rel": "raw_outputs\\manifest_it2.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260312_154821__www.mmebvba.com__scan_0199",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260312_154821__www.mmebvba.com__scan_0199",
+    "proxy_enabled": false,
+    "scan_id": "0199",
+    "sessions_captured": 0,
+    "status": "failed",
+    "target": "https://www.mmebvba.com/",
+    "termination_reason": null,
+    "timestamp": "2026-03-12T12:48:39.762153Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "validated_count": 5,
+    "warnings": [],
+    "zip_path_abs": null
+}

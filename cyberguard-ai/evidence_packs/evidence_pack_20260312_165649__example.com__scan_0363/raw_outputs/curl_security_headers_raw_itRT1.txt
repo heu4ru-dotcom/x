@@ -1,0 +1,12 @@
+HTTP/2 200 
+[1mdate[0m: Thu, 12 Mar 2026 13:57:53 GMT
+[1mcontent-type[0m: text/html
+[1mcf-ray[0m: 9db34f83bebde321-IST
+[1mlast-modified[0m: Wed, 11 Mar 2026 19:08:51 GMT
+[1mallow[0m: GET, HEAD
+[1maccept-ranges[0m: bytes
+[1mage[0m: 12042
+[1mcf-cache-status[0m: HIT
+[1mserver[0m: cloudflare
+
+

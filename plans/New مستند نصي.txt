@@ -1,0 +1,753 @@
+[SYS] Connecting to session 161...
+[UI_COMMAND] Starting Always-On scan for testhtml5.vulnweb.com
+
+[UI_COMMAND] Full command: C:\Users\picka-1\AppData\Local\Programs\Python\Python311\python.exe G:\shanon ai agent\cyberguard-ai\scripts\run_evidence_scan.py --target testhtml5.vulnweb.com --engine v2 --model llama3.3:70b --install-approval-mode auto-approve --approve-all-installs --red-team-mode
+
+2026-03-09 11:31:33,644 - EvidenceScanner - INFO - Encoding configured: stdout=utf-8, PYTHONUTF8=1
+
+2026-03-09 11:31:33,646 - EvidenceScanner - WARNING - RedTeam is always-on; --red-team-mode flag is now legacy/no-op.
+
+2026-03-09 11:31:33,656 - EvidenceScanner - INFO - Secure Boot: Integrity Verified.
+
+2026-03-09 11:31:33,656 - EvidenceScanner - INFO - ENGINE_MODE_SELECTED=v2
+
+2026-03-09 11:31:33,657 - core.scan_engine - INFO - ENGINE_MODE_SELECTED=v2
+
+2026-03-09 11:31:33,659 - core.scan_telemetry - INFO - [TELEMETRY] scan.start
+
+2026-03-09 11:31:33,667 - core.trace - WARNING - [TRACE] Record missing fields: {'pack_id', 'status', 'ts', 'stage'}. Skipping.
+
+2026-03-09 11:31:33,681 - runtimes.docker_runtime - INFO - Upgrading image: cyberguard-kali:v7 → cyberguard-kali:v8
+
+2026-03-09 11:31:33,681 - runtimes.docker_runtime - INFO - Using versioned image: cyberguard-kali:v8
+
+2026-03-09 11:31:33,681 - runtimes.docker_runtime - INFO - Starting persistent Docker session [cyberguard-kali:v8]...
+
+2026-03-09 11:31:33,886 - runtimes.docker_runtime - INFO - Session started: 6820ac1a62d1
+
+2026-03-09 11:31:34,175 - core.model_loader - INFO - GPU detected: NVIDIA GeForce RTX 5090 (31.84 GB)
+
+2026-03-09 11:31:34,453 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+
+2026-03-09 11:31:34,454 - core.model_loader - INFO - Ollama health check OK (http://localhost:11434)
+
+2026-03-09 11:31:34,457 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+
+2026-03-09 11:32:10,495 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+
+2026-03-09 11:32:10,495 - core.model_loader - INFO - Ollama model llama3.3:70b loaded successfully
+
+2026-03-09 11:32:10,495 - core.cache_manager - INFO - LatentKVCache initialized with max size: 500MB
+
+2026-03-09 11:32:10,495 - core.cache_manager - INFO - SmartCache initialized: max_entries=500, ttl=3600s
+
+2026-03-09 11:32:10,495 - core.cache_manager - INFO - SmartCache initialized: max_entries=200, ttl=1800s
+
+2026-03-09 11:32:10,495 - core.cache_manager - INFO - SmartCache initialized: max_entries=1000, ttl=7200s
+
+2026-03-09 11:32:10,495 - core.cache_manager - INFO - CacheManager initialized with all subsystems
+
+2026-03-09 11:32:10,495 - core.latent_mas - INFO - [PHASE_2_KV] Agent Planner initialized with real KV caching
+
+2026-03-09 11:32:10,495 - core.latent_mas - INFO - Initialized agent: Planner (role: Security Testing Strategist and Planner)
+
+2026-03-09 11:32:10,495 - agents.scanner - INFO - SCANNER_AGENT_BOOT_V3_UNIQUE_MARKER
+
+2026-03-09 11:32:10,495 - core.latent_mas - INFO - [PHASE_2_KV] Agent Scanner initialized with real KV caching
+
+2026-03-09 11:32:10,495 - core.latent_mas - INFO - Initialized agent: Scanner (role: Vulnerability Scanner and Data Collector)
+
+2026-03-09 11:32:10,560 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+
+2026-03-09 11:32:10,661 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+
+2026-03-09 11:32:10,674 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+
+2026-03-09 11:32:10,674 - core.latent_mas - INFO - [PHASE_2_KV] Agent Critic initialized with real KV caching
+
+2026-03-09 11:32:10,674 - core.latent_mas - INFO - Initialized agent: Critic (role: Security Analyst and Vulnerability Evaluator)
+
+2026-03-09 11:32:10,687 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+
+2026-03-09 11:32:10,687 - core.latent_mas - INFO - [PHASE_2_KV] Agent Refiner initialized with real KV caching
+
+2026-03-09 11:32:10,687 - core.latent_mas - INFO - Initialized agent: Refiner (role: Vulnerability Validation and Noise Reduction Expert)
+
+2026-03-09 11:32:10,687 - core.latent_mas - INFO - LatentMAS system initialized
+
+2026-03-09 11:32:10,688 - core.scan_engine - INFO - Attack Surface Graph initialized
+
+2026-03-09 11:32:10,689 - core.scan_engine - INFO - Attack Engine initialized
+
+2026-03-09 11:32:10,690 - core.scan_engine - INFO - Correlation Engine initialized
+
+2026-03-09 11:32:10,691 - core.scan_engine - INFO - Security Intelligence Platform initialized
+
+2026-03-09 11:32:10,693 - core.scan_engine - INFO - Red Team Orchestrator initialized
+
+2026-03-09 11:32:10,696 - core.scan_engine - INFO - Self-Improving AI Platform initialized
+
+2026-03-09 11:32:10,698 - core.scan_engine - INFO - Production Hardening & Observability initialized
+
+2026-03-09 11:32:10,699 - core.scan_engine - INFO - ScanEngine v2 initialized: target=testhtml5.vulnweb.com scan_id=0287 model=llama3.3:70b
+
+2026-03-09 11:32:10,699 - core.scan_telemetry - INFO - [TELEMETRY] phase.start phase=RT0 progress=10%
+
+2026-03-09 11:32:48,753 - core.phase_engine - INFO - Protocol probe: HTTPS failed → fallback http://
+
+2026-03-09 11:32:48,765 - core.phase_engine - INFO - DISCOVERY_MODE=orchestrator
+
+2026-03-09 11:32:48,780 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+
+2026-03-09 11:32:48,781 - core.discovery_orchestrator - INFO - DISCOVERY_MODE=orchestrator profile=standard target=http://testhtml5.vulnweb.com
+
+2026-03-09 11:32:51,216 - storage.vector_db - INFO - Stored knowledge chunk: 37512ea6-307d-469f-a807-30001053f67d
+
+2026-03-09 11:32:51,217 - core.discovery_orchestrator - INFO - Phase 0 done: {'requests': 3, 'urls_added': 0, 'elapsed_sec': 2.44}
+
+2026-03-09 11:32:51,217 - core.discovery_orchestrator - INFO - ADAPTIVE_STRATEGY: force_headless=true for ['angular']
+
+2026-03-09 11:32:51,218 - core.discovery_orchestrator - INFO - ADAPTIVE_STRATEGY: ['angular'] → 13 tech paths, checks=['source_maps', 'api_routes', 'config_exposure']
+
+2026-03-09 11:32:51,218 - core.discovery_orchestrator - INFO - DISCOVERY_ROUND 1/1 — urls_before=0
+
+2026-03-09 11:32:51,221 - core.discovery - INFO - [RT0_CACHE] SmartCache enabled for discovery results
+
+2026-03-09 11:32:51,221 - core.discovery - INFO - [RT0] Sync mode (async disabled or unavailable)
+
+2026-03-09 11:32:51,221 - core.discovery - INFO - Starting RT0 Discovery on http://testhtml5.vulnweb.com
+
+2026-03-09 11:32:51,221 - core.discovery - INFO - Targeting base_domain=testhtml5.vulnweb.com base_url=http://testhtml5.vulnweb.com
+
+2026-03-09 11:32:51,221 - core.discovery - INFO - RT0_EFFECTIVE_CONFIG {"mode": "sync", "async_available": true, "max_async_workers": 8, "depth": 2, "max_urls": 200, "topk_params": 5, "cache_enabled": true, "config_source": "config.yaml \u2192 AttrDict defaults \u2192 RouteDiscoveryAgent.__init__"}
+
+2026-03-09 11:32:51,221 - core.discovery - INFO - [RT0] Using synchronous crawler
+
+2026-03-09 11:32:51,221 - core.discovery - INFO - RT0 Crawling: http://testhtml5.vulnweb.com (depth=0)
+
+2026-03-09 11:32:51,751 - core.discovery - INFO - RT0 Fetched http://testhtml5.vulnweb.com: status=200
+
+2026-03-09 11:32:51,836 - core.discovery - INFO - RT0 Crawled http://testhtml5.vulnweb.com: links=11 params=5 forms=1
+
+2026-03-09 11:32:53,521 - core.discovery - INFO - DISCOVERY_ARTIFACT_REGISTERED {'name': 'rt0_discovered_urls.json', 'urls': 11, 'forms_unique': 1, 'js_urls': 0}
+
+2026-03-09 11:32:53,523 - core.discovery - INFO - DISCOVERY_SUMMARY urls=11 forms_unique=1 js_urls=0 pages_crawled=1 sitemap_count=0 robots_rules=0 budget_used=?
+
+2026-03-09 11:32:53,523 - core.discovery_orchestrator - INFO - Phase 1 done: {'requests': 0, 'urls_added': 7, 'elapsed_sec': 2.31}
+
+2026-03-09 11:32:56,529 - core.discovery_orchestrator - INFO - Phase 2 done: {'requests': 6, 'urls_added': 0, 'js_files_analyzed': 5, 'endpoints_found': 0, 'elapsed_sec': 3.0}
+
+2026-03-09 11:32:56,533 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v playwright
+
+2026-03-09 11:32:56,604 - core.install_gate - INFO - Installing playwright inside Docker...
+
+2026-03-09 11:32:56,604 - core.install_gate - INFO - Apt update attempt 1/3...
+
+2026-03-09 11:32:56,607 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: export DEBIAN_FRONTEND=noninteractive && apt-get update --fix-missing
+
+2026-03-09 11:32:59,001 - core.install_gate - WARNING - Apt update attempt 1 failed: 
+
+0% [Working]
+
+0% [Waiting for headers]
+
+                        
+
+0% [Working]
+
+            
+
+Get:1 http://kali.download/kali kali-rolling InRelease [34.0 kB]
+
+
+
+
+
+0% [1 InRelease 10.9 kB/34.0 kB 32%]
+
+                                    
+
+0% [Working]
+
+11% [Working]
+
+             
+
+Get:2 http://kali.download/kali kali-rolling/non-free-firmware amd64 Packages [14.3 kB]
+
+
+
+
+
+11% [2 Packages 3879 B/14.3 kB 27%]
+
+                                   
+
+11% [Working]
+
+11% [2 Packages store 0 B] [Waiting for headers]
+
+                                                
+
+14% [Waiting for headers]
+
+                         
+
+Get:3 http://kali.download/kali kali-rolling/non-free amd64 Packages [183 kB]
+
+
+
+
+
+14% [3 Packages 0 B/183 kB 0%]
+
+                              
+
+Ign:3 http://kali.download/kali kali-rolling/non-free amd64 Packages
+
+
+
+
+
+14% [Connecting to kali.download (104.17.253.239)]
+
+                                                  
+
+Get:4 http://kali.download/kali kali-rolling/contrib amd64 Packages [116 kB]
+
+
+
+
+
+14% [4 Packages 0 B/116 kB 0%] [Waiting for headers]
+
+                                                    
+
+14% [Waiting for headers] [Waiting for headers]
+
+14% [4 Packages store 0 B] [Waiting for headers] [Waiting for headers]
+
+                                                                      
+
+16% [Waiting for headers] [Waiting for headers]
+
+                                               
+
+Get:5 http://kali.download/kali kali-rolling/main amd64 Packages [20.8 MB]
+
+
+
+
+
+16% [5 Packages 0 B/20.8 MB 0%] [Waiting for headers]
+
+                                                     
+
+Ign:5 http://kali.download/kali kali-rolling/main amd64 Packages
+
+
+
+
+
+                                                     
+
+16% [Waiting for headers]
+
+                         
+
+Ign:3 http://http.kali.org/kali kali-rolling/non-free amd64 Packages
+
+
+
+
+
+                         
+
+16% [Working]
+
+             
+
+Ign:5 http://http.kali.org/kali kali-rolling/main amd64 Packages
+
+
+
+
+
+16% [Working]
+
+             
+
+Err:3 http://http.kali.org/kali kali-rolling/non-free amd64 Packages
+
+
+
+  File has unexpected size (183163 != 183178). Mirror sync in progress? [IP: 104.17.253.239 80]
+
+
+
+
+
+16% [Working]E: Transaction http://http.kali.org/kali/dists/kali-rolling/InRelease was already aborted and is aborted again
+
+
+
+
+
+             
+
+Err:5 http://http.kali.org/kali kali-rolling/main amd64 Packages
+
+
+
+  File has unexpected size (20834322 != 20832807). Mirror sync in progress? [IP: 104.17.253.239 80]
+
+
+
+
+
+16% [Working]
+
+             
+
+
+
+Reading package lists... 0%
+
+
+
+Reading package lists... 0%
+
+
+
+Reading package lists... 39%
+
+
+
+Reading package lists... Done
+
+
+
+
+
+E: Transaction http://http.kali.org/kali/dists/kali-rolling/InRelease was already aborted and is aborted again
+
+
+
+
+
+2026-03-09 11:33:01,002 - core.install_gate - INFO - Apt update attempt 2/3...
+
+2026-03-09 11:33:01,006 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: export DEBIAN_FRONTEND=noninteractive && apt-get update --fix-missing
+
+2026-03-09 11:33:07,839 - core.install_gate - INFO - Using custom install command for playwright
+
+2026-03-09 11:33:07,841 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: export DEBIAN_FRONTEND=noninteractive && apt-get update --fix-missing && apt-get install -y --fix-missing python3-pip && python3 -m pip install --break-system-packages playwright && playwright install chromium --with-deps
+
+2026-03-09 11:50:45,900 - core.install_gate - INFO - Successfully installed playwright
+
+2026-03-09 11:50:45,900 - core.discovery_orchestrator - INFO - Phase 3: Running pre-flight validation checks...
+
+2026-03-09 11:50:45,902 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: python3 -c "import json" && echo ok
+
+2026-03-09 11:50:45,985 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: echo 'aW1wb3J0IGpzb24KaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBzeXMKdHJ5OgogICAgZnJvbSBkYXRldGltZSBpbXBvcnQgdGltZXpvbmUsIGRhdGV0aW1lCmV4Y2VwdDoKICAgIGZyb20gZGF0ZXRpbWUgaW1wb3J0IHRpbWV6b25lLCBkYXRldGltZQpmcm9tIHBsYXl3cmlnaHQuc3luY19hcGkgaW1wb3J0IHN5bmNfcGxheXdyaWdodAppbXBvcnQgbG9nZ2luZwoKbG9nZ2VyID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgpkZWYgcnVuX3dvcmtlcih0YXJnZXRfdXJsLCBzZWVkcywgdGltZW91dF9tcz0xNTAwMCk6CiAgICAiIiJ2Ny4wOiBBY2N1cmFjeS1maXJzdCBQbGF5d3JpZ2h0IGRpc2NvdmVyeSAtIENPTVBSRUhFTlNJVkUiIiIKICAgIHhocl9jYXB0dXJlZCA9IFtdCiAgICByZXF1ZXN0X21ldGhvZHMgPSB7fSAgIyBUcmFjayBhbGwgbWV0aG9kcwogICAgCiAgICB0cnk6CiAgICAgICAgd2l0aCBzeW5jX3BsYXl3cmlnaHQoKSBhcyBwOgogICAgICAgICAgICAjIHY3LjA6IEZ1bGwgZGlzY292ZXJ5IHdpdGhvdXQgYXJ0aWZpY2lhbCBsaW1pdHMKICAgICAgICAgICAgYnJvd3NlciA9IHAuY2hyb21pdW0ubGF1bmNoKGhlYWRsZXNzPVRydWUsIGFyZ3M9WyctLWRpc2FibGUtbG9nZ2luZycsICctLWRpc2FibGUtd2ViLXJlc291cmNlcyddKQogICAgICAgICAgICBjb250ZXh0ID0gYnJvd3Nlci5uZXdfY29udGV4dCgKICAgICAgICAgICAgICAgIHVzZXJfYWdlbnQ9IkN5YmVyR3VhcmQtQUkvNy4wIEhlYWRsZXNzSGFydmVzdC1Db21wcmVoZW5zaXZlV29ya2VyIiwKICAgICAgICAgICAgICAgIGlnbm9yZV9odHRwc19lcnJvcnM9VHJ1ZSwKICAgICAgICAgICAgKQogICAgICAgICAgICAKICAgICAgICAgICAgZGVmIF9vbl9yZXF1ZXN0KHJlcXVlc3QpOgogICAgICAgICAgICAgICAgIiIiQ2FwdHVyZSBBTEwgcmVxdWVzdHMgd2l0aCBtZXRob2QgdHJhY2tpbmciIiIKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICByZXFfZGF0YSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgInVybCI6IHJlcXVlc3QudXJsLAogICAgICAgICAgICAgICAgICAgICAgICAibWV0aG9kIjogcmVxdWVzdC5tZXRob2QsCiAgICAgICAgICAgICAgICAgICAgICAgICJyZXNvdXJjZV90eXBlIjogcmVxdWVzdC5yZXNvdXJjZV90eXBlLAogICAgICAgICAgICAgICAgICAgICAgICAidGltZXN0YW1wIjogZGF0ZXRpbWUubm93KHRpbWV6b25lLnV0YykuaXNvZm9ybWF0KCksCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHhocl9jYXB0dXJlZC5hcHBlbmQocmVxX2RhdGEpCiAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgIyBUcmFjayBtZXRob2RzIHBlciBVUkwKICAgICAgICAgICAgICAgICAgICB1cmxfa2V5ID0gcmVxdWVzdC51cmwKICAgICAgICAgICAgICAgICAgICBpZiB1cmxfa2V5IG5vdCBpbiByZXF1ZXN0X21ldGhvZHM6CiAgICAgICAgICAgICAgICAgICAgICAgIHJlcXVlc3RfbWV0aG9kc1t1cmxfa2V5XSA9IHNldCgpCiAgICAgICAgICAgICAgICAgICAgcmVxdWVzdF9tZXRob2RzW3VybF9rZXldLmFkZChyZXF1ZXN0Lm1ldGhvZCkKICAgICAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICAgICAgcGFzcyAgIyBTaWxlbnQgc2tpcAogICAgICAgICAgICAKICAgICAgICAgICAgcGFnZSA9IGNvbnRleHQubmV3X3BhZ2UoKQogICAgICAgICAgICBwYWdlLm9uKCJyZXF1ZXN0IiwgX29uX3JlcXVlc3QpCiAgICAgICAgICAgIAogICAgICAgICAgICAjIENvbWJpbmUgdGFyZ2V0IGFuZCBzZWVkcwogICAgICAgICAgICB1cmxzX3RvX3Zpc2l0ID0gW3RhcmdldF91cmxdCiAgICAgICAgICAgIGZvciBzIGluIHNlZWRzOgogICAgICAgICAgICAgICAgaWYgcyBhbmQgcyBub3QgaW4gdXJsc190b192aXNpdDoKICAgICAgICAgICAgICAgICAgICB1cmxzX3RvX3Zpc2l0LmFwcGVuZChzKQogICAgICAgICAgICAKICAgICAgICAgICAgIyB2Ny4wOiBOTyBMSU1JVCAtIHRlc3QgQUxMIGRpc2NvdmVyZWQgVVJMcyBmb3IgYWNjdXJhY3kKICAgICAgICAgICAgbG9nZ2VyLmluZm8oZiJbUExBWVdSSUdIVF0gVGVzdGluZyB7bGVuKHVybHNfdG9fdmlzaXQpfSBVUkxzIChjb21wcmVoZW5zaXZlIG1vZGUpIikKICAgICAgICAgICAgCiAgICAgICAgICAgIHZpc2l0ZWRfY291bnQgPSAwCiAgICAgICAgICAgIGZvciB1cmxfaWR4LCB2aXNpdF91cmwgaW4gZW51bWVyYXRlKHVybHNfdG9fdmlzaXQsIDEpOgogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgICMgdjcuMDogSW5jcmVhc2VkIHRpbWVvdXQgLSBhY2N1cmFjeSBvdmVyIHNwZWVkCiAgICAgICAgICAgICAgICAgICAgbG9nZ2VyLmRlYnVnKGYiW1BMQVlXUklHSFRdIFt7dXJsX2lkeH0ve2xlbih1cmxzX3RvX3Zpc2l0KX1dIHt2aXNpdF91cmx9IikKICAgICAgICAgICAgICAgICAgICBwYWdlLmdvdG8odmlzaXRfdXJsLCB3YWl0X3VudGlsPSJuZXR3b3JraWRsZSIsIHRpbWVvdXQ9MjAwMDApCiAgICAgICAgICAgICAgICAgICAgdmlzaXRlZF9jb3VudCArPSAxCiAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgIyB2Ny4wOiBXYWl0IGZvciBhbGwgbmV0d29yayBhY3Rpdml0eQogICAgICAgICAgICAgICAgICAgIHBhZ2Uud2FpdF9mb3JfbG9hZF9zdGF0ZSgibmV0d29ya2lkbGUiKQogICAgICAgICAgICAgICAgICAgIHBhZ2Uud2FpdF9mb3JfdGltZW91dCgyMDAwKSAgIyBBZGRpdGlvbmFsIHdhaXQgZm9yIGFzeW5jIHJlcXVlc3RzCiAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgIyB2Ny4wOiBNdWx0aXBsZSBzY3JvbGxzIHRvIHRyaWdnZXIgbGF6eSBsb2FkaW5nCiAgICAgICAgICAgICAgICAgICAgZm9yIHNjcm9sbF9pdGVyIGluIHJhbmdlKDUpOgogICAgICAgICAgICAgICAgICAgICAgICBwYWdlLmV2YWx1YXRlKCJ3aW5kb3cuc2Nyb2xsQnkoMCwgd2luZG93LmlubmVySGVpZ2h0KSIpCiAgICAgICAgICAgICAgICAgICAgICAgIHBhZ2Uud2FpdF9mb3JfdGltZW91dCg1MDApCiAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgIyB2Ny4wOiBDbGljayBBTEwgYnV0dG9ucyAobm8gbGltaXQpIHdpdGggcm9idXN0IGVycm9yIGhhbmRsaW5nCiAgICAgICAgICAgICAgICAgICAgYnV0dG9ucyA9IHBhZ2UucXVlcnlfc2VsZWN0b3JfYWxsKCJidXR0b24sIGFbaHJlZj0nIyddLCBbb25jbGlja10sIGlucHV0W3R5cGU9J2J1dHRvbiddLCBpbnB1dFt0eXBlPSdzdWJtaXQnXSIpCiAgICAgICAgICAgICAgICAgICAgY2xpY2tlZF9jb3VudCA9IDAKICAgICAgICAgICAgICAgICAgICBmb3IgYnRuX2lkeCwgYnRuIGluIGVudW1lcmF0ZShidXR0b25zKToKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnRuLmNsaWNrKHRpbWVvdXQ9MzAwMCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhZ2Uud2FpdF9mb3JfdGltZW91dCgxMDAwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xpY2tlZF9jb3VudCArPSAxCiAgICAgICAgICAgICAgICAgICAgICAgIGV4Y2VwdDoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhc3MKICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICBsb2dnZXIuZGVidWcoZiJbUExBWVdSSUdIVF0gVVJMIHt1cmxfaWR4fToge2NsaWNrZWRfY291bnR9IGJ1dHRvbnMgY2xpY2tlZCwgbmV0d29yayBjb2xsZWN0ZWQiKQogICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyB1cmxfZXJyOgogICAgICAgICAgICAgICAgICAgICMgU2lsZW50IHNraXAgaW5kaXZpZHVhbCBVUkxzCiAgICAgICAgICAgICAgICAgICAgbG9nZ2VyLmRlYnVnKGYiW1BMQVlXUklHSFRdIFVSTCBza2lwOiB7dmlzaXRfdXJsfToge3R5cGUodXJsX2VycikuX19uYW1lX199IikKICAgICAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgICAgIAogICAgICAgICAgICBicm93c2VyLmNsb3NlKCkKICAgICAgICAgICAgbG9nZ2VyLmluZm8oZiJbUExBWVdSSUdIVF0gVmlzaXRlZCB7dmlzaXRlZF9jb3VudH0ve2xlbih1cmxzX3RvX3Zpc2l0KX0gVVJMcywgY2FwdHVyZWQge2xlbih4aHJfY2FwdHVyZWQpfSByZXF1ZXN0cyIpCiAgICAgICAgICAgIAogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICMgdjcuMDogQ3JpdGljYWwgZXJyb3JzIHRvIHN0ZGVyciBvbmx5CiAgICAgICAgbG9nZ2VyLmVycm9yKGYiW1BMQVlXUklHSFRfQ1JJVElDQUxdIHt0eXBlKGUpLl9fbmFtZV9ffToge3N0cihlKVs6MjAwXX0iLCBleGNfaW5mbz1UcnVlKQogICAgICAgIHJldHVybiBbXSAgIyBBbHdheXMgcmV0dXJuIHZhbGlkIEpTT04KICAgIAogICAgcmV0dXJuIHhocl9jYXB0dXJlZAoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tdGFyZ2V0IiwgcmVxdWlyZWQ9VHJ1ZSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tc2VlZHMiLCBoZWxwPSJDb21tYSBzZXBhcmF0ZWQgbGlzdCBvZiBzZWVkIFVSTHMiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS10aW1lb3V0IiwgdHlwZT1pbnQsIGRlZmF1bHQ9MTUwMDApCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgCiAgICBzZWVkcyA9IGFyZ3Muc2VlZHMuc3BsaXQoIiwiKSBpZiBhcmdzLnNlZWRzIGVsc2UgW10KICAgIHJlc3VsdHMgPSBydW5fd29ya2VyKGFyZ3MudGFyZ2V0LCBzZWVkcywgYXJncy50aW1lb3V0KQogICAgCiAgICAjIE91dHB1dCBKU09OIHRvIHN0ZG91dAogICAgcHJpbnQoanNvbi5kdW1wcyhyZXN1bHRzLCBpbmRlbnQ9MikpCg==' | base64 -d > /tmp/playwright_worker.py
+
+2026-03-09 11:50:46,043 - runtimes.docker_runtime - INFO - Write command completed successfully: echo 'aW1wb3J0IGpzb24KaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBzeXMKdH...
+
+2026-03-09 11:50:46,045 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: test -s /tmp/playwright_worker.py && echo ok
+
+2026-03-09 11:50:46,092 - core.discovery_orchestrator - INFO - Phase 3: Executing Playwright worker inside Docker...
+
+2026-03-09 11:50:46,094 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: python3 /tmp/playwright_worker.py --target http://testhtml5.vulnweb.com --seeds 'http://testhtml5.vulnweb.com/static/app/services/itemsService.js,http://testhtml5.vulnweb.com/static/css/style.css,http://testhtml5.vulnweb.com/static/app/post.js,http://testhtml5.vulnweb.com/static/app/libs/sessvars.js,http://testhtml5.vulnweb.com/static/app/controllers/controllers.js,http://testhtml5.vulnweb.com/,http://testhtml5.vulnweb.com/static/app/app.js'
+
+2026-03-09 11:52:00,109 - core.discovery_orchestrator - INFO - Phase 3: Playwright worker found 42 endpoints
+
+2026-03-09 11:52:00,110 - core.discovery_orchestrator - INFO - Phase 3 done: {'requests': 0, 'urls_added': 4, 'xhr_captured': 42, 'pages_visited': 8, 'engine': 'playwright_container', 'elapsed_sec': 1143.58}
+
+2026-03-09 11:52:00,110 - core.discovery_orchestrator - INFO - DISCOVERY_ROUND 1 done: +11 urls (gain=100.0%)
+
+2026-03-09 11:52:00,111 - core.discovery_orchestrator - INFO - DISCOVERY_PARAM_PROMOTION urls=11 xhr=3 forms=2 params=5 high_priority=4 unique_endpoints=4
+
+2026-03-09 11:52:00,361 - storage.vector_db - INFO - Stored knowledge chunk: 5510e5ce-86ac-4251-864a-e05cf19462ba
+
+2026-03-09 11:52:00,361 - core.discovery_orchestrator - INFO - DISCOVERY_COVERAGE urls=11 paths=11 xhr=42 forms=1 params=1 assets=5 enum_found=0 dedup_dropped=24 soft404_hits=0 stop=GLOBAL_TIME_EXCEEDED
+
+2026-03-09 11:52:00,362 - core.phase_engine - INFO - RT0 Complete: Found 11 URLs
+
+2026-03-09 11:52:00,362 - core.scan_telemetry - INFO - [TELEMETRY] phase.done phase=RT0 progress=20%
+
+2026-03-09 11:52:00,365 - core.fault_tolerance - INFO - Checkpoint created for phase RT0 at evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287\checkpoints\checkpoint_RT0.json
+
+2026-03-09 11:52:00,370 - core.scan_telemetry - INFO - [TELEMETRY] phase.start phase=RT1 progress=30%
+
+2026-03-09 11:52:15,423 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT1 tool=curl_security_headers
+
+2026-03-09 11:52:15,426 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -I -L -k http://testhtml5.vulnweb.com
+
+2026-03-09 11:52:16,063 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=curl_security_headers
+
+2026-03-09 11:52:16,064 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT1 tool=curl_robots
+
+2026-03-09 11:52:16,066 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k http://testhtml5.vulnweb.com/robots.txt
+
+2026-03-09 11:52:16,645 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=curl_robots
+
+2026-03-09 11:52:16,645 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT1 tool=curl_sitemap
+
+2026-03-09 11:52:16,647 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k http://testhtml5.vulnweb.com/sitemap.xml
+
+2026-03-09 11:52:17,217 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=curl_sitemap
+
+2026-03-09 11:52:17,217 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT1 tool=nmap_scripts_safe
+
+2026-03-09 11:52:17,219 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: nmap --script=http-title,http-headers,ssl-cert -p 80,443 testhtml5.vulnweb.com
+
+2026-03-09 11:52:21,168 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=nmap_scripts_safe
+
+2026-03-09 11:52:21,175 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_security_headers (19 lines)
+
+2026-03-09 11:52:21,175 - core.tools - INFO - [ADAPTER] Prefix match: 'curl_security_headers' → curl adapter
+
+2026-03-09 11:52:21,179 - core.tool_adapters.curl_adapter - INFO - CURL_ADAPTER_STATS {"file": "rt1_security_headers.txt", "counts": {"HTTP_STATUS": 1, "HTTP_HEADER": 1, "ROBOTS": 0, "SITEMAP": 0, "HTML": 0}}
+
+2026-03-09 11:52:21,179 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for curl_security_headers
+
+2026-03-09 11:52:21,180 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_robots (5 lines)
+
+2026-03-09 11:52:21,180 - core.tools - INFO - [ADAPTER] Prefix match: 'curl_robots' → curl adapter
+
+2026-03-09 11:52:21,181 - core.tool_adapters.curl_adapter - INFO - CURL_ADAPTER_STATS {"file": "rt1_robots_fetch.txt", "counts": {"HTTP_STATUS": 0, "HTTP_HEADER": 1, "ROBOTS": 1, "SITEMAP": 0, "HTML": 0}}
+
+2026-03-09 11:52:21,181 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for curl_robots
+
+2026-03-09 11:52:21,181 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_sitemap (5 lines)
+
+2026-03-09 11:52:21,181 - core.tools - INFO - [ADAPTER] Prefix match: 'curl_sitemap' → curl adapter
+
+2026-03-09 11:52:21,182 - core.tool_adapters.curl_adapter - INFO - CURL_ADAPTER_STATS {"file": "rt1_sitemap_fetch.txt", "counts": {"HTTP_STATUS": 0, "HTTP_HEADER": 1, "ROBOTS": 0, "SITEMAP": 1, "HTML": 0}}
+
+2026-03-09 11:52:21,182 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for curl_sitemap
+
+2026-03-09 11:52:21,182 - agents.scanner - INFO - [DEBUG_OBS] Extracting from nmap_scripts_safe (21 lines)
+
+2026-03-09 11:52:21,182 - core.tools - INFO - [ADAPTER] Prefix match: 'nmap_scripts_safe' → nmap adapter
+
+2026-03-09 11:52:21,183 - agents.scanner - INFO - [DEBUG_OBS] Found 1 observations for nmap_scripts_safe
+
+2026-03-09 11:52:21,204 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287\raw_outputs/manifest_it1.json files=6
+
+2026-03-09 11:52:21,206 - core.scan_telemetry - INFO - [TELEMETRY] evidence.collected
+
+2026-03-09 11:52:21,206 - core.scan_telemetry - INFO - [TELEMETRY] mas.attempt phase=RT1
+
+2026-03-09 11:52:21,206 - core.evidence_engine - INFO - RT1 MAS Attempt 1/3...
+
+2026-03-09 11:52:21,206 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+
+2026-03-09 11:52:21,206 - core.latent_mas - INFO - Sequential collaboration starting: agents=4, seeded=True
+
+2026-03-09 11:52:21,206 - core.latent_mas - INFO - == Agent 1/4: Planner ==
+
+2026-03-09 11:52:21,207 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Planner score=0.017 steps=20 reasons=['evidence_volume=0.12']
+
+2026-03-09 11:54:03,951 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+
+2026-03-09 11:54:03,951 - agents.planner - INFO - Planner Stats: parse_success=True, baseline_used=False, actions_count=12
+
+2026-03-09 11:54:03,952 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+
+2026-03-09 11:54:03,952 - core.latent_mas - INFO - [ANTIKRAFT_OK] Planner.think(): wm.structured_findings=0
+
+2026-03-09 11:54:03,952 - core.latent_mas - INFO - [MAS_Audit] Planner: findings_in=0 -> findings_out=0
+
+2026-03-09 11:54:03,952 - core.latent_mas - INFO - [TRACE_MAS] Planner DONE: findings_out=0
+
+2026-03-09 11:54:03,952 - core.latent_mas - INFO - == Agent 2/4: Scanner ==
+
+2026-03-09 11:54:03,952 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Scanner score=0.017 steps=20 reasons=['evidence_volume=0.12']
+
+2026-03-09 11:54:03,953 - agents.scanner - INFO - SCANNER_EVIDENCE_LOADED: chars=1957
+
+2026-03-09 11:54:03,953 - agents.scanner - INFO - Agent Scanner: EvidenceOnly mode — parsing manifest.
+
+2026-03-09 11:54:03,955 - agents.scanner - INFO - [DEBUG_SCANNER] analyze_findings total claims: 1
+
+2026-03-09 11:54:03,955 - core.advanced_reasoning - INFO - [COT_Complete] Trace: {'task': 'Analyze findings from Phase RT1. Target: http://testhtml5.vulnweb.com.', 'initial_hypothesis': '', 'steps': [{'step': 1, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 1: Analyzing hypothesis '...'", 'confidence': 0.3, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 2, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 2: Analyzing hypothesis '...'", 'confidence': 0.35, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 3, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 3: Analyzing hypothesis '...'", 'confidence': 0.4, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 4, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 4: Analyzing hypothesis '...'", 'confidence': 0.45, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 5, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 5: Analyzing hypothesis '...'", 'confidence': 0.5, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 6, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 6: Analyzing hypothesis '...'", 'confidence': 0.55, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 7, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 7: Analyzing hypothesis '...'", 'confidence': 0.6000000000000001, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 8, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 8: Analyzing hypothesis '...'", 'confidence': 0.65, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 9, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 9: Analyzing hypothesis '...'", 'confidence': 0.7, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}, {'step': 10, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 10: Analyzing hypothesis '...'", 'confidence': 0.75, 'contradictions': [], 'timestamp': '2026-03-09T08:54:03.955191'}], 'final_conclusion': '', 'total_steps': 10, 'has_contradictions': False, 'resolution': ''}
+
+2026-03-09 11:54:03,955 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=1
+
+2026-03-09 11:54:03,955 - core.latent_mas - INFO - [ANTIKRAFT_OK] Scanner.think(): wm.structured_findings=1
+
+2026-03-09 11:54:03,955 - core.latent_mas - INFO - [MAS_Audit] Scanner: findings_in=0 -> findings_out=1
+
+2026-03-09 11:54:03,955 - core.latent_mas - INFO - [TRACE_MAS] Scanner DONE: findings_out=1
+
+2026-03-09 11:54:03,955 - core.latent_mas - INFO - == Agent 3/4: Critic ==
+
+2026-03-09 11:54:03,955 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Critic score=0.018 steps=20 reasons=['evidence_volume=0.12']
+
+2026-03-09 11:54:03,956 - agents.critic - INFO - Agent Critic evaluating 1 findings. (pack_path=evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287, manifest=evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287\raw_outputs\manifest_it1.json)
+
+2026-03-09 11:54:03,959 - agents.critic - INFO - [CRITIC] Loaded 7 observations for verification.
+
+2026-03-09 11:54:03,962 - agents.critic - INFO - VALIDATION_SUMMARY {"total_in": 1, "validated_ok": 1, "rejected_soft": 0, "rejected_integrity": 0}
+
+2026-03-09 11:54:03,962 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=1
+
+2026-03-09 11:54:03,962 - core.latent_mas - INFO - [ANTIKRAFT_OK] Critic.think(): wm.structured_findings=1
+
+2026-03-09 11:54:03,962 - core.latent_mas - INFO - [MAS_Audit] Critic: findings_in=1 -> findings_out=1
+
+2026-03-09 11:54:03,962 - core.latent_mas - INFO - [TRACE_MAS] Critic DONE: findings_out=1
+
+2026-03-09 11:54:03,962 - core.latent_mas - INFO - == Agent 4/4: Refiner ==
+
+2026-03-09 11:54:03,962 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Refiner score=0.018 steps=20 reasons=['evidence_volume=0.12']
+
+2026-03-09 11:54:03,963 - agents.refiner - INFO - Agent Refiner performing source-tracked character-perfect validation (evidence_size=1957)...
+
+2026-03-09 11:54:03,963 - agents.refiner - INFO - Finding 'Open Port: 80' validated against rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=6376b379afdadc2d5a1c1fda865c58f02dd5592c03eb13feff2da9eba31e6887
+
+2026-03-09 11:54:03,963 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=1
+
+2026-03-09 11:54:03,963 - core.latent_mas - INFO - [ANTIKRAFT_OK] Refiner.think(): wm.structured_findings=1
+
+2026-03-09 11:54:03,963 - core.latent_mas - INFO - [MAS_Audit] Refiner: findings_in=1 -> findings_out=1
+
+2026-03-09 11:54:03,963 - core.latent_mas - INFO - [TRACE_MAS] Refiner DONE: findings_out=1
+
+2026-03-09 11:54:03,963 - core.latent_mas - INFO - Sequential collaboration completed
+
+2026-03-09 11:54:03,964 - core.scan_telemetry - INFO - [TELEMETRY] mas.done phase=RT1
+
+2026-03-09 11:54:03,964 - core.gates - INFO - GATE_DECISION {"iteration": 1, "action": "CONTINUE", "reason": null, "warnings": [], "metrics": {"ports": 1, "http_status": 1, "http_headers": 3, "tls_cert": 0, "discovery_markers": 2}, "validator": {"ok": 0, "reject": 0}}
+
+2026-03-09 11:54:03,964 - core.scan_telemetry - INFO - [TELEMETRY] gate.decision phase=RT1
+
+2026-03-09 11:54:03,964 - core.scan_telemetry - INFO - [TELEMETRY] phase.done phase=RT1 progress=40%
+
+2026-03-09 11:54:03,968 - core.fault_tolerance - INFO - Checkpoint created for phase RT1 at evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287\checkpoints\checkpoint_RT1.json
+
+2026-03-09 11:54:03,974 - core.scan_telemetry - INFO - [TELEMETRY] phase.start phase=RT2 progress=50%
+
+2026-03-09 11:54:03,978 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT2 tool=curl_options
+
+2026-03-09 11:54:03,983 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -X OPTIONS -I -k http://testhtml5.vulnweb.com
+
+2026-03-09 11:54:17,553 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=curl_options
+
+2026-03-09 11:54:17,553 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT2 tool=curl_auth_check
+
+2026-03-09 11:54:17,555 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -I -k http://testhtml5.vulnweb.com/admin
+
+2026-03-09 11:54:25,566 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=curl_auth_check
+
+2026-03-09 11:54:25,567 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT2 tool=curl_login_check
+
+2026-03-09 11:54:25,568 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -I -k http://testhtml5.vulnweb.com/login
+
+2026-03-09 11:54:27,180 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=curl_login_check
+
+2026-03-09 11:54:27,180 - core.scan_telemetry - INFO - [TELEMETRY] tool.start phase=RT2 tool=curl_home_body
+
+2026-03-09 11:54:27,183 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k http://testhtml5.vulnweb.com/
+
+2026-03-09 11:54:28,947 - core.scan_telemetry - INFO - [TELEMETRY] tool.done tool=curl_home_body
+
+2026-03-09 11:54:28,948 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_options (19 lines)
+
+2026-03-09 11:54:28,948 - core.tools - INFO - [ADAPTER] Prefix match: 'curl_options' → curl adapter
+
+2026-03-09 11:54:28,950 - core.tool_adapters.curl_adapter - INFO - CURL_ADAPTER_STATS {"file": "rt2_http_options.txt", "counts": {"HTTP_STATUS": 1, "HTTP_HEADER": 1, "ROBOTS": 0, "SITEMAP": 0, "HTML": 0}}
+
+2026-03-09 11:54:28,950 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for curl_options
+
+2026-03-09 11:54:28,951 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_auth_check (17 lines)
+
+2026-03-09 11:54:28,951 - core.tools - INFO - [ADAPTER] Prefix match: 'curl_auth_check' → curl adapter
+
+2026-03-09 11:54:28,952 - core.tool_adapters.curl_adapter - INFO - CURL_ADAPTER_STATS {"file": "rt2_admin_head.txt", "counts": {"HTTP_STATUS": 1, "HTTP_HEADER": 1, "ROBOTS": 0, "SITEMAP": 0, "HTML": 0}}
+
+2026-03-09 11:54:28,952 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for curl_auth_check
+
+2026-03-09 11:54:28,952 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_login_check (19 lines)
+
+2026-03-09 11:54:28,952 - core.tools - INFO - [ADAPTER] Prefix match: 'curl_login_check' → curl adapter
+
+2026-03-09 11:54:28,953 - core.tool_adapters.curl_adapter - INFO - CURL_ADAPTER_STATS {"file": "rt2_login_head.txt", "counts": {"HTTP_STATUS": 1, "HTTP_HEADER": 1, "ROBOTS": 0, "SITEMAP": 0, "HTML": 0}}
+
+2026-03-09 11:54:28,953 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for curl_login_check
+
+2026-03-09 11:54:28,954 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_home_body (164 lines)
+
+2026-03-09 11:54:28,954 - core.tools - INFO - [ADAPTER] Prefix match: 'curl_home_body' → curl adapter
+
+2026-03-09 11:54:28,961 - core.tool_adapters.curl_adapter - INFO - CURL_ADAPTER_STATS {"file": "rt2_home_html.txt", "counts": {"HTTP_STATUS": 0, "HTTP_HEADER": 1, "ROBOTS": 0, "SITEMAP": 0, "HTML": 19}}
+
+2026-03-09 11:54:28,961 - agents.scanner - INFO - [DEBUG_OBS] Found 20 observations for curl_home_body
+
+2026-03-09 11:54:28,993 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287\raw_outputs/manifest_it2.json files=6
+
+2026-03-09 11:54:28,993 - core.scan_telemetry - INFO - [TELEMETRY] evidence.collected
+
+2026-03-09 11:54:28,993 - core.scan_telemetry - INFO - [TELEMETRY] mas.attempt phase=RT2
+
+2026-03-09 11:54:28,993 - core.evidence_engine - INFO - RT2 MAS Attempt 1/3...
+
+2026-03-09 11:54:28,993 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+
+2026-03-09 11:54:28,993 - core.latent_mas - INFO - Sequential collaboration starting: agents=4, seeded=True
+
+2026-03-09 11:54:28,993 - core.latent_mas - INFO - == Agent 1/4: Planner ==
+
+2026-03-09 11:54:28,993 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Planner score=0.056 steps=20 reasons=['evidence_volume=0.26', 'runtime_anomaly=0.17']
+
+2026-03-09 11:57:00,767 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+
+2026-03-09 11:57:00,768 - agents.planner - INFO - Planner Stats: parse_success=True, baseline_used=False, actions_count=12
+
+2026-03-09 11:57:00,768 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+
+2026-03-09 11:57:00,768 - core.latent_mas - INFO - [ANTIKRAFT_OK] Planner.think(): wm.structured_findings=0
+
+2026-03-09 11:57:00,768 - core.latent_mas - INFO - [MAS_Audit] Planner: findings_in=0 -> findings_out=0
+
+2026-03-09 11:57:00,768 - core.latent_mas - INFO - [TRACE_MAS] Planner DONE: findings_out=0
+
+2026-03-09 11:57:00,768 - core.latent_mas - INFO - == Agent 2/4: Scanner ==
+
+2026-03-09 11:57:00,768 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Scanner score=0.056 steps=20 reasons=['evidence_volume=0.26', 'runtime_anomaly=0.17']
+
+2026-03-09 11:57:00,770 - agents.scanner - INFO - SCANNER_EVIDENCE_LOADED: chars=8438
+
+2026-03-09 11:57:00,770 - agents.scanner - INFO - Agent Scanner: EvidenceOnly mode — parsing manifest.
+
+2026-03-09 11:57:00,770 - agents.scanner - INFO - [DEBUG_SCANNER] analyze_findings total claims: 0
+
+2026-03-09 11:57:00,771 - core.advanced_reasoning - INFO - [COT_Complete] Trace: {'task': 'Analyze findings from Phase RT2. Target: http://testhtml5.vulnweb.com.', 'initial_hypothesis': '', 'steps': [{'step': 1, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 1: Analyzing hypothesis '...'", 'confidence': 0.3, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 2, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 2: Analyzing hypothesis '...'", 'confidence': 0.35, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 3, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 3: Analyzing hypothesis '...'", 'confidence': 0.4, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 4, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 4: Analyzing hypothesis '...'", 'confidence': 0.45, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 5, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 5: Analyzing hypothesis '...'", 'confidence': 0.5, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 6, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 6: Analyzing hypothesis '...'", 'confidence': 0.55, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 7, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 7: Analyzing hypothesis '...'", 'confidence': 0.6000000000000001, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 8, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 8: Analyzing hypothesis '...'", 'confidence': 0.65, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 9, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 9: Analyzing hypothesis '...'", 'confidence': 0.7, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}, {'step': 10, 'hypothesis': '', 'evidence': [], 'reasoning': "Step 10: Analyzing hypothesis '...'", 'confidence': 0.75, 'contradictions': [], 'timestamp': '2026-03-09T08:57:00.771960'}], 'final_conclusion': '', 'total_steps': 10, 'has_contradictions': False, 'resolution': ''}
+
+2026-03-09 11:57:00,771 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+
+2026-03-09 11:57:00,771 - core.latent_mas - INFO - [ANTIKRAFT_OK] Scanner.think(): wm.structured_findings=0
+
+2026-03-09 11:57:00,771 - core.latent_mas - INFO - [MAS_Audit] Scanner: findings_in=0 -> findings_out=0
+
+2026-03-09 11:57:00,771 - core.latent_mas - INFO - [TRACE_MAS] Scanner DONE: findings_out=0
+
+2026-03-09 11:57:00,771 - core.latent_mas - INFO - == Agent 3/4: Critic ==
+
+2026-03-09 11:57:00,771 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Critic score=0.056 steps=20 reasons=['evidence_volume=0.27', 'runtime_anomaly=0.17']
+
+2026-03-09 11:57:00,771 - agents.critic - INFO - Agent Critic evaluating 0 findings. (pack_path=evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287, manifest=evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287\raw_outputs\manifest_it2.json)
+
+2026-03-09 11:57:00,775 - agents.critic - INFO - [CRITIC] Loaded 33 observations for verification.
+
+2026-03-09 11:57:00,775 - agents.critic - INFO - VALIDATION_SUMMARY {"total_in": 0, "validated_ok": 0, "rejected_soft": 0, "rejected_integrity": 0}
+
+2026-03-09 11:57:00,775 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+
+2026-03-09 11:57:00,775 - core.latent_mas - INFO - [ANTIKRAFT_OK] Critic.think(): wm.structured_findings=0
+
+2026-03-09 11:57:00,775 - core.latent_mas - INFO - [MAS_Audit] Critic: findings_in=0 -> findings_out=0
+
+2026-03-09 11:57:00,775 - core.latent_mas - INFO - [TRACE_MAS] Critic DONE: findings_out=0
+
+2026-03-09 11:57:00,775 - core.latent_mas - INFO - == Agent 4/4: Refiner ==
+
+2026-03-09 11:57:00,776 - core.dynamic_steps - INFO - DYNAMIC_STEPS agent=Refiner score=0.056 steps=20 reasons=['evidence_volume=0.27', 'runtime_anomaly=0.17']
+
+2026-03-09 11:57:00,776 - agents.refiner - INFO - Agent Refiner performing source-tracked character-perfect validation (evidence_size=8438)...
+
+2026-03-09 11:57:00,776 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+
+2026-03-09 11:57:00,776 - core.latent_mas - INFO - [ANTIKRAFT_OK] Refiner.think(): wm.structured_findings=0
+
+2026-03-09 11:57:00,776 - core.latent_mas - INFO - [MAS_Audit] Refiner: findings_in=0 -> findings_out=0
+
+2026-03-09 11:57:00,776 - core.latent_mas - INFO - [TRACE_MAS] Refiner DONE: findings_out=0
+
+2026-03-09 11:57:00,776 - core.latent_mas - INFO - Sequential collaboration completed
+
+2026-03-09 11:57:00,778 - core.gates - INFO - GATE_DECISION {"iteration": 2, "action": "CONTINUE", "reason": null, "warnings": [], "metrics": {"ports": 1, "http_status": 4, "http_headers": 7, "tls_cert": 0, "discovery_markers": 21}, "validator": {"ok": 0, "reject": 0}}
+
+2026-03-09 11:57:00,778 - core.scan_telemetry - INFO - [TELEMETRY] gate.decision phase=RT2
+
+2026-03-09 11:57:00,778 - core.scan_telemetry - INFO - [TELEMETRY] phase.done phase=RT2 progress=65%
+
+2026-03-09 11:57:00,779 - core.phase_engine - INFO - RT2: Starting automated parameter probing
+
+2026-03-09 11:57:00,779 - core.attack_engine - INFO - RT3_EXECUTION_START phase=RT2
+
+2026-03-09 11:57:00,781 - core.attack_engine - INFO - ATTACK_PROMOTION_SUMMARY candidates=5 total_raw=5
+
+2026-03-09 11:57:00,781 - core.attack_engine - INFO - RT3_QUEUE_SUMMARY phase=RT2 queue_size=4
+
+2026-03-09 11:57:00,781 - core.attack_engine - INFO - RT3_PROBING target=/ajax/like param=id types=['echo_test', 'sqli', 'xss']
+
+2026-03-09 11:57:02,886 - core.attack_engine - INFO - RT3_PROBING target=/login param=username types=['echo_test', 'sqli', 'xss']
+
+2026-03-09 11:57:11,153 - core.attack_engine - INFO - RT3_PROBING target=/login param=password types=['echo_test', 'sqli', 'xss']
+
+2026-03-09 11:57:17,728 - core.attack_engine - INFO - RT3_PROBING target=/ajax/popular param=offset types=['echo_test', 'sqli', 'xss']
+
+2026-03-09 11:57:20,156 - core.attack_engine - INFO - RT3_EXECUTION_SUMMARY executed=1 findings=3
+
+2026-03-09 11:57:20,157 - core.fault_tolerance - INFO - Checkpoint created for phase RT2 at evidence_packs\evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287\checkpoints\checkpoint_RT2.json
+
+2026-03-09 11:57:20,164 - core.scan_telemetry - INFO - [TELEMETRY] phase.start phase=RT3 progress=70%
+
+2026-03-09 11:57:20,167 - core.phase_engine - INFO - RT3: Starting consolidated vulnerability validation
+
+2026-03-09 11:57:20,167 - core.attack_engine - INFO - RT3_EXECUTION_START phase=RT3
+
+2026-03-09 11:57:20,167 - core.attack_engine - INFO - ATTACK_PROMOTION_SUMMARY candidates=5 total_raw=5
+
+2026-03-09 11:57:20,167 - core.attack_engine - INFO - RT3_QUEUE_SUMMARY phase=RT3 queue_size=5
+
+2026-03-09 11:57:20,168 - core.attack_engine - INFO - RT3_PROBING target=/ajax/latest param=offset types=['echo_test', 'sqli', 'xss']
+
+2026-03-09 11:57:26,252 - core.attack_engine - INFO - SQLMAP_SELECTION_SUMMARY count=4
+
+2026-03-09 11:57:26,252 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] Starting comprehensive SQL injection assessment
+
+2026-03-09 11:57:26,252 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] Mode: AGGRESSIVE | Level: 5 | Risk: 3
+
+2026-03-09 11:57:26,252 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] Collected 2 parameters for testing
+
+2026-03-09 11:57:26,252 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] Prioritized: 2 high-risk parameters
+
+2026-03-09 11:57:26,252 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] [1/2] Testing: form[username]
+
+2026-03-09 11:57:26,256 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: sqlmap -u '/login' -p 'username' --batch --random-agent --level=5 --risk=3 --threads=5 --technique=BEUSTQ --time-sec=10 --retries=3 --timeout=30 --http-timeout=30 --data='username=test' --tamper=between,space2comment --dbs --tables -v 1 
+
+2026-03-09 11:57:26,514 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] [2/2] Testing: form[password]
+
+2026-03-09 11:57:26,515 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: sqlmap -u '/login' -p 'password' --batch --random-agent --level=5 --risk=3 --threads=5 --technique=BEUSTQ --time-sec=10 --retries=3 --timeout=30 --http-timeout=30 --data='password=test' --tamper=between,space2comment --dbs --tables -v 1 
+
+2026-03-09 11:57:26,692 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] Assessment complete
+
+2026-03-09 11:57:26,692 - core.sqlmap_professional - INFO - [SQLMAP_PROFESSIONAL] Results: 0 vulnerable, 0 likely, 0 tested safe
+
+2026-03-09 11:57:26,693 - core.attack_engine - INFO - RT3_EXECUTION_SUMMARY executed=4 findings=0
+
+2026-03-09 11:57:26,695 - core.scan_engine - ERROR - FATAL SCAN ENGINE FAILURE: 'task_id'
+
+2026-03-09 11:57:26,695 - core.evidence_engine - INFO - Running Security Headers Analysis...
+
+2026-03-09 11:57:26,696 - core.tool_adapters.security_headers_analyzer - INFO - SecurityHeadersAnalyzer: 6 findings (7 headers present, checked 5 security headers)
+
+2026-03-09 11:57:26,696 - core.scan_telemetry - INFO - [TELEMETRY] evidence.collected
+
+2026-03-09 11:57:26,698 - core.finding_contract - WARNING - [C8_GATE] Finding 'Overly Permissive CORS: Access-Control-Allow-Origin: *' downgraded CONFIRMED → LEAD: MISSING_REPRODUCTION_STEPS
+
+2026-03-09 11:57:26,698 - core.evidence_engine - INFO - FINDINGS_REPORTABILITY confirmed=1 lead=6 rejected=0
+
+2026-03-09 11:57:26,699 - core.scan_telemetry - INFO - [TELEMETRY] findings.written
+
+2026-03-09 11:57:26,986 - core.model_loader - INFO - GPU detected: NVIDIA GeForce RTX 5090 (31.84 GB)
+
+2026-03-09 11:57:26,992 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+
+2026-03-09 11:57:28,308 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+
+2026-03-09 11:57:28,308 - core.model_loader - INFO - Ollama model llama3.3:70b loaded successfully
+

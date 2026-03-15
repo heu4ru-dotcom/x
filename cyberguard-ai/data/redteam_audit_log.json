@@ -1,0 +1,172 @@
+[
+    {
+        "timestamp": "2026-02-15T12:39:58.164731",
+        "engagement_id": "TEST-ENG",
+        "tool": "sqlmap",
+        "command": "cmd",
+        "authorized": true,
+        "classification": "offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "7c731955f64ff7aea3856e2ff5ec78ed13d8c817a374b806c2ff0e1e683c1726"
+    },
+    {
+        "timestamp": "2026-02-15T12:40:15.404428",
+        "engagement_id": "TEST-ENG",
+        "tool": "sqlmap",
+        "command": "cmd",
+        "authorized": true,
+        "classification": "offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "61a67be7f9888cf141024d5a89985cbaed254162f762db9180384d3bb7fda23e"
+    },
+    {
+        "timestamp": "2026-02-15T12:45:53.544473",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap_script",
+        "command": "command -v sqlmap",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "a27540036bad16736f62d0a8f26675a2a5bbe94cfb4cd3f34ef34a176edf8a43"
+    },
+    {
+        "timestamp": "2026-02-15T12:45:53.592848",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap",
+        "command": "sqlmap -u example.com --forms --batch --random-agent --level=1 --risk=1",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "207de0527733ca36bd0488b885a8db42573c4220c26ef8ddde2ffa87f3ca0360"
+    },
+    {
+        "timestamp": "2026-02-15T12:57:19.068427",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap_script",
+        "command": "command -v sqlmap",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "c8038a7084708d24335ede404195ce0cfda455d74e862c6a3d8dc817d0480007"
+    },
+    {
+        "timestamp": "2026-02-15T12:57:19.141254",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap",
+        "command": "sqlmap -u islahhuseini.warithanbia.com --forms --batch --random-agent --level=1 --risk=1",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "455705421fbcadec4d236f100f311d556bdc85e8360707b5826e095c5c405b08"
+    },
+    {
+        "timestamp": "2026-02-15T15:10:18.954203",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap_script",
+        "command": "command -v sqlmap",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "615ebb17386c08c49f0555926ca4068a70a080d56639ae25308ed4f6ec45625a"
+    },
+    {
+        "timestamp": "2026-02-15T15:10:19.386412",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap",
+        "command": "sqlmap -u \"https://islahhuseini.warithanbia.com/issues\" -p \"search\" --batch --random-agent --delay=0.5 --time-sec=5 --level=2 --risk=1",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "1bca0316d2aa7bd4fc438aa0e1e02748e62d1f92975f630265c2507f401445f2"
+    },
+    {
+        "timestamp": "2026-02-15T15:14:39.576393",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap_script",
+        "command": "command -v sqlmap",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "b113b869d4bea3f9f3f954621a1d3434d2ac0e14371724047c6ea74affa30c78"
+    },
+    {
+        "timestamp": "2026-02-15T15:14:40.056662",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap",
+        "command": "sqlmap -u \"https://islahhuseini.warithanbia.com/books\" -p \"search\" --batch --random-agent --delay=0.5 --time-sec=5 --level=2 --risk=1",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "cec97bc48e369bf827b5be8b274f0bb4e4f59cd974e06edd0a87fd61755d8075"
+    },
+    {
+        "timestamp": "2026-02-15T15:19:01.168113",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap_script",
+        "command": "command -v sqlmap",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "755b1a8bc61f7c27a6611f759730c290bb70b68f927f3a6e7952181dd5985fc4"
+    },
+    {
+        "timestamp": "2026-02-15T15:19:01.688182",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap",
+        "command": "sqlmap -u \"https://islahhuseini.warithanbia.com/english-booklets\" -p \"search\" --batch --random-agent --delay=0.5 --time-sec=5 --level=2 --risk=1",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "65f43f43d35b18f677576fe90fc79e1c17d7baacf827aaec48994fdc4e54b9ff"
+    },
+    {
+        "timestamp": "2026-02-15T15:23:23.945144",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap_script",
+        "command": "command -v sqlmap",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "db901058e47bed36329eee7b330897120535127ba29ca40d059e637f66878f14"
+    },
+    {
+        "timestamp": "2026-02-15T15:23:24.469754",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap",
+        "command": "sqlmap -u \"https://islahhuseini.warithanbia.com/research-index\" -p \"search\" --batch --random-agent --delay=0.5 --time-sec=5 --level=2 --risk=1",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "dbd069d842e4281752781c07db499e6871872a9da2bd91160849dd40dcd4bc75"
+    },
+    {
+        "timestamp": "2026-02-15T15:27:45.078755",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap_script",
+        "command": "command -v sqlmap",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "975fc512044b2880ab2d46b3da37bb614f2b4f5de632d21ca2834e2d91c56d6d"
+    },
+    {
+        "timestamp": "2026-02-15T15:27:45.612564",
+        "engagement_id": "8f6b2c1a-7d3f-4c1a-9f33-2b0f2f7c9c11",
+        "tool": "sqlmap",
+        "command": "sqlmap -u \"https://islahhuseini.warithanbia.com/books?info=true&amp;bid=26\" -p \"search\" --batch --random-agent --delay=0.5 --time-sec=5 --level=2 --risk=1",
+        "authorized": true,
+        "classification": "authorized_offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "a6e0b6a33a7b3717a922c54776a1488c6ffcf998bbd67084d43fd9963e43bc91"
+    },
+    {
+        "timestamp": "2026-02-15T18:18:10.333677",
+        "engagement_id": "TEST-ENG",
+        "tool": "sqlmap",
+        "command": "cmd",
+        "authorized": true,
+        "classification": "offensive",
+        "executor": "docker_runtime",
+        "entry_hash": "5306128bb0dd58f33f331ca065cf604243e6e28639b5a1b43e46a9b5c0da15d4"
+    }
+]

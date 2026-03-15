@@ -1,0 +1,1 @@
+{"claims": [{"id": "FND-1", "title": "SQL Injection", "severity": "High", "confidence_label": "CONFIRMED", "rationale": "SQL Injection confirmed.", "evidence_snippet": "SQL Injection", "raw_refs": [{"file": "evidence.txt", "locator": {"line_start": 1, "line_end": 1}}], "reproduction_steps": "Step 1"}]}

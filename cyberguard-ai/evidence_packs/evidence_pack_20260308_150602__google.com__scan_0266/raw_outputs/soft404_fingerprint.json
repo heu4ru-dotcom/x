@@ -1,0 +1,46 @@
+{
+  "status": 404,
+  "content_length_range": [
+    1423,
+    1740
+  ],
+  "markers": [
+    "not found",
+    "404"
+  ],
+  "samples": [
+    {
+      "url": "https://google.com/cg_probe_xk7q2m_404_a",
+      "status": 404,
+      "length": 1582,
+      "hash": "b716a440fb08588da9db125877304329",
+      "title": "Error 404 (Not Found)!!1",
+      "markers": [
+        "not found",
+        "404"
+      ]
+    },
+    {
+      "url": "https://google.com/cg_probe_j9h3fn_404_b",
+      "status": 404,
+      "length": 1582,
+      "hash": "33a5814c84e1646704882b465fe45429",
+      "title": "Error 404 (Not Found)!!1",
+      "markers": [
+        "not found",
+        "404"
+      ]
+    },
+    {
+      "url": "https://google.com/cg_probe_p2w8rv_404_c",
+      "status": 404,
+      "length": 1582,
+      "hash": "3ddf5ee74a1ece87e6fa2da26891b235",
+      "title": "Error 404 (Not Found)!!1",
+      "markers": [
+        "not found",
+        "404"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+    "validator_version": "4.2-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-24T18:35:37.243561",
+    "target": "http://testphp.vulnweb.com",
+    "validation_summary": {
+        "all_pass": false,
+        "hallucination_violations_count": 10,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": []
+    }
+}

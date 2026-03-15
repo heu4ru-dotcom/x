@@ -1,0 +1,1 @@
+{"event_id": "13e35424-8aea-45f2-8c94-4fd6929eb122", "session_id": 200, "ts": "2026-03-12T13:48:24.036817+00:00", "type": "session_started", "phase": "RT0", "message": "Starting scan session for https://www.hackthissite.org/", "severity": "INFO", "meta": {"model": "llama3.3:70b", "red_team": true}}

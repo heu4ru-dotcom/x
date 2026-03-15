@@ -1,0 +1,534 @@
+[
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/categories.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/categories.php",
+      "http://testphp.vulnweb.com/artists.php",
+      "http://testphp.vulnweb.com/disclaimer.php",
+      "http://testphp.vulnweb.com/cart.php",
+      "http://testphp.vulnweb.com/guestbook.php",
+      "http://testphp.vulnweb.com/login.php",
+      "http://testphp.vulnweb.com/userinfo.php",
+      "http://testphp.vulnweb.com/index.php",
+      "http://testphp.vulnweb.com"
+    ],
+    "injectable": false,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/search.php?test=query"
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/categories.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/categories.php",
+      "http://testphp.vulnweb.com/artists.php",
+      "http://testphp.vulnweb.com/disclaimer.php",
+      "http://testphp.vulnweb.com/cart.php",
+      "http://testphp.vulnweb.com/guestbook.php",
+      "http://testphp.vulnweb.com/login.php",
+      "http://testphp.vulnweb.com/userinfo.php",
+      "http://testphp.vulnweb.com/index.php",
+      "http://testphp.vulnweb.com"
+    ],
+    "injectable": false,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/search.php?test=query"
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/artists.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/artists.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/artists.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/artists.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/disclaimer.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/disclaimer.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/disclaimer.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/disclaimer.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/cart.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/cart.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/cart.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/cart.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "name",
+    "param": "name",
+    "param_type": "form",
+    "sample_value": "anonymous user",
+    "value": "anonymous user",
+    "endpoint_path": "/guestbook.php",
+    "base_url": "/guestbook.php",
+    "url": "/guestbook.php",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/guestbook.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/guestbook.php"
+    ],
+    "injectable": true,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/guestbook.php"
+  },
+  {
+    "name": "text",
+    "param": "text",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/guestbook.php",
+    "base_url": "/guestbook.php",
+    "url": "/guestbook.php",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/guestbook.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/guestbook.php"
+    ],
+    "injectable": true,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/guestbook.php"
+  },
+  {
+    "name": "submit",
+    "param": "submit",
+    "param_type": "form",
+    "sample_value": "add message",
+    "value": "add message",
+    "endpoint_path": "/guestbook.php",
+    "base_url": "/guestbook.php",
+    "url": "/guestbook.php",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/guestbook.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/guestbook.php"
+    ],
+    "injectable": false,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/guestbook.php"
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/guestbook.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/guestbook.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/guestbook.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/guestbook.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "uname",
+    "param": "uname",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/userinfo.php",
+    "base_url": "/userinfo.php",
+    "url": "/userinfo.php",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/login.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/login.php",
+      "http://testphp.vulnweb.com/userinfo.php"
+    ],
+    "injectable": false,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/userinfo.php"
+  },
+  {
+    "name": "pass",
+    "param": "pass",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/userinfo.php",
+    "base_url": "/userinfo.php",
+    "url": "/userinfo.php",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/login.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/login.php",
+      "http://testphp.vulnweb.com/userinfo.php"
+    ],
+    "injectable": true,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/userinfo.php"
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/login.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/login.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/login.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/login.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "uname",
+    "param": "uname",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/userinfo.php",
+    "base_url": "/userinfo.php",
+    "url": "/userinfo.php",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/userinfo.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/userinfo.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "pass",
+    "param": "pass",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/userinfo.php",
+    "base_url": "/userinfo.php",
+    "url": "/userinfo.php",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/userinfo.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/userinfo.php"
+    ],
+    "injectable": true,
+    "is_form": true
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/userinfo.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/userinfo.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/userinfo.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/userinfo.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "pp",
+    "param": "pp",
+    "param_type": "query",
+    "sample_value": "12",
+    "value": "12",
+    "endpoint_path": "/hpp",
+    "base_url": "/hpp",
+    "url": "/hpp",
+    "method": "GET",
+    "source": "url_query",
+    "discovered_on": "http://testphp.vulnweb.com/hpp",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/hpp"
+    ],
+    "injectable": true,
+    "is_form": false,
+    "confidence_score": 0,
+    "confidence": "low",
+    "reasons": [],
+    "full_url": "/hpp"
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/index.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/index.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com/index.php",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com/index.php"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "searchFor",
+    "param": "searchFor",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com"
+    ],
+    "injectable": false,
+    "is_form": true
+  },
+  {
+    "name": "goButton",
+    "param": "goButton",
+    "param_type": "form",
+    "sample_value": "go",
+    "value": "go",
+    "endpoint_path": "/search.php?test=query",
+    "base_url": "/search.php?test=query",
+    "url": "/search.php?test=query",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testphp.vulnweb.com",
+    "evidence_refs": [
+      "http://testphp.vulnweb.com"
+    ],
+    "injectable": false,
+    "is_form": true
+  }
+]

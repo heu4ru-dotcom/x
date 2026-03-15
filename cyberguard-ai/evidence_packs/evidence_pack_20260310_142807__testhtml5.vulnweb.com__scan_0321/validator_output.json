@@ -1,0 +1,53 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-10T14:41:42.530901",
+    "target": "testhtml5.vulnweb.com",
+    "input_summary": {
+        "count": 2,
+        "sources": [
+            "nmap",
+            "security_headers_analyzer"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=45589e54dd55edd428e413f9080b1f9e29f056efb76f3d4d662ba86132332fbe",
+            "raw_outputs/rt1_security_headers.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": true,
+        "validated_ok": 2,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 0,
+        "metadata_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": [],
+        "metadata_validation": [
+            {
+                "id": "FND-7014",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            },
+            {
+                "id": "FND-8626",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            }
+        ]
+    }
+}

@@ -1,0 +1,7 @@
+--- STDOUT ---
+Validation Result: FAIL
+Violations Logged: evidence_packs\evidence_pack_20260308_150602__google.com__scan_0266\validator_output.json
+
+--- STDERR ---
+
+--- RETURN CODE: 4 ---

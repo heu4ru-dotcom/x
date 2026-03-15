@@ -1,0 +1,1 @@
+{"action": "traffic_budget_init", "iteration": 0, "meta": {}, "pack_id": "evidence_pack_20260301_153739__testhtml5.vulnweb.com__scan_0210", "reason": "Budget init: max=400 rate=2.0", "refs": {}, "stage": "system", "status": "OK", "ts": "2026-03-01T12:37:39.882531Z"}

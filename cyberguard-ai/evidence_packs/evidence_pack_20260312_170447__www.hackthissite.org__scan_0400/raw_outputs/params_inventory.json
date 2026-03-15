@@ -1,0 +1,40 @@
+[
+  {
+    "name": "os",
+    "occurrences": 3,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?os=2",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?os=5",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?os=3"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "g",
+    "occurrences": 3,
+    "sources": [
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages",
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2FbugManagement",
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2Finfo"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "cat",
+    "occurrences": 3,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=8",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=3",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=4"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "i",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/forums/ucp.php?i=pm"
+    ],
+    "priority": "normal"
+  }
+]

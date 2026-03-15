@@ -1,0 +1,200 @@
+{% extends "base.html" %}
+
+{% block title %}Red Team — CyberGuard-AI{% endblock %}
+
+{% block content %}
+<div class="view-section" id="view-redteam-dashboard">
+    <header class="page-header mb-10">
+        <h1>🎯 لوحة Red Team</h1>
+        <p class="text-muted">إدارة حملات الاختبار الاختراقي، تتبع التقدم، ومراقبة النتائج.</p>
+    </header>
+
+    <!-- KPI Stats -->
+    <section class="stats-row">
+        <div class="glass-card stat-card">
+            <span class="stat-label">📋 إجمالي الحملات</span>
+            <span class="stat-value" id="rt-stat-total">-</span>
+        </div>
+        <div class="glass-card stat-card" style="border-top: 3px solid var(--success);">
+            <span class="stat-label">✅ مكتملة</span>
+            <span class="stat-value" id="rt-stat-completed" style="color: var(--success);">-</span>
+        </div>
+        <div class="glass-card stat-card" style="border-top: 3px solid var(--primary);">
+            <span class="stat-label">⏳ نشطة</span>
+            <span class="stat-value" id="rt-stat-active" style="color: var(--primary);">-</span>
+        </div>
+        <div class="glass-card stat-card critical-card">
+            <span class="stat-label">🔴 ثغرات حرجة</span>
+            <span class="stat-value" id="rt-stat-critical">-</span>
+        </div>
+    </section>
+
+    <!-- Controls -->
+    <div class="flex justify-between items-center" style="margin-bottom: 1.5rem;">
+        <h2 style="margin: 0;">الحملات</h2>
+        <div class="flex gap-2">
+            <button type="button" id="refresh-camps" class="secondary" onclick="loadCampaigns()">🔄 تحديث</button>
+            <button type="button" id="new-campaign-btn" class="primary"
+                onclick="document.getElementById('campaign-overlay').classList.remove('hidden')">+ حملة جديدة</button>
+        </div>
+    </div>
+
+    <!-- Campaign Cards Grid -->
+    <div id="campaigns-grid" class="reports-grid">
+        <div class="empty-state text-center" style="padding: 2.5rem; grid-column: 1/-1;">
+            <p class="text-muted" style="font-size: 1.1rem;">جاري تحميل الحملات...</p>
+        </div>
+    </div>
+</div>
+
+<!-- ══════ Campaign Modal (div-based, NOT <dialog>) ══════ -->
+<div id="campaign-overlay" class="hidden" style="
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7); backdrop-filter: blur(8px);
+    z-index: 9999; display: flex; align-items: center; justify-content: center;
+">
+    <div class="glass-card" style="
+        max-width: 550px; width: 90%; padding: 2rem;
+        border: 1px solid rgba(99,102,241,0.3);
+        box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 30px rgba(99,102,241,0.15);
+        animation: zoomIn 0.3s ease;
+    ">
+        <h2 style="margin-bottom: 1.5rem;">🎯 حملة اختبار جديدة</h2>
+        <form id="campaign-form" onsubmit="createCampaign(event)">
+            <div class="form-group">
+                <label>اسم الحملة</label>
+                <input type="text" id="camp-name" required placeholder="مثال: اختبار خوادم الإنتاج">
+            </div>
+            <div class="columnar-grid">
+                <div class="form-group">
+                    <label>الهدف</label>
+                    <input type="text" id="camp-target" required placeholder="example.com">
+                </div>
+                <div class="form-group">
+                    <label>النوع</label>
+                    <select id="camp-type">
+                        <option value="external">خارجي (External)</option>
+                        <option value="internal">داخلي (Internal)</option>
+                        <option value="webapp">تطبيق ويب (Web App)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>ملاحظات</label>
+                <textarea id="camp-notes" rows="3" placeholder="ملاحظات إضافية..."></textarea>
+            </div>
+            <div class="flex gap-4" style="margin-top: 1.5rem;">
+                <button type="submit" class="primary">🚀 بدء الحملة</button>
+                <button type="button" class="secondary"
+                    onclick="document.getElementById('campaign-overlay').classList.add('hidden')">إلغاء</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // ── Load Campaigns ──
+    async function loadCampaigns() {
+        const grid = document.getElementById('campaigns-grid');
+        try {
+            const res = await (typeof secureFetch === 'function'
+                ? secureFetch('/api/redteam/campaigns')
+                : fetch('/api/redteam/campaigns', { credentials: 'include' }));
+
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            const campaigns = data.campaigns || [];
+
+            // Update stats
+            document.getElementById('rt-stat-total').textContent = campaigns.length;
+            document.getElementById('rt-stat-completed').textContent =
+                campaigns.filter(c => typeof c === 'object' && c.status === 'completed').length || '—';
+            document.getElementById('rt-stat-active').textContent =
+                campaigns.filter(c => typeof c === 'object' && c.status === 'active').length || '—';
+            document.getElementById('rt-stat-critical').textContent = '—';
+
+            if (campaigns.length === 0) {
+                grid.innerHTML = `
+                <div class="glass-card text-center" style="grid-column: 1/-1; padding: 3rem;">
+                    <p class="text-muted" style="font-size: 1.2rem;">🎯 لم يتم إنشاء أي حملات بعد.</p>
+                    <p class="text-muted">اضغط على "+ حملة جديدة" للبدء.</p>
+                </div>`;
+                return;
+            }
+
+            grid.innerHTML = campaigns.map((name, i) => {
+                const campName = typeof name === 'string' ? name : name.name || `Campaign #${i + 1}`;
+                const status = typeof name === 'object' ? (name.status || 'unknown') : 'unknown';
+                const statusBadge = status === 'completed'
+                    ? '<span class="badge" style="background:rgba(16,185,129,0.1);color:var(--success);border:1px solid rgba(16,185,129,0.2);">✅ مكتمل</span>'
+                    : status === 'active'
+                        ? '<span class="badge active">⏳ نشط</span>'
+                        : '<span class="badge member">📋 معلق</span>';
+                return `
+                <div class="report-card glass-card">
+                    <div class="rc-header">
+                        <div class="rc-target">🎯 ${campName}</div>
+                    </div>
+                    <div class="rc-meta">
+                        ${statusBadge}
+                        <a href="/redteam/report/${encodeURIComponent(campName)}" class="btn-copy-small" style="text-decoration:none;">📄 التقرير</a>
+                    </div>
+                </div>`;
+            }).join('');
+        } catch (e) {
+            console.error('loadCampaigns error:', e);
+            grid.innerHTML = `
+            <div class="glass-card text-center" style="grid-column: 1/-1; padding: 2rem;">
+                <p class="text-muted">⚠️ تعذر تحميل الحملات. تأكد من تشغيل الخادم.</p>
+            </div>`;
+        }
+    }
+
+    // ── Create Campaign ──
+    async function createCampaign(e) {
+        e.preventDefault();
+        const name = document.getElementById('camp-name').value.trim();
+        const target = document.getElementById('camp-target').value.trim();
+        const campType = document.getElementById('camp-type').value;
+        const notes = document.getElementById('camp-notes').value.trim();
+
+        if (!name || !target) {
+            alert('يرجى ملء اسم الحملة والهدف');
+            return;
+        }
+
+        try {
+            const fetchFn = typeof secureFetch === 'function' ? secureFetch : (url, opts) => fetch(url, { ...opts, credentials: 'include' });
+
+            const res = await fetchFn('/api/redteam/campaigns', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name, target, type: campType, notes })
+            });
+
+            if (res.ok) {
+                document.getElementById('campaign-overlay').classList.add('hidden');
+                document.getElementById('campaign-form').reset();
+                if (typeof showToast === 'function') showToast('✅ تم إنشاء الحملة بنجاح!', 'success');
+                loadCampaigns();
+            } else {
+                const err = await res.json().catch(() => ({}));
+                alert('❌ فشل: ' + (err.detail || 'خطأ غير معروف'));
+            }
+        } catch (err) {
+            console.error('Create campaign error:', err);
+            alert('❌ خطأ في الاتصال بالخادم');
+        }
+    }
+
+    // ── Close overlay on backdrop click ──
+    document.getElementById('campaign-overlay')?.addEventListener('click', function (e) {
+        if (e.target === this) this.classList.add('hidden');
+    });
+
+    // ── Initial Load ──
+    document.addEventListener('DOMContentLoaded', loadCampaigns);
+</script>
+{% endblock %}

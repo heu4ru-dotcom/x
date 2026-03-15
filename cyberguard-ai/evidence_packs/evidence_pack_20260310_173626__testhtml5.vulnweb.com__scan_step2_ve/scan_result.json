@@ -1,0 +1,30 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: 'EvidenceCollector' object has no attribute 'collected_raw'",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "e8c4b60678a14c1bce2a8ea3095da372c94b183f691bcd883c5ab5b9df29a3ff",
+    "contract_version": "cg.contract.scan.v1",
+    "engine_version": "v2",
+    "execution_integrity_verified": true,
+    "exit_code": 1,
+    "failure_reason": "'EvidenceCollector' object has no attribute 'collected_raw'",
+    "findings_count": 6,
+    "manifest_path_rel": "raw_outputs\\manifest_it0.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260310_173626__testhtml5.vulnweb.com__scan_step2_ve",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260310_173626__testhtml5.vulnweb.com__scan_step2_ve",
+    "proxy_enabled": false,
+    "scan_id": "step2_ve",
+    "sessions_captured": 0,
+    "status": "failed",
+    "target": "http://testhtml5.vulnweb.com",
+    "termination_reason": null,
+    "timestamp": "2026-03-10T14:36:57.550867Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "validated_count": 6,
+    "warnings": [
+        "TLS_PROBE_UNVERIFIABLE"
+    ],
+    "zip_path_abs": null
+}

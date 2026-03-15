@@ -1,0 +1,7273 @@
+[
+  {
+    "source_url": "https://www.hackthissite.org/",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/advertise",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/login",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "anonymous"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "login_username"
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": "login_password"
+      },
+      {
+        "name": "anonymous",
+        "type": "checkbox",
+        "value": "",
+        "placeholder": "",
+        "id": "login_anonymous"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/register",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/register",
+    "action_url": "/register/submit",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "password2",
+      "question",
+      "answer",
+      "answer2",
+      "email",
+      "email2",
+      "validation"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "Username",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "Passphrase",
+        "id": ""
+      },
+      {
+        "name": "password2",
+        "type": "password",
+        "value": "",
+        "placeholder": "Confirm Passphrase",
+        "id": ""
+      },
+      {
+        "name": "question",
+        "type": "text",
+        "value": "",
+        "placeholder": "Question",
+        "id": ""
+      },
+      {
+        "name": "answer",
+        "type": "text",
+        "value": "",
+        "placeholder": "Answer",
+        "id": ""
+      },
+      {
+        "name": "answer2",
+        "type": "text",
+        "value": "",
+        "placeholder": "Confirm Answer",
+        "id": ""
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "value": "",
+        "placeholder": "Email Address",
+        "id": ""
+      },
+      {
+        "name": "email2",
+        "type": "email",
+        "value": "",
+        "placeholder": "Confirm Email Address",
+        "id": ""
+      },
+      {
+        "name": "validation",
+        "type": "text",
+        "value": "",
+        "placeholder": "Image Validation",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/resetpass",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/resetpass",
+    "action_url": "/user/resetpass",
+    "method": "POST",
+    "input_names": [
+      "formkey",
+      "reset_request",
+      "username",
+      "captcha"
+    ],
+    "input_details": [
+      {
+        "name": "formkey",
+        "type": "hidden",
+        "value": "ODENb8KCJb1J3EmXc14hykhNPBgW8MgyjZEz3DUvW",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "reset_request",
+        "type": "hidden",
+        "value": "true",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "reset_username"
+      },
+      {
+        "name": "captcha",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "reset_captcha"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/forgotusername",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/forgotusername",
+    "action_url": "/user/forgotusername",
+    "method": "POST",
+    "input_names": [
+      "formkey",
+      "email",
+      "captcha"
+    ],
+    "input_details": [
+      {
+        "name": "formkey",
+        "type": "hidden",
+        "value": "yLMKvsZfQFYXAeFphfd9kSdFs56H9y3PmaEJuofJG",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "email",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "forgot_email"
+      },
+      {
+        "name": "captcha",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "forgot_captcha"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/donate",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/basic",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/realistic",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/application",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/programming",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/javascript",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/forensic",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/playit/extbasic/0",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/missions/playit/stego/0",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/blogs",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/articles/article.php",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/articles/article.php",
+    "action_url": "/pages/articles/article.php",
+    "method": "POST",
+    "input_names": [
+      "txtSearch",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "txtSearch",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Search",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/lectures",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/lectures",
+    "action_url": "adminlecture.php",
+    "method": "POST",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/lectures",
+    "action_url": "adminlecture.php",
+    "method": "POST",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/lectures",
+    "action_url": "adminlecture.php",
+    "method": "POST",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/lectures",
+    "action_url": "adminlecture.php",
+    "method": "POST",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/programs/programs.php",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/submit/article",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/bugManagement/index.php",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/submit/lecture",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/programs/insert.php",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/irc/stats.php",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/irc/stats.php",
+    "action_url": "/pages/irc/stats.php?nickname=&start=0",
+    "method": "POST",
+    "input_names": [
+      "mode",
+      "order",
+      "submit"
+    ],
+    "input_details": [
+      {
+        "name": "mode",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "order",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "submit",
+        "type": "submit",
+        "value": "Sort",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/irc/stats.php",
+    "action_url": "/pages/irc/stats.php?mode=words&order=DESC",
+    "method": "POST",
+    "input_names": [
+      "nickname",
+      "Submit"
+    ],
+    "input_details": [
+      {
+        "name": "nickname",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "Submit",
+        "type": "submit",
+        "value": "Search",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/irc/stats.php",
+    "action_url": "/pages/irc/stats.php?mode=words&order=DESC",
+    "method": "POST",
+    "input_names": [
+      "nickname",
+      "Submit"
+    ],
+    "input_details": [
+      {
+        "name": "nickname",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "Submit",
+        "type": "submit",
+        "value": "Search",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/irc/stats.php",
+    "action_url": "/pages/irc/stats.php?nickname=&start=0",
+    "method": "POST",
+    "input_names": [
+      "mode",
+      "order",
+      "submit"
+    ],
+    "input_details": [
+      {
+        "name": "mode",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "order",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "submit",
+        "type": "submit",
+        "value": "Sort",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/irc/reference.php",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/search",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/search",
+    "action_url": "",
+    "method": "POST",
+    "input_names": [
+      "username"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": "username"
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/online",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/online",
+    "action_url": "/user/online/",
+    "method": "POST",
+    "input_names": [
+      "intCurrentPage",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "intCurrentPage",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Show Page",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/online",
+    "action_url": "/user/online/",
+    "method": "POST",
+    "input_names": [
+      "intCurrentPage",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "intCurrentPage",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Show Page",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/rankings",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/info/about",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/info/billofrights",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/info/staff",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/info/underthehood",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/ipv6",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/hof",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/hof",
+    "action_url": "/hof",
+    "method": "POST",
+    "input_names": [
+      "intCurrentPage",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "intCurrentPage",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Show Page",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/hof",
+    "action_url": "/hof",
+    "method": "POST",
+    "input_names": [
+      "intCurrentPage",
+      "btnSubmit"
+    ],
+    "input_details": [
+      {
+        "name": "intCurrentPage",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btnSubmit",
+        "type": "submit",
+        "value": "Show Page",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/pages/info/linktous.php",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/discord",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Kage",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Kage",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/728/2/30",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/728/2/30",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/728/3/30",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/728/3/30",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/k3yb",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/k3yb",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98165",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/md sifat",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/md sifat",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98248",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Night-Mist",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Night-Mist",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98273",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Basm SH",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Basm SH",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98286",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/jack3134",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/jack3134",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98293",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/simmi",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/simmi",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98480",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/lily2808",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/lily2808",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98540",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/j44r4",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/j44r4",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98555",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/kanejoyce",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/kanejoyce",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98576",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Mikelokweq1",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Mikelokweq1",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98597",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/assignment_help",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/assignment_help",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98603",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98604",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/kritishah",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/kritishah",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98696",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/2890967814",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/2890967814",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98707",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/vanguardcp",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/vanguardcp",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98714",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/kaneloyed",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/kaneloyed",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98722",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/joelgriffin",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/joelgriffin",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98771",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Myassignment",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Myassignment",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98842",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/dinodeny",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/dinodeny",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98896",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Expressminicabs",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Expressminicabs",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98959",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Master12",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Master12",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99024",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99033",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/pgslot-thai",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/pgslot-thai",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99035",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/anna247",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/anna247",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99159",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/canon01",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/canon01",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99179",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/MyCaseStudyHelp",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/MyCaseStudyHelp",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99180",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/abcassignmenthelp01",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/abcassignmenthelp01",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99182",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/zoomslot88",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/zoomslot88",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99213",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/cdraustralia123",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/cdraustralia123",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99230",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Sk creations",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Sk creations",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/99243",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/728",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/728",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Amelia",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Amelia",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725/2/30",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725/2/30",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725/3/30",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725/3/30",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725/4/30",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725/4/30",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/alex030508030508030508",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/alex030508030508030508",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97465",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/THE K2",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/THE K2",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97609",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Johntobert123",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Johntobert123",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97641",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/edoepoe1",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/edoepoe1",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97655",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/andihhamdani",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/andihhamdani",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97661",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Krish388",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Krish388",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97670",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Zetex23",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Zetex23",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97676",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Security00",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Security00",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97677",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/FGCID_184865",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/FGCID_184865",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97678",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/mxxx some",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/mxxx some",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97705",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/ALPHA SCOUT",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/ALPHA SCOUT",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97729",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Automatique78330",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Automatique78330",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97732",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Rajuchoudhury241",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Rajuchoudhury241",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97737",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/aaGS_1128",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/aaGS_1128",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97758",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/ich_habe_name",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/ich_habe_name",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97763",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/slmwld461 saud",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/slmwld461 saud",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97783",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/luvesito00",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/luvesito00",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97863",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Taha Ovic",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Taha Ovic",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97864",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/graphic_beaver",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/graphic_beaver",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97867",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/black faceusa",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/black faceusa",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97902",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/E i s s a",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/E i s s a",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97923",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Haydar drew",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Haydar drew",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97943",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/AMCHICHE 1979",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/AMCHICHE 1979",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97972",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97980",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Blods7ygx",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Blods7ygx",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98121",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Hackerspands 123",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Hackerspands 123",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98176",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/MOMO_BEN",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/MOMO_BEN",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98289",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/CZ96K47M",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/CZ96K47M",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98359",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98360",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Muh_faisal23",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Muh_faisal23",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98362",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/725",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/724/2/30",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/724/2/30",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Iduhemmanuel_57",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Iduhemmanuel_57",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97258",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Gazaking500",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Gazaking500",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97278",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Lpopp",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Lpopp",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97422",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Roysingh12",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Roysingh12",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97442",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Sofasaif",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Sofasaif",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97760",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Alzer12",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Alzer12",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97796",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/sisyang",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/sisyang",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/97850",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Gtuto33",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Gtuto33",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98313",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/BoyPloethe",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/BoyPloethe",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98369",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Hacker_505",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Hacker_505",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98524",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/brahimigang",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/brahimigang",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98602",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Parker6",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/Parker6",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/com/report/98804",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/jameszner27",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/user/view/jameszner27",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/724",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "https://www.hackthissite.org/news/view/724",
+    "action_url": "/pages/comments/com_delete.php",
+    "method": "GET",
+    "input_names": [],
+    "input_details": []
+  },
+  {
+    "source_url": "https://www.hackthissite.org",
+    "action_url": "/user/login",
+    "method": "POST",
+    "input_names": [
+      "username",
+      "password",
+      "btn_submit"
+    ],
+    "input_details": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "btn_submit",
+        "type": "submit",
+        "value": "Login",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  }
+]

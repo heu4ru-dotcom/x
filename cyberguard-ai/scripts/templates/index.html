@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard-AI — Command Center</title>
+    <meta name="description" content="AI-Powered Autonomous Penetration Testing Command Center">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="scan-lines"></div>
+
+    <!-- ─── Header ─────────────────────────────────────────────── -->
+    <nav class="glass-header">
+        <div class="logo">
+            <span class="logo-icon">◆</span>
+            <span class="glitch" data-text="CYBERGUARD-AI">CYBERGUARD-AI</span>
+            <span class="version-badge">v1.2</span>
+        </div>
+        
+        <!-- Health Panel -->
+        <div class="health-panel">
+            <div class="health-badge" id="health-docker" data-status="checking">
+                <span class="badge-icon">🐳</span> Docker
+            </div>
+            <div class="health-badge" id="health-ollama" data-status="checking">
+                <span class="badge-icon">🧠</span> Ollama
+            </div>
+            <div class="health-badge" id="health-db" data-status="checking">
+                <span class="badge-icon">🗄️</span> DB
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <!-- Mode Switch -->
+            <label class="mode-switch">
+                <input type="checkbox" id="mode-toggle" onchange="toggleMode()">
+                <span class="slider round"></span>
+                <span class="mode-label" id="mode-label">OPERATOR</span>
+            </label>
+            <div class="ws-indicator" id="ws-indicator" title="WebSocket Status">
+                <span class="ws-dot"></span>
+                <span class="ws-label">OFFLINE</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- ─── Stats Bar ──────────────────────────────────────── -->
+        <section class="stats-bar" id="stats-bar">
+            <div class="stat-card glass-panel">
+                <div class="stat-value" id="stat-total">—</div>
+                <div class="stat-label">Total Scans</div>
+            </div>
+            <div class="stat-card glass-panel">
+                <div class="stat-value stat-success" id="stat-completed">—</div>
+                <div class="stat-label">Completed</div>
+            </div>
+            <div class="stat-card glass-panel">
+                <div class="stat-value stat-danger" id="stat-findings">—</div>
+                <div class="stat-label">Findings</div>
+            </div>
+        </section>
+
+        <!-- ─── Dashboard Section ──────────────────────────────── -->
+        <section id="section-dashboard">
+
+            <!-- Hero -->
+            <div class="hero glass-panel">
+                <h1>Autonomous Offensive Security</h1>
+                <p>Deploy a 5-agent AI pipeline for deep penetration testing</p>
+                
+                <div id="preflight-error" class="error-banner hidden">
+                    <h3>⚠️ Pre-Flight Check Failed</h3>
+                    <p id="preflight-msg">Docker is required. Please start Docker Desktop.</p>
+                    <button onclick="checkHealth()" class="btn-secondary">RETRY HEALTHCHECK</button>
+                </div>
+
+                <div class="scan-input-group">
+                    <input type="text" id="target" placeholder="Enter target (e.g., scanme.nmap.org)"
+                        class="glass-input" autocomplete="off">
+                    <select id="model" class="glass-input">
+                        <option value="qwen2.5:7b">Qwen2.5 7B (Recommended)</option>
+                        <option value="gemma3:27b">Gemma3 27B (Deep)</option>
+                        <option value="llama3.2:3b">Llama3.2 3B (Fast)</option>
+                    </select>
+                    <button onclick="startScan()" class="btn-primary" id="btn-scan">
+                        <span class="btn-icon">▶</span> INITIATE SCAN
+                    </button>
+                    <button onclick="refreshIntel()" class="btn-secondary" title="Fetch latest CVEs">
+                        <span class="btn-icon">↻</span> SYNC INTEL
+                    </button>
+                </div>
+            </div>
+
+            <!-- ─── Phase Timeline ─────────────────────────────── -->
+            <div class="pipeline-section glass-panel">
+                <h2 class="section-title">Mission Phases</h2>
+                <div class="timeline" id="mission-timeline">
+                    <div class="timeline-step" data-step="phase1">
+                        <div class="step-icon">1</div>
+                        <div class="step-label">Evidence Scan</div>
+                        <div class="step-status">PENDING</div>
+                    </div>
+                    <div class="timeline-connector"></div>
+                    <div class="timeline-step" data-step="contract">
+                        <div class="step-icon">🔒</div>
+                        <div class="step-label">Contract Gate</div>
+                        <div class="step-status">PENDING</div>
+                    </div>
+                    <div class="timeline-connector"></div>
+                    <div class="timeline-step" data-step="phase2">
+                        <div class="step-icon">2</div>
+                        <div class="step-label">Validator</div>
+                        <div class="step-status">PENDING</div>
+                    </div>
+                    <div class="timeline-connector"></div>
+                    <div class="timeline-step" data-step="report">
+                        <div class="step-icon">📄</div>
+                        <div class="step-label">Final Report</div>
+                        <div class="step-status">PENDING</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ─── Research Mode: Contract Box ────────────────── -->
+            <div id="research-panel" class="research-panel glass-panel hidden">
+                <h2 class="section-title">Research Mode: Contract Integrity</h2>
+                <div class="contract-box">
+                    <div class="contract-header">
+                        <span>CONTRACT_VERSION: <span id="res-version" class="code-val">...</span></span>
+                        <span>STATUS: <span id="res-status" class="code-val">...</span></span>
+                    </div>
+                    <div class="contract-hash">
+                        <span>SHA256: </span><span id="res-hash" class="hash-val">...</span>
+                        <span id="hash-verified" class="badge-verified hidden">VERIFIED</span>
+                    </div>
+                    <pre id="json-viewer" class="json-code">Waiting for signed contract...</pre>
+                </div>
+            </div>
+
+            <!-- ─── Dashboard Grid ─────────────────────────────── -->
+            <div class="dashboard-grid">
+                <!-- Console Panel -->
+                <section class="status-panel glass-panel">
+                    <h2 class="section-title">Live Console</h2>
+                    <div class="active-agent-bar" id="active-agent-bar">
+                        <span class="agent-indicator"></span>
+                        <span id="active-agent-name">Idle — waiting for mission</span>
+                    </div>
+                    <div id="scan-logs" class="console-box">
+                        <p class="console-line sys">System ready. Awaiting target acquisition...</p>
+                    </div>
+                </section>
+
+                <!-- Results Panel -->
+                <section class="results-panel glass-panel">
+                    <h2 class="section-title">Analysis Results</h2>
+                    <div id="scan-results" class="results-content">
+                        <div class="placeholder-text">
+                            <div class="placeholder-icon">⬡</div>
+                            <p>Reports will render here after the agent pipeline completes analysis.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- ─── History Section ────────────────────────────────── -->
+        <section id="section-history" class="hidden">
+            <div class="glass-panel">
+                <h2 class="section-title">Mission History</h2>
+                <div id="history-list" class="history-grid"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

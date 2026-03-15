@@ -1,0 +1,82 @@
+[
+  {
+    "name": "username",
+    "source_url": "http://testhtml5.vulnweb.com",
+    "endpoint": "/login",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": true,
+    "sample_value": "admin",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  },
+  {
+    "name": "password",
+    "source_url": "http://testhtml5.vulnweb.com",
+    "endpoint": "/login",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": true,
+    "sample_value": "",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  },
+  {
+    "name": "offset",
+    "source_url": "/ajax/popular?offset=",
+    "endpoint": "/ajax/popular",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "static_js",
+    "confidence": "high",
+    "high_priority": false,
+    "sample_value": "",
+    "sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  },
+  {
+    "name": "offset",
+    "source_url": "/ajax/latest?offset=",
+    "endpoint": "/ajax/latest",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "static_js",
+    "confidence": "high",
+    "high_priority": false,
+    "sample_value": "",
+    "sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  },
+  {
+    "name": "id",
+    "source_url": "/ajax/like?id=",
+    "endpoint": "/ajax/like",
+    "method": "GET",
+    "location": "query",
+    "discovery_source": "static_js",
+    "confidence": "high",
+    "high_priority": true,
+    "sample_value": "",
+    "sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2
+  }
+]

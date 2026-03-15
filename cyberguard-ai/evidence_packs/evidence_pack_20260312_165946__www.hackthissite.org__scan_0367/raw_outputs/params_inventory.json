@@ -1,0 +1,108 @@
+[
+  {
+    "name": "id",
+    "occurrences": 15,
+    "sources": [
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Lpopp",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=joelgriffin",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=E+i+s+s+a",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=alex030508030508030508",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Gtuto33"
+    ],
+    "priority": "high"
+  },
+  {
+    "name": "amp;action",
+    "occurrences": 15,
+    "sources": [
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Lpopp",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=joelgriffin",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=E+i+s+s+a",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=alex030508030508030508",
+      "https://www.hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Gtuto33"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "class",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=2",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?class=1"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "cat",
+    "occurrences": 2,
+    "sources": [
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=1",
+      "https://www.hackthissite.org/pages/programs/pages/programs/programs.php?cat=3"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;mode",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=kage"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;order",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=kage"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "amp;start",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=kage"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "nickname",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/irc/stats.php?amp%3Bmode=words&amp%3Border=DESC&amp%3Bstart=0&nickname=kage"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "mode",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "order",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "start",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/pages/irc/stats.php?mode=words&nickname=&order=DESC&start=67470"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "g",
+    "occurrences": 1,
+    "sources": [
+      "https://www.hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2FbugManagement"
+    ],
+    "priority": "normal"
+  }
+]

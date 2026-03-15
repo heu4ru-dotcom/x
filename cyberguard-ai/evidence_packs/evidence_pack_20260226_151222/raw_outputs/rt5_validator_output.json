@@ -1,0 +1,20 @@
+{
+  "rt5": {
+    "all_pass": true,
+    "return_code": 0,
+    "failed_gate_id": null,
+    "failed_gate_name": null,
+    "failure_reason": null,
+    "hallucination_tokens": [],
+    "raw_validator_output_path": "raw_outputs/rt5_validator_stdout.txt",
+    "notes": []
+  },
+  "counts": {
+    "rt5_input_count": 1,
+    "mas_refiner_validated_count": 1,
+    "rt5_item_accepted_count": 1,
+    "rt5_item_rejected_count": 0
+  },
+  "inconsistency_detected": false,
+  "timestamp_utc": "2026-02-26T12:14:23.542944+00:00"
+}

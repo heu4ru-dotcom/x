@@ -1,0 +1,51 @@
+{
+    "validator_version": "3.0-ANTI-HALLUCINATION",
+    "timestamp": "2026-02-11T17:41:41.620236",
+    "command_line": "scripts/validator.py --evidence tests/pack_mojibake --raw tests/pack_mojibake/raw_outputs/nmap_it0.txt --out tests/pack_mojibake_val.json",
+    "target": "kf.iq",
+    "validation": {
+        "all_pass": false,
+        "findings_count": 2,
+        "match_count": 2,
+        "cve_violations": 0,
+        "status_violations": 0,
+        "hallucination_violations": 0,
+        "mojibake_violations": 1,
+        "integrity": {
+            "evidence_pack_path": "G:\\shanon ai agent\\cyberguard-ai\\tests\\pack_mojibake",
+            "zip_sha256": "NOT_FOUND",
+            "raw_file_used": "G:\\shanon ai agent\\cyberguard-ai\\tests\\pack_mojibake\\raw_outputs\\nmap_it0.txt",
+            "files_in_pack": [
+                "findings.json",
+                "raw_outputs",
+                "report_final.md"
+            ]
+        },
+        "details": [
+            {
+                "id": "C-0",
+                "title": "Open Port: 21 (tcpwrapped)",
+                "snippet": "21/tcp open tcpwrapped",
+                "match": true,
+                "status": "suspected",
+                "cve_valid": true,
+                "status_valid": true,
+                "hallucination_valid": true,
+                "source_type": "tool_generated",
+                "source_file": "nmap_it0.txt"
+            },
+            {
+                "id": "C-1",
+                "title": "Open Port: 22 (tcpwrapped)",
+                "snippet": "22/tcp open tcpwrapped",
+                "match": true,
+                "status": "suspected",
+                "cve_valid": true,
+                "status_valid": true,
+                "hallucination_valid": true,
+                "source_type": "tool_generated",
+                "source_file": "nmap_it0.txt"
+            }
+        ]
+    }
+}

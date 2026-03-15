@@ -1,0 +1,1 @@
+{"action": "validate_findings", "iteration": 0, "meta": {}, "pack_id": "pack", "reason": "Validated 0/1 findings", "refs": {"finding_ids": [], "rejected_integrity_ids": ["f1"], "rejected_soft_ids": []}, "stage": "critic", "status": "OK", "ts": "2026-02-24T16:43:43.288461Z"}

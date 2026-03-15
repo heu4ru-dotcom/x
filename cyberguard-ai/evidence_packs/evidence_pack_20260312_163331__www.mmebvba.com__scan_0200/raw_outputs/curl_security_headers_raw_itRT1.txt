@@ -1,0 +1,6 @@
+HTTP/1.1 403 Forbidden
+[1mDate[0m: Thu, 12 Mar 2026 13:33:39 GMT
+[1mServer[0m: Apache
+[1mContent-Type[0m: text/html; charset=iso-8859-1
+
+

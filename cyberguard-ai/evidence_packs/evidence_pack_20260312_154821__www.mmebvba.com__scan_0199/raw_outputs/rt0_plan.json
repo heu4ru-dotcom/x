@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-03-12T12:48:29.420008+00:00",
+  "target": "https://www.mmebvba.com/",
+  "selected_targets": [],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 12
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

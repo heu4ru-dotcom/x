@@ -1,0 +1,45 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-02T12:51:12.080367",
+    "target": "http://testhtml5.vulnweb.com",
+    "input_summary": {
+        "count": 7,
+        "sources": [
+            "security_headers_analyzer",
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=89c597c20906c540a324e6c0b9913453705937156321af2cc20a2b065155af4f",
+            "raw_outputs/rt1_security_headers.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": true,
+        "validated_ok": 7,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 2
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": [
+            {
+                "id": "C-0",
+                "title": "Open Port: 80",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-6",
+                "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            }
+        ]
+    }
+}

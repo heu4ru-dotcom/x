@@ -1,0 +1,21 @@
+{
+  "server": "cloudflare",
+  "x_powered_by": "",
+  "content_type": "text/html",
+  "technologies": [],
+  "status": 200,
+  "headers_snapshot": {
+    "Date": "Thu, 12 Mar 2026 13:57:49 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "last-modified": "Wed, 11 Mar 2026 19:08:51 GMT",
+    "allow": "GET, HEAD",
+    "Age": "12037",
+    "cf-cache-status": "HIT",
+    "Vary": "Accept-Encoding",
+    "Server": "cloudflare",
+    "CF-RAY": "9db34f6719efe321-IST"
+  }
+}

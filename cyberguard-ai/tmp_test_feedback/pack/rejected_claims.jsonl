@@ -1,0 +1,1 @@
+{"id": "f1", "title": "Vulnerable Version", "evidence_snippet": "VERSION 2.0", "tool": "test", "status": "suspected", "rejection_reason": "EVIDENCE_VERIFY_FAILED: VERBATIM_MISMATCH", "rejection_class": "INTEGRITY"}

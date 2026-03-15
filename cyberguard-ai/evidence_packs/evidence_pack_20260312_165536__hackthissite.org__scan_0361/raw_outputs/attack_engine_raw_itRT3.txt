@@ -1,0 +1,13 @@
+[ATTACK_ENGINE_EVIDENCE]
+endpoint: /pages/messages/msys/send.php
+method: GET
+parameter: amp;action
+probe_type: xss
+baseline_summary: status=200 len=14791 reflected=no
+mutant_summary: status=200 len=14806 reflected=yes
+response_diff_summary: status_same=200; length_delta=15; reflection_changed no->yes
+exit_code: 0
+success: true
+verdict_candidate: CONFIRMED
+reason: Active XSS tag execution/reflection confirmed.
+[END_ATTACK_ENGINE_EVIDENCE]

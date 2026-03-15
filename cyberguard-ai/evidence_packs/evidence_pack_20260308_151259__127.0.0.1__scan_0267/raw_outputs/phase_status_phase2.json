@@ -1,0 +1,10 @@
+{
+  "phase": 2,
+  "ran": true,
+  "reason": "COMPLETED",
+  "req_count": 0,
+  "elapsed_sec": 2.05,
+  "urls_added": 0,
+  "js_files_analyzed": 0,
+  "endpoints_found": 0
+}

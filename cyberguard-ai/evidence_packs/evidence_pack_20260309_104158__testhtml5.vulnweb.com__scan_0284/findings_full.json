@@ -1,0 +1,259 @@
+{
+    "claims": [
+        {
+            "title": "Open Port: 80",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "80/tcp  open     http",
+            "evidence_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=7f0380cf343a29b1b7225408175d12974775016cd1fed0e2b107b8b5ff18bdf6",
+            "tool": "nmap",
+            "status": "confirmed",
+            "file_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=7f0380cf343a29b1b7225408175d12974775016cd1fed0e2b107b8b5ff18bdf6",
+            "evidence_source_type": "tool_generated",
+            "reproduction_steps": "Run nmap scan: nmap -p 80 <target>",
+            "raw_refs": [
+                {
+                    "file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=7f0380cf343a29b1b7225408175d12974775016cd1fed0e2b107b8b5ff18bdf6",
+                    "locator": {
+                        "line_start": 12,
+                        "line_end": 12
+                    }
+                }
+            ],
+            "source": "nmap",
+            "evidence_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=7f0380cf343a29b1b7225408175d12974775016cd1fed0e2b107b8b5ff18bdf6",
+            "raw_ref": {
+                "file": "rt1_nmap_safe.txt",
+                "locator": {
+                    "line_start": 6,
+                    "line_end": 6
+                }
+            },
+            "verbatim_quote": "80/tcp  open     http",
+            "source_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=7f0380cf343a29b1b7225408175d12974775016cd1fed0e2b107b8b5ff18bdf6",
+            "verification_status": "100% Verbatim Match",
+            "id": "FND-4922",
+            "evidence_quotes": [
+                "80/tcp  open     http"
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 8
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents XSS and data injection attacks by restricting resource origins.",
+            "id": "FND-6264",
+            "evidence_quotes": [
+                "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 8
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 8
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Enforces HTTPS connections and prevents SSL-stripping attacks.",
+            "id": "FND-8335",
+            "evidence_quotes": [
+                "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 8
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing X-Frame-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 8
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents clickjacking by controlling whether the page can be embedded in frames.",
+            "id": "FND-6234",
+            "evidence_quotes": [
+                "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 8
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 8
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents MIME-type sniffing attacks. Should be set to 'nosniff'.",
+            "id": "FND-3620",
+            "evidence_quotes": [
+                "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 8
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 8
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Controls which browser features the page can use (camera, microphone, geolocation, etc.).",
+            "id": "FND-2532",
+            "evidence_quotes": [
+                "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Mon, 09 Mar 2026 07:43:46 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nAccess-Control-Allow-Origin: *\nAge: 0\nConnection: keep-alive"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 1,
+                        "line_end": 8
+                    }
+                }
+            ],
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        },
+        {
+            "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "Access-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "confirmed",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 6,
+                    "line_end": 6
+                }
+            },
+            "verbatim_quote": "Access-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Restrict CORS to specific trusted origins instead of allowing all origins with '*'.",
+            "id": "FND-9971",
+            "evidence_quotes": [
+                "Access-Control-Allow-Origin: *"
+            ],
+            "raw_refs": [
+                {
+                    "file": "raw_outputs/rt1_security_headers.txt",
+                    "locator": {
+                        "line_start": 6,
+                        "line_end": 6
+                    }
+                }
+            ],
+            "downgrade_reason": "C8_AUTO_DOWNGRADE: MISSING_REPRODUCTION_STEPS (was CONFIRMED)",
+            "remediation": "Follow standard hardening best practices. Disable unused services and keep systems updated."
+        }
+    ]
+}

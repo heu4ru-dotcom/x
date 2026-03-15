@@ -1,0 +1,68 @@
+[
+  {
+    "name": "/gi,(i,s,o,l)",
+    "param": "/gi,(i,s,o,l)",
+    "param_type": "query",
+    "sample_value": ">{const c=parseInt(l);return e",
+    "value": ">{const c=parseInt(l);return e",
+    "endpoint_path": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "base_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "method": "GET",
+    "source": "static_js",
+    "discovered_on": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?",
+    "evidence_refs": [
+      "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?"
+    ],
+    "injectable": false,
+    "is_form": false,
+    "confidence_score": 0,
+    "confidence": "low",
+    "reasons": [],
+    "full_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)"
+  },
+  {
+    "name": "c>",
+    "param": "c>",
+    "param_type": "query",
+    "sample_value": "85||!e",
+    "value": "85||!e",
+    "endpoint_path": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "base_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "method": "GET",
+    "source": "static_js",
+    "discovered_on": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?",
+    "evidence_refs": [
+      "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?"
+    ],
+    "injectable": false,
+    "is_form": false,
+    "confidence_score": 0,
+    "confidence": "low",
+    "reasons": [],
+    "full_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)"
+  },
+  {
+    "name": "c<",
+    "param": "c<",
+    "param_type": "query",
+    "sample_value": "15?",
+    "value": "15?",
+    "endpoint_path": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "base_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+    "method": "GET",
+    "source": "static_js",
+    "discovered_on": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?",
+    "evidence_refs": [
+      "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\);?/gi,(i,s,o,l)=>{const c=parseInt(l);return e&&c>=85||!e&&c<=15?"
+    ],
+    "injectable": false,
+    "is_form": false,
+    "confidence_score": 0,
+    "confidence": "low",
+    "reasons": [],
+    "full_url": "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)"
+  }
+]

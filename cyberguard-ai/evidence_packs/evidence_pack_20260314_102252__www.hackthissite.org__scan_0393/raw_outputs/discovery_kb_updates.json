@@ -1,0 +1,12 @@
+[
+  {
+    "type": "host_fingerprint",
+    "metadata": {
+      "host": "www.hackthissite.org",
+      "type": "fingerprint",
+      "item_type": "host_fingerprint",
+      "timestamp": "2026-03-14T07:23:37.014617+00:00"
+    },
+    "reason": "Stored host_fingerprint for future discovery reference"
+  }
+]

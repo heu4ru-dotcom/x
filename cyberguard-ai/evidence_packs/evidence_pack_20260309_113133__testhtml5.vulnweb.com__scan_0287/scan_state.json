@@ -1,0 +1,52 @@
+{
+    "pack_id": "evidence_pack_20260309_113133__testhtml5.vulnweb.com__scan_0287",
+    "scan_id": "0287",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT3",
+    "rt_label": "Weakness Validation",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-09T08:32:10.699468+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-09T08:52:00.362643+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-09T08:52:00.370249+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-09T08:54:03.964767+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-09T08:54:03.974306+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-09T08:57:00.778229+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-09T08:57:20.164907+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 70,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-09T09:00:33.099953+00:00",
+    "error": "'task_id'",
+    "termination_reason": null
+}

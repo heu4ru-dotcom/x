@@ -1,0 +1,64 @@
+{
+  "pages_crawled": 2,
+  "urls_total": 13,
+  "unique_paths": 13,
+  "params_total": 0,
+  "forms_total": 1,
+  "js_files_total": 5,
+  "xhr_endpoints_total": 0,
+  "soft404_hits": 0,
+  "sourcemaps_found": 0,
+  "js_secrets_suspects": 0,
+  "spa_markers": [],
+  "profile": "standard",
+  "phases_completed": [
+    "phase0",
+    "phase1",
+    "phase2",
+    "phase3",
+    "phase4",
+    "phase5"
+  ],
+  "phase_metrics": {
+    "phase0": {
+      "requests": 3,
+      "urls_added": 0,
+      "elapsed_sec": 2.82
+    },
+    "phase1": {
+      "requests": 0,
+      "urls_added": 10,
+      "elapsed_sec": 4.04
+    },
+    "phase2": {
+      "requests": 6,
+      "urls_added": 3,
+      "js_files_analyzed": 5,
+      "endpoints_found": 3,
+      "elapsed_sec": 2.48
+    },
+    "phase3": {
+      "skipped": true,
+      "reason": "no_spa_no_flag"
+    },
+    "phase4": {
+      "skipped": true
+    },
+    "phase5": {
+      "unique_forms": 1,
+      "unique_params": 0,
+      "high_priority_params": 0,
+      "elapsed_sec": 0.0
+    }
+  },
+  "stop_reason": "COMPLETED",
+  "phase_stop_reasons": {
+    "phase0": "COMPLETED",
+    "phase1": "COMPLETED",
+    "phase2": "COMPLETED",
+    "phase3": "SKIPPED",
+    "phase4": "SKIPPED",
+    "phase5": "COMPLETED"
+  },
+  "elapsed_seconds": 9.34
+}

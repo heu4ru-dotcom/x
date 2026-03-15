@@ -1,0 +1,32 @@
+{
+    "finalized_findings_count": 5,
+    "reportable_findings_count": 0,
+    "report_markdown_count": 6,
+    "findings_titles": [],
+    "report_titles": [
+        "HTTP Methods Not Allowed",
+        "Missing Security Headers",
+        "Insecure PHP Version",
+        "SQL Injection Vulnerabilities",
+        "Cross-Site Scripting (XSS) Vulnerabilities",
+        "Cross-Site Request Forgery (CSRF) Vulnerabilities"
+    ],
+    "missing_titles": [],
+    "extra_titles": [
+        "HTTP Methods Not Allowed",
+        "Missing Security Headers",
+        "Insecure PHP Version",
+        "SQL Injection Vulnerabilities",
+        "Cross-Site Scripting (XSS) Vulnerabilities",
+        "Cross-Site Request Forgery (CSRF) Vulnerabilities"
+    ],
+    "findings_severity_distribution": {},
+    "report_severity_distribution": {
+        "low": 1,
+        "medium": 1,
+        "high": 3,
+        "critical": 1
+    },
+    "match_status": false,
+    "generation_timestamp": "2026-03-08T10:39:58.752708+00:00"
+}

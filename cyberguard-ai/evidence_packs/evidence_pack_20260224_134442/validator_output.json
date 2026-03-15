@@ -1,0 +1,137 @@
+{
+    "validator_version": "4.2-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-24T14:05:52.772572",
+    "target": "http://testphp.vulnweb.com",
+    "validation_summary": {
+        "all_pass": false,
+        "hallucination_violations_count": 30,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "LIKELY",
+                "reason": "Token 'LIKELY' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "SUCCESS",
+                "reason": "Token 'SUCCESS' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "PATTERN",
+                "reason": "Token 'PATTERN' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": []
+    }
+}

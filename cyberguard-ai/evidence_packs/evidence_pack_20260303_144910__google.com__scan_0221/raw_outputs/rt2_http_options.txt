@@ -1,0 +1,8 @@
+HTTP/2 405 
+[1mcontent-type[0m: text/html; charset=UTF-8
+[1mreferrer-policy[0m: no-referrer
+[1mcontent-length[0m: 1592
+[1mdate[0m: Tue, 03 Mar 2026 11:52:39 GMT
+[1malt-svc[0m: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+

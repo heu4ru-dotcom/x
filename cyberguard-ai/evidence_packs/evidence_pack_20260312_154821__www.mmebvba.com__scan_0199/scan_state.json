@@ -1,0 +1,78 @@
+{
+    "pack_id": "evidence_pack_20260312_154821__www.mmebvba.com__scan_0199",
+    "scan_id": "0199",
+    "scan_notes": "",
+    "target": "https://www.mmebvba.com/",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-12T12:48:24.731811+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-12T12:48:29.418995+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-12T12:48:29.422521+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-12T12:48:35.269895+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-12T12:48:35.273414+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-12T12:48:38.655513+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-12T12:48:38.659490+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-12T12:48:38.668758+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "START",
+            "ts": "2026-03-12T12:48:38.679736+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "DONE",
+            "ts": "2026-03-12T12:48:38.686344+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-03-12T12:48:39.685969+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "FAILED",
+            "reason": "Validator Rejected: GLOBAL_TOKEN_GATE",
+            "ts": "2026-03-12T12:48:39.759617+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 95,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-12T12:48:39.771806+00:00",
+    "error": "Validator Rejected: GLOBAL_TOKEN_GATE",
+    "termination_reason": null
+}

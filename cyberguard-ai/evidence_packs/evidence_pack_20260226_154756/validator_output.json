@@ -1,0 +1,101 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-26T15:51:36.243425",
+    "target": "http://testhtml5.vulnweb.com",
+    "input_summary": {
+        "count": 7,
+        "sources": [
+            "nmap",
+            "security_headers_analyzer"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f19c6c9464b2adb2528fe394e637c929ef770367fb78b356134d76e578402a87",
+            "raw_outputs/rt1_security_headers.txt tool=security_headers_analyzer"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 2,
+        "validated_fail": 5,
+        "integrity_fail_ratio": 0.7142857142857143,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 5,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 7
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [
+            {
+                "id": "C-1",
+                "snippet": "Headers present: server, date, content-type, content-length, connection, access-control-allow-origin | Missing: Content-Security-Policy",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-2",
+                "snippet": "Headers present: server, date, content-type, content-length, connection, access-control-allow-origin | Missing: Strict-Transport-Security",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-3",
+                "snippet": "Headers present: server, date, content-type, content-length, connection, access-control-allow-origin | Missing: X-Frame-Options",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-4",
+                "snippet": "Headers present: server, date, content-type, content-length, connection, access-control-allow-origin | Missing: X-Content-Type-Options",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-5",
+                "snippet": "Headers present: server, date, content-type, content-length, connection, access-control-allow-origin | Missing: Permissions-Policy",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            }
+        ],
+        "mojibake": [],
+        "c9_evidence_gate": [
+            {
+                "id": "C-0",
+                "title": "Open Port: 80",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-1",
+                "title": "Missing Content-Security-Policy (CSP) Header",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-2",
+                "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-3",
+                "title": "Missing X-Frame-Options Header",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-4",
+                "title": "Missing X-Content-Type-Options Header",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-5",
+                "title": "Missing Permissions-Policy Header",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-6",
+                "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            }
+        ]
+    }
+}

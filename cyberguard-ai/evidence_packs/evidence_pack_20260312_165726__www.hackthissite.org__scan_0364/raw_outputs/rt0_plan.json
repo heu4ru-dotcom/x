@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-12T13:59:53.488979+00:00",
+  "target": "https://www.hackthissite.org/",
+  "selected_targets": [
+    "/com/report/100642",
+    "/com/report/101434",
+    "/com/report/98748",
+    "/com/report/100649",
+    "/pages/programs/pages/programs/programs.php",
+    "/news/view/691",
+    "/user/view/missions/forensic/1",
+    "/pages/irc/stats.php",
+    "/pages/irc/stats.php",
+    "/pages/irc/stats.php",
+    "/pages/irc/stats.php",
+    "/com/report/102559",
+    "/com/report/97442",
+    "/com/report/100753",
+    "/user/view/missions/javascript/3",
+    "/news/view/725/2/ebooks",
+    "/news/view/725/2/ebooks",
+    "/com/report/101943",
+    "/user/view/missions/extbasic/4",
+    "/com/report/100733"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 211
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

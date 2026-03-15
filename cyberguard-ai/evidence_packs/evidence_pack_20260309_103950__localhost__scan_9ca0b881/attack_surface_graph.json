@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {
+      "node_type": "host",
+      "node_id": "7074391ddbd6e1a1",
+      "label": "localhost",
+      "properties": {},
+      "source_phase": "RT0",
+      "source_tool": "scan_engine",
+      "discovered_at": "2026-03-09T07:39:54.820249+00:00",
+      "hostname": "localhost",
+      "ip": "localhost",
+      "os_guess": ""
+    }
+  ],
+  "edges": [],
+  "stats": {
+    "node_count": 1,
+    "edge_count": 0
+  }
+}

@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+
+{% block title %}📑 التقارير — CyberGuard-AI{% endblock %}
+
+{% block head %}
+<style>
+    .reports-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .reports-header h1 {
+        margin: 0;
+    }
+
+    .search-box {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    .search-box input {
+        min-width: 220px;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--text);
+    }
+
+    .search-box button {
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        border: none;
+        background: var(--accent);
+        color: #fff;
+        cursor: pointer;
+    }
+
+    .empty-reports {
+        text-align: center;
+        padding: 3rem 1rem;
+    }
+
+    .empty-reports p {
+        font-size: 1.1rem;
+        color: var(--text-muted);
+    }
+
+    .search-result-info {
+        margin-bottom: 1rem;
+        padding: 0.6rem 1rem;
+        background: var(--surface);
+        border-radius: 8px;
+        font-size: 0.9rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="reports-header">
+    <div>
+        <h1>📑 التقارير</h1>
+        <p class="text-muted">جميع تقارير الفحص الأمني المحفوظة</p>
+    </div>
+    <form class="search-box" action="/reports/search/" method="get">
+        <input type="text" name="q" placeholder="🔍 بحث في التقارير..." value="{{ query|default('') }}">
+        <button type="submit">بحث</button>
+    </form>
+</div>
+
+{% if query is defined and query %}
+<div class="search-result-info">
+    🔍 نتائج البحث عن: <strong>{{ query }}</strong> — {{ reports|length }} نتيجة
+    &nbsp; <a href="/reports/">عرض الكل</a>
+</div>
+{% endif %}
+
+{% if reports %}
+<div class="reports-grid">
+    {% for r in reports %}
+    <div class="report-card glass-card">
+        <div class="rc-header">
+            <div class="rc-target">🎯 {{ r.target }}</div>
+            <div class="rc-pack">📦 {{ r.pack_name }}</div>
+        </div>
+        <div class="rc-meta">
+            <div class="rc-date">📅 {{ r.created }}</div>
+            <div class="rc-actions">
+                <a href="{{ r.url }}" class="btn-view" title="عرض التقرير">📄</a>
+                <a href="{{ r.pdf_url }}" class="btn-pdf" title="تحميل PDF"
+                    download="report_{{ r.pack_name | replace('.', '_') }}.pdf">⬇️</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="glass-card empty-reports">
+    {% if query is defined and query %}
+    <p>لا توجد نتائج مطابقة لـ "{{ query }}".</p>
+    {% else %}
+    <p>لا توجد تقارير محفوظة بعد.</p>
+    <p class="text-muted">ابدأ فحصاً جديداً من لوحة التحكم لإنشاء تقرير.</p>
+    {% endif %}
+</div>
+{% endif %}
+{% endblock %}

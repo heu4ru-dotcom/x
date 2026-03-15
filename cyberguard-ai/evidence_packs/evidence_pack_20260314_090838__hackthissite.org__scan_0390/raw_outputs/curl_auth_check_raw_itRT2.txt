@@ -1,0 +1,16 @@
+HTTP/2 301 
+[1mdate[0m: Sat, 14 Mar 2026 06:16:56 GMT
+[1mlocation[0m: ]8;;http://www.hackthissite.org/admin\http://www.hackthissite.org/admin
+]8;;\[1mcontent-type[0m: text/html; charset=iso-8859-1
+[1mserver[0m: HackThisSite
+[1maccess-control-allow-origin[0m: *
+[1mcontent-security-policy[0m: child-src 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org discord.com; form-action 'self' hackthissite.org *.hackthissite.org htscdn.org *.htscdn.org; upgrade-insecure-requests; report-uri https://hackthissite.report-uri.com/r/d/csp/enforce
+[1mreferrer-policy[0m: origin-when-cross-origin
+[1mx-xss-protection[0m: 0
+[1mfeature-policy[0m: fullscreen *
+[1mpublic-key-pins-report-only[0m: pin-sha256="YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg="; pin-sha256="Vjs8r4z+80wjNcr1YKepWQboSIRi63WsWXhIMN+eWys="; max-age=2592000; includeSubDomains; report-uri="https://hackthissite.report-uri.com/r/d/hpkp/reportOnly"
+[1mstrict-transport-security[0m: max-age=31536000; includeSubDomains; preload
+[1mreport-to[0m: {"group":"default","max_age":31536000,"endpoints":[{"url":"https://hackthissite.report-uri.com/a/d/g"}],"include_subdomains":true}
+[1mnel[0m: {"report_to":"default","max_age":31536000,"include_subdomains":true,"success_fraction":0.0,"failure_fraction":0.1}
+
+

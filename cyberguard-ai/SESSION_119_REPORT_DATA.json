@@ -1,0 +1,98 @@
+{
+  "session": 119,
+  "type": "ROOT_CAUSE_ANALYSIS_AND_FIX",
+  "timestamp": "2026-03-02T14:14:27Z",
+  "status": "COMPLETED",
+  "problem": {
+    "scan_id": "0214",
+    "issue": "RT3 targeting: 0 candidates selected",
+    "symptoms": [
+      "16 URLs discovered",
+      "23 XHR endpoints captured",
+      "7 findings detected",
+      "But: 0 SQL injection tests"
+    ],
+    "root_cause": "File naming mismatch between RT0 output and RT3 input",
+    "technical_detail": {
+      "discovery_saves": "discovered_urls.json",
+      "rt3_searches_for": "rt0_discovered_urls.json",
+      "result": "rt0_url_list remained empty",
+      "consequence": "Session 118 synthetic parameter generation never executed"
+    }
+  },
+  "root_cause_chain": [
+    "Discovery phase creates URL list",
+    "Saves as: discovered_urls.json (WRONG NAME)",
+    "RT3 phase searches for: rt0_discovered_urls.json",
+    "File not found → exception caught silently",
+    "rt0_url_list = [] (EMPTY)",
+    "Session 118 check: if len(rt3_targets)==0 and rt0_url_list:",
+    "Condition FALSE (url_list is empty)",
+    "Synthetic parameter generation SKIPPED",
+    "0 candidates selected",
+    "SQLMap never invoked"
+  ],
+  "fix_applied": {
+    "file": "core/discovery_orchestrator.py",
+    "lines": "1942-1950",
+    "changes": [
+      {
+        "type": "FILENAME",
+        "before": "discovered_urls.json",
+        "after": "rt0_discovered_urls.json",
+        "reason": "Match RT3 phase expectations"
+      },
+      {
+        "type": "DATA_STRUCTURE",
+        "added_fields": [
+          "url_list: [list of 16 discovered URLs]",
+          "param_templates: [form templates from discovery]"
+        ],
+        "preserved_fields": [
+          "count: total URL count",
+          "urls: detailed metadata for each URL"
+        ],
+        "reason": "Provide Session 118 synthetic generation with required data"
+      }
+    ]
+  },
+  "validation": {
+    "syntax_check": "PASSED",
+    "secure_boot": "VERIFIED",
+    "code_quality": "VALIDATED",
+    "ready_for_scan": true
+  },
+  "expected_impact": {
+    "scan_0214": {
+      "rt3_candidates": 0,
+      "sqlmap_runs": 0,
+      "sql_injection_tests": 0,
+      "total_findings": 7
+    },
+    "scan_0215_plus": {
+      "rt3_candidates": "10-30",
+      "sqlmap_runs": "5-30",
+      "sql_injection_tests": "multiple",
+      "total_findings": "8-12+",
+      "new_findings": {
+        "sql_injection": "1-5 expected",
+        "vulnerable_urls": "1-5 expected"
+      }
+    }
+  },
+  "metadata": {
+    "files_modified": 1,
+    "files_created": 4,
+    "documentation_pages": 4,
+    "estimated_improvement": "+30 candidates, +5-30 SQLMap runs"
+  },
+  "next_actions": [
+    "Execute Scan 0215",
+    "Monitor RT3 candidates count",
+    "Verify SQLMap execution in logs",
+    "Collect SQL injection findings",
+    "Compare with Scan 0214 results"
+  ],
+  "confidence_level": "HIGH",
+  "ready_status": "YES"
+}

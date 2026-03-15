@@ -1,0 +1,113 @@
+[
+  {
+    "candidate_id": "atk_4_id",
+    "endpoint": "/ajax/like",
+    "method": "GET",
+    "param_name": "id",
+    "location": "query",
+    "discovery_sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "",
+    "priority_score": 54.0
+  },
+  {
+    "candidate_id": "atk_0_username",
+    "endpoint": "/login",
+    "method": "POST",
+    "param_name": "username",
+    "location": "form",
+    "discovery_sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "admin",
+    "priority_score": 47.0
+  },
+  {
+    "candidate_id": "atk_1_password",
+    "endpoint": "/login",
+    "method": "POST",
+    "param_name": "password",
+    "location": "form",
+    "discovery_sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "",
+    "priority_score": 47.0
+  },
+  {
+    "candidate_id": "atk_2_offset",
+    "endpoint": "/ajax/popular",
+    "method": "GET",
+    "param_name": "offset",
+    "location": "query",
+    "discovery_sources": [
+      "static_js",
+      "url_query"
+    ],
+    "source_count": 2,
+    "evidence_count": 3,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "0",
+    "priority_score": 46.0
+  },
+  {
+    "candidate_id": "atk_3_offset",
+    "endpoint": "/ajax/latest",
+    "method": "GET",
+    "param_name": "offset",
+    "location": "query",
+    "discovery_sources": [
+      "static_js"
+    ],
+    "source_count": 1,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": false,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "",
+    "priority_score": 19.0
+  }
+]

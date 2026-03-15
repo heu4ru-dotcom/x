@@ -1,0 +1,26 @@
+{
+    "claims": [
+        {
+            "title": "Open Port: 80",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "80/tcp  open     http",
+            "tool": "nmap",
+            "status": "confirmed",
+            "file_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=b970811542696ffcbeeae4270b7379512bbe0c65d21144ac1eb7d33b8dff772f",
+            "evidence_source_type": "tool_generated",
+            "source": "nmap",
+            "evidence_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=b970811542696ffcbeeae4270b7379512bbe0c65d21144ac1eb7d33b8dff772f",
+            "raw_ref": {
+                "file": "rt1_nmap_safe.txt",
+                "locator": {
+                    "line_start": 6,
+                    "line_end": 6
+                }
+            },
+            "verbatim_quote": "80/tcp  open     http",
+            "source_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=b970811542696ffcbeeae4270b7379512bbe0c65d21144ac1eb7d33b8dff772f",
+            "verification_status": "100% Verbatim Match"
+        }
+    ]
+}

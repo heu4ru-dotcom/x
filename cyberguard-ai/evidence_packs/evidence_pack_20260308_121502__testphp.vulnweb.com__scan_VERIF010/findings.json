@@ -1,0 +1,114 @@
+{
+    "claims": [
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents XSS and data injection attacks by restricting resource origins."
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Enforces HTTPS connections and prevents SSL-stripping attacks."
+        },
+        {
+            "title": "Missing X-Frame-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents clickjacking by controlling whether the page can be embedded in frames."
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents MIME-type sniffing attacks. Should be set to 'nosniff'."
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sun, 08 Mar 2026 09:15:28 GMT\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1\nAge: 1\nConnection: keep-alive",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Controls which browser features the page can use (camera, microphone, geolocation, etc.)."
+        }
+    ]
+}

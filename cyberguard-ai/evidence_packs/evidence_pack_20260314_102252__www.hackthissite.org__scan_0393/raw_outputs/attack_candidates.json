@@ -1,0 +1,2092 @@
+[
+  {
+    "candidate_id": "atk_138_extbasic_id",
+    "endpoint": "/missions/playit/extbasic/0",
+    "method": "GET",
+    "param_name": "extbasic_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 195,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "0",
+    "priority_score": 435.0
+  },
+  {
+    "candidate_id": "atk_139_stego_id",
+    "endpoint": "/missions/playit/stego/0",
+    "method": "GET",
+    "param_name": "stego_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 195,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "0",
+    "priority_score": 435.0
+  },
+  {
+    "candidate_id": "atk_152_username",
+    "endpoint": "/user/login",
+    "method": "POST",
+    "param_name": "username",
+    "location": "form",
+    "discovery_sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 190,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "",
+    "priority_score": 425.0
+  },
+  {
+    "candidate_id": "atk_153_password",
+    "endpoint": "/user/login",
+    "method": "POST",
+    "param_name": "password",
+    "location": "form",
+    "discovery_sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 190,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "",
+    "priority_score": 425.0
+  },
+  {
+    "candidate_id": "atk_140_i",
+    "endpoint": "/forums/ucp.php",
+    "method": "GET",
+    "param_name": "i",
+    "location": "query",
+    "discovery_sources": [
+      "url_query"
+    ],
+    "source_count": 1,
+    "evidence_count": 190,
+    "confidence": "high",
+    "high_priority": false,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "pm",
+    "priority_score": 395.0
+  },
+  {
+    "candidate_id": "atk_154_btn_submit",
+    "endpoint": "/user/login",
+    "method": "POST",
+    "param_name": "btn_submit",
+    "location": "form",
+    "discovery_sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 189,
+    "confidence": "medium",
+    "high_priority": false,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "Login",
+    "priority_score": 388.0
+  },
+  {
+    "candidate_id": "atk_41_id",
+    "endpoint": "/pages/messages/msys/send.php",
+    "method": "GET",
+    "param_name": "id",
+    "location": "query",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "url_query"
+    ],
+    "source_count": 2,
+    "evidence_count": 82,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "k3yb",
+    "priority_score": 219.0
+  },
+  {
+    "candidate_id": "atk_40_amp;action",
+    "endpoint": "/pages/messages/msys/send.php",
+    "method": "GET",
+    "param_name": "amp;action",
+    "location": "query",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "url_query"
+    ],
+    "source_count": 2,
+    "evidence_count": 82,
+    "confidence": "high",
+    "high_priority": false,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "send",
+    "priority_score": 184.0
+  },
+  {
+    "candidate_id": "atk_49_basic_id",
+    "endpoint": "/user/view/missions/basic/1",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 15,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "1",
+    "priority_score": 85.0
+  },
+  {
+    "candidate_id": "atk_27_view_id",
+    "endpoint": "/news/view/725/3/30",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 12,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "725",
+    "priority_score": 79.0
+  },
+  {
+    "candidate_id": "atk_28_725_id",
+    "endpoint": "/news/view/725/3/30",
+    "method": "GET",
+    "param_name": "725_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 12,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "3",
+    "priority_score": 79.0
+  },
+  {
+    "candidate_id": "atk_29_3_id",
+    "endpoint": "/news/view/725/3/30",
+    "method": "GET",
+    "param_name": "3_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 12,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "30",
+    "priority_score": 79.0
+  },
+  {
+    "candidate_id": "atk_65_view_id",
+    "endpoint": "/news/view/725/4/30",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 12,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "725",
+    "priority_score": 79.0
+  },
+  {
+    "candidate_id": "atk_66_725_id",
+    "endpoint": "/news/view/725/4/30",
+    "method": "GET",
+    "param_name": "725_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 12,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "4",
+    "priority_score": 79.0
+  },
+  {
+    "candidate_id": "atk_67_4_id",
+    "endpoint": "/news/view/725/4/30",
+    "method": "GET",
+    "param_name": "4_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 12,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "30",
+    "priority_score": 79.0
+  },
+  {
+    "candidate_id": "atk_100_basic_id",
+    "endpoint": "/user/view/missions/basic/6",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 10,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "6",
+    "priority_score": 75.0
+  },
+  {
+    "candidate_id": "atk_81_basic_id",
+    "endpoint": "/user/view/missions/basic/8",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 8,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "8",
+    "priority_score": 71.0
+  },
+  {
+    "candidate_id": "atk_142_view_id",
+    "endpoint": "/news/view/725",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 13,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "725",
+    "priority_score": 71.0
+  },
+  {
+    "candidate_id": "atk_292_basic_id",
+    "endpoint": "/user/view/missions/basic/2",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 13,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "2",
+    "priority_score": 71.0
+  },
+  {
+    "candidate_id": "atk_21_report_id",
+    "endpoint": "/com/report/99243",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "99243",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_36_report_id",
+    "endpoint": "/com/report/97678",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "97678",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_47_report_id",
+    "endpoint": "/com/report/98524",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "98524",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_57_report_id",
+    "endpoint": "/com/report/98313",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "98313",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_61_report_id",
+    "endpoint": "/com/report/98959",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "98959",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_69_report_id",
+    "endpoint": "/com/report/98842",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "98842",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_79_report_id",
+    "endpoint": "/com/report/97972",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "97972",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_91_report_id",
+    "endpoint": "/com/report/98362",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "98362",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_103_report_id",
+    "endpoint": "/com/report/97864",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "97864",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_123_report_id",
+    "endpoint": "/com/report/97705",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "97705",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_132_report_id",
+    "endpoint": "/com/report/97850",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 7,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "97850",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_141_view_id",
+    "endpoint": "/news/view/728",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 12,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "728",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_293_basic_id",
+    "endpoint": "/user/view/missions/basic/3",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 12,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "3",
+    "priority_score": 69.0
+  },
+  {
+    "candidate_id": "atk_12_javascript_id",
+    "endpoint": "/user/view/missions/javascript/3",
+    "method": "GET",
+    "param_name": "javascript_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 6,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "3",
+    "priority_score": 67.0
+  },
+  {
+    "candidate_id": "atk_63_basic_id",
+    "endpoint": "/user/view/missions/basic/11",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 6,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "11",
+    "priority_score": 67.0
+  },
+  {
+    "candidate_id": "atk_143_view_id",
+    "endpoint": "/news/view/724",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 11,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "724",
+    "priority_score": 67.0
+  },
+  {
+    "candidate_id": "atk_529_view_id",
+    "endpoint": "/news/view/725/2/30",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 11,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "725",
+    "priority_score": 67.0
+  },
+  {
+    "candidate_id": "atk_530_725_id",
+    "endpoint": "/news/view/725/2/30",
+    "method": "GET",
+    "param_name": "725_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 11,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "2",
+    "priority_score": 67.0
+  },
+  {
+    "candidate_id": "atk_531_2_id",
+    "endpoint": "/news/view/725/2/30",
+    "method": "GET",
+    "param_name": "2_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 11,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "30",
+    "priority_score": 67.0
+  },
+  {
+    "candidate_id": "atk_33_realistic_id",
+    "endpoint": "/user/view/missions/realistic/11",
+    "method": "GET",
+    "param_name": "realistic_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 5,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "11",
+    "priority_score": 65.0
+  },
+  {
+    "candidate_id": "atk_90_javascript_id",
+    "endpoint": "/user/view/missions/javascript/4",
+    "method": "GET",
+    "param_name": "javascript_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 5,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "4",
+    "priority_score": 65.0
+  },
+  {
+    "candidate_id": "atk_115_view_id",
+    "endpoint": "/news/view/725/printer",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 5,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "725",
+    "priority_score": 65.0
+  },
+  {
+    "candidate_id": "atk_111_extbasic_id",
+    "endpoint": "/user/view/missions/extbasic/10",
+    "method": "GET",
+    "param_name": "extbasic_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 4,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "10",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_135_programming_id",
+    "endpoint": "/user/view/missions/programming/1",
+    "method": "GET",
+    "param_name": "programming_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 4,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "1",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_258_view_id",
+    "endpoint": "/news/view/728/2/30",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 9,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "728",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_259_728_id",
+    "endpoint": "/news/view/728/2/30",
+    "method": "GET",
+    "param_name": "728_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 9,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "2",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_260_2_id",
+    "endpoint": "/news/view/728/2/30",
+    "method": "GET",
+    "param_name": "2_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 9,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "30",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_261_view_id",
+    "endpoint": "/news/view/728/3/30",
+    "method": "GET",
+    "param_name": "view_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 9,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "728",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_262_728_id",
+    "endpoint": "/news/view/728/3/30",
+    "method": "GET",
+    "param_name": "728_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 9,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "3",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_263_3_id",
+    "endpoint": "/news/view/728/3/30",
+    "method": "GET",
+    "param_name": "3_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 9,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "30",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_296_basic_id",
+    "endpoint": "/user/view/missions/basic/7",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 9,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "7",
+    "priority_score": 63.0
+  },
+  {
+    "candidate_id": "atk_107_cat",
+    "endpoint": "/pages/programs/pages/programs/programs.php",
+    "method": "GET",
+    "param_name": "cat",
+    "location": "query",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "url_query"
+    ],
+    "source_count": 2,
+    "evidence_count": 11,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test",
+      "sqli",
+      "xss"
+    ],
+    "preferred_engine": "sqlmap",
+    "sample_value": "5",
+    "priority_score": 62.0
+  },
+  {
+    "candidate_id": "atk_45_news_id",
+    "endpoint": "/news/14",
+    "method": "GET",
+    "param_name": "news_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 3,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "14",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_60_news_id",
+    "endpoint": "/news/10",
+    "method": "GET",
+    "param_name": "news_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 3,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "10",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_68_news_id",
+    "endpoint": "/news/11",
+    "method": "GET",
+    "param_name": "news_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 3,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "11",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_78_stego_id",
+    "endpoint": "/user/view/missions/stego/17",
+    "method": "GET",
+    "param_name": "stego_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 3,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "17",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_99_news_id",
+    "endpoint": "/news/26",
+    "method": "GET",
+    "param_name": "news_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 3,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "26",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_129_news_id",
+    "endpoint": "/news/24",
+    "method": "GET",
+    "param_name": "news_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 3,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "24",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_294_basic_id",
+    "endpoint": "/user/view/missions/basic/4",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 8,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "4",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_295_basic_id",
+    "endpoint": "/user/view/missions/basic/5",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 8,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "5",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_297_basic_id",
+    "endpoint": "/user/view/missions/basic/9",
+    "method": "GET",
+    "param_name": "basic_id",
+    "location": "path",
+    "discovery_sources": [
+      "rest_pattern"
+    ],
+    "source_count": 1,
+    "evidence_count": 8,
+    "confidence": "medium",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "9",
+    "priority_score": 61.0
+  },
+  {
+    "candidate_id": "atk_0_programming_id",
+    "endpoint": "/user/view/missions/programming/6",
+    "method": "GET",
+    "param_name": "programming_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "6",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_1_report_id",
+    "endpoint": "/com/report/101773",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "101773",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_2_report_id",
+    "endpoint": "/com/report/100649",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100649",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_7_report_id",
+    "endpoint": "/com/report/100665",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100665",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_8_report_id",
+    "endpoint": "/com/report/100559",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100559",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_9_report_id",
+    "endpoint": "/com/report/92046",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "92046",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_10_report_id",
+    "endpoint": "/com/report/101651",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "101651",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_11_report_id",
+    "endpoint": "/com/report/100640",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100640",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_13_report_id",
+    "endpoint": "/com/report/100691",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100691",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_14_report_id",
+    "endpoint": "/com/report/91134",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "91134",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_15_report_id",
+    "endpoint": "/com/report/89568",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "89568",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_16_report_id",
+    "endpoint": "/com/report/100568",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100568",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_17_report_id",
+    "endpoint": "/com/report/94760",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "94760",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_18_report_id",
+    "endpoint": "/com/report/100537",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100537",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_19_report_id",
+    "endpoint": "/com/report/100582",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100582",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_20_report_id",
+    "endpoint": "/com/report/100601",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100601",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_22_report_id",
+    "endpoint": "/com/report/102179",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "102179",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_23_report_id",
+    "endpoint": "/com/report/100557",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100557",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_24_report_id",
+    "endpoint": "/com/report/100684",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100684",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_25_report_id",
+    "endpoint": "/com/report/100747",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100747",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_26_report_id",
+    "endpoint": "/com/report/100734",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100734",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_30_report_id",
+    "endpoint": "/com/report/100615",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100615",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_31_report_id",
+    "endpoint": "/com/report/102149",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "102149",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_32_report_id",
+    "endpoint": "/com/report/100726",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100726",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_34_report_id",
+    "endpoint": "/com/report/102599",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "102599",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_35_report_id",
+    "endpoint": "/com/report/100563",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100563",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_39_report_id",
+    "endpoint": "/com/report/102311",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "102311",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_42_report_id",
+    "endpoint": "/com/report/100769",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100769",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_43_report_id",
+    "endpoint": "/com/report/99485",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "99485",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_44_report_id",
+    "endpoint": "/com/report/100505",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100505",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_46_report_id",
+    "endpoint": "/com/report/100736",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100736",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_48_report_id",
+    "endpoint": "/com/report/100512",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100512",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_50_report_id",
+    "endpoint": "/com/report/102959",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "102959",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_51_report_id",
+    "endpoint": "/com/report/100656",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100656",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_52_report_id",
+    "endpoint": "/com/report/100551",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100551",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_53_report_id",
+    "endpoint": "/com/report/102027",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "102027",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_54_report_id",
+    "endpoint": "/com/report/89487",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "89487",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_55_report_id",
+    "endpoint": "/com/report/99332",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "99332",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_56_report_id",
+    "endpoint": "/com/report/100709",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "100709",
+    "priority_score": 59.0
+  },
+  {
+    "candidate_id": "atk_58_report_id",
+    "endpoint": "/com/report/102707",
+    "method": "GET",
+    "param_name": "report_id",
+    "location": "path",
+    "discovery_sources": [
+      "EVIDENCE_HTML",
+      "rest_pattern"
+    ],
+    "source_count": 2,
+    "evidence_count": 2,
+    "confidence": "high",
+    "high_priority": true,
+    "attack_types": [
+      "echo_test"
+    ],
+    "preferred_engine": "fuzzing_engine",
+    "sample_value": "102707",
+    "priority_score": 59.0
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "status": 403,
+  "content_length_range": [
+    179,
+    218
+  ],
+  "markers": [],
+  "samples": [
+    {
+      "url": "https://www.mmebvba.com/cg_probe_xk7q2m_404_a",
+      "status": 403,
+      "length": 199,
+      "hash": "bb8f534fbff5ee61a95af9c4740ae043",
+      "title": "403 Forbidden",
+      "markers": []
+    },
+    {
+      "url": "https://www.mmebvba.com/cg_probe_j9h3fn_404_b",
+      "status": 403,
+      "length": 199,
+      "hash": "bb8f534fbff5ee61a95af9c4740ae043",
+      "title": "403 Forbidden",
+      "markers": []
+    },
+    {
+      "url": "https://www.mmebvba.com/cg_probe_p2w8rv_404_c",
+      "status": 403,
+      "length": 199,
+      "hash": "bb8f534fbff5ee61a95af9c4740ae043",
+      "title": "403 Forbidden",
+      "markers": []
+    }
+  ]
+}

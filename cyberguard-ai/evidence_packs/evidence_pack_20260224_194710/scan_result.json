@@ -1,0 +1,23 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "06d56b4de78f8606e25a9d7d2c5670ba19b2d17d5bbec946bce01cf56543da88",
+    "contract_version": "cg.contract.scan.v1",
+    "exit_code": 4,
+    "failure_reason": "Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+    "findings_count": 14,
+    "manifest_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_194710\\raw_outputs\\manifest_it3.json",
+    "manifest_path_rel": "raw_outputs\\manifest_it3.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_194710",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260224_194710",
+    "status": "failed",
+    "target": "http://testphp.vulnweb.com",
+    "termination_reason": null,
+    "timestamp": "2026-02-24T17:00:32.269385Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "warnings": [],
+    "zip_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260224_194710.zip"
+}

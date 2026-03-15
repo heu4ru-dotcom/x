@@ -1,0 +1,9 @@
+[
+  "http://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.1/css/bootstrap-combined.min.css",
+  "http://bxss.s3.amazonaws.com/ad.js",
+  "http://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.1/js/bootstrap.min.js",
+  "http://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.1/img/glyphicons-halflings.png",
+  "http://code.jquery.com/jquery-1.9.1.min.js",
+  "https://ajax.googleapis.com/ajax/libs/angularjs/1.0.6/angular.min.js",
+  "http://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic"
+]

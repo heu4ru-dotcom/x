@@ -1,0 +1,19 @@
+{
+    "version": "v1",
+    "timestamp": "",
+    "signatures": {
+        "scripts/run_evidence_scan.py": "be5c64b56ba10724993df6d9d79e1b3c24035520a8f72235f02c080e321d14a1",
+        "core/install_gate.py": "f9290f6a2e06b02c3bbc88fa2f16b19c10e88e9e1732ed8942e20c2ea46e06ed",
+        "runtimes/docker_runtime.py": "c8c0f0d91d3c03502419852e00f94063222c598362fed214c32dd5a93f26d9eb",
+        "core/latent_mas.py": "7332ffe97715c456c4b1dc580a935d1d5a7cab79d53593766e5136b4d2ebc69e",
+        "core/cache_manager.py": "f12573c06c8b51319277faab86549a361b49f60c75775fe25c6aa8705ce1af0c",
+        "core/async_discovery.py": "848ea233cea1a1b5be10492b4db09e546c8c0c31af2c6b5197e01efeeb59f01b",
+        "core/advanced_reasoning.py": "3f2ab2903cb2acc0605633e7e49b497ee4f5bef8998bb2614b2a3907d2db7654",
+        "core/model_loader.py": "80de62a4c10c31cfbe12ff51c7b11ac8d085159e0001196fc334fb8c9fcf6059",
+        "core/discovery_orchestrator.py": "ecbca3595f47aa4dd3142be62f1023b494eb58bd1b69c8e9478f2d651784b094",
+        "core/playwright_worker.py": "21de390917b96809b66d096cf7e9c380c15824c91517857253ce6f46c05f0983",
+        "core/sqlmap_professional.py": "8da61f76761210ee1c17d21308f96041855f3fbeb1f787e9aa7556116227b53c",
+        "agents/scanner.py": "cd6cd9f903750387e308de17535f25f39799cf9778cbab01e38939c2e4eaa80a",
+        "agents/critic_v3_enhancements.py": "bd85dbcfd699dbca3d46d30af0be86fb01aded8cb3b5b64fe2ce372ac74f7793"
+    }
+}

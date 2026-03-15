@@ -1,0 +1,34 @@
+[
+  {
+    "name": "username",
+    "source_url": "http://testhtml5.vulnweb.com",
+    "endpoint": "/login",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": true,
+    "sample_value": "admin",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  },
+  {
+    "name": "password",
+    "source_url": "http://testhtml5.vulnweb.com",
+    "endpoint": "/login",
+    "method": "POST",
+    "location": "form",
+    "discovery_source": "html_form",
+    "confidence": "medium",
+    "high_priority": true,
+    "sample_value": "",
+    "sources": [
+      "html_form"
+    ],
+    "source_count": 1,
+    "evidence_count": 1
+  }
+]

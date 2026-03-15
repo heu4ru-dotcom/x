@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html" data-ng-app="itemsApp">
+<head>
+    <meta charset="utf-8">
+    <title>SecurityTweets - HTML5 test website for Acunetix Web Vulnerability Scanner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- Le styles -->
+    <link href="http://netdna.bootstrapcdn.com/twitter-bootstrap/2.3.1/css/bootstrap-combined.min.css" rel="stylesheet">
+    <link href='http://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
+    <link href="/static/css/style.css" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="http://www.acunetix.com/favicon.ico">
+
+    <style type="text/css">
+        body {
+            padding-top: 60px;
+            padding-bottom: 40px;
+        }
+        .sidebar-nav {
+            padding: 9px 0;
+        }
+
+        @media (max-width: 980px) {
+            /* Enable use of floated navbar text */
+            .navbar-text.pull-right {
+                float: none;
+                padding-left: 5px;
+                padding-right: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar navbar-fixed-top">
+    <div class="navbar-inner">
+        <div class="container-fluid">
+            <button type="button" class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="brand" href="https://www.acunetix.com/"><img src="/static/img/logo2.png" alt="Acunetix website security">&nbsp;&nbsp;&nbsp;&nbsp;</a>
+            <p class="navbar-text pull-left">
+                Vulnerable HTML5 test website for <a href="https://www.acunetix.com/vulnerability-scanner/">Acunetix Web Vulnerability Scanner</a>.
+            </p>
+
+            <p class="navbar-text pull-right">
+                
+                <a href="#myModal" role="button" class="btn" data-toggle="modal">Login</a>
+                
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid">
+    <div class="row-fluid">
+        <div class="span2">
+            <div class="well sidebar-nav">
+                <ul class="nav nav-list">
+                    <li class="nav-header">Views</li>
+                    <li id="popularLi"  class="active"><a href="#/popular">Popular</a></li>
+                    <li><a href="#/latest">Latest</a></li>
+                    <li><a href="#/carousel">Carousel</a></li>
+                    <li><a href="#/archive">Archive</a></li>
+
+                    <li class="nav-header">Website</li>
+                    <li><a href="#/about">About</a></li>
+                    <li><a href="#/contact">Contact</a></li>
+
+                    <li class="nav-header">Acunetix</li>
+                    <li><a target="_blank" href="http://www.acunetix.com/">Website</a></li>
+					<li><a target="_blank" href="http://www.acunetix.com/vulnerability-scanner/html5-website-security/">HTML5 scanner</a></li>
+					<li><a target="_blank" href="http://www.acunetix.com/vulnerability-scanner/crawling-html5-javascript-websites/">HTML5 vuln help</a></li>
+                    <li><a target="_blank" href="http://www.acunetix.com/blog/">Blog</a></li>
+                    <li><a target="_blank" href="http://www.facebook.com/Acunetix">Facebook</a></li>
+                    <li><a target="_blank" href="http://www.twitter.com/acunetix/">Twitter</a></li>
+                </ul>
+            </div><!--/.well -->
+        </div><!--/span-->
+        <div class="span10">
+            <div class="row-fluid">
+                <div ng-view></div>
+            </div><!--/row-->
+        </div><!--/span-->
+    </div><!--/row-->
+
+    <hr>
+
+    <div class="row-fluid">
+        <div class="pull-left" style="font-size: xx-small;" id="refId"></div>
+    </div>
+	
+	<div style="background-color:lightgray;width:100%;text-align:center;font-size:14px">
+		<p style="p

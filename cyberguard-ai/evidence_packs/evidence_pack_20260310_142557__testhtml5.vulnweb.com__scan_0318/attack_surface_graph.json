@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "node_type": "host",
+      "node_id": "7dcff41c693ae567",
+      "label": "testhtml5.vulnweb.com",
+      "properties": {},
+      "source_phase": "RT0",
+      "source_tool": "scan_engine",
+      "discovered_at": "2026-03-10T11:26:01.641099+00:00",
+      "hostname": "testhtml5.vulnweb.com",
+      "ip": "testhtml5.vulnweb.com",
+      "os_guess": ""
+    },
+    {
+      "node_type": "port",
+      "node_id": "a84b72d417026512",
+      "label": "80/tcp",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-10T11:27:02.706986+00:00",
+      "host_id": "7dcff41c693ae567",
+      "port_number": 80,
+      "protocol": "tcp",
+      "state": "open"
+    },
+    {
+      "node_type": "service",
+      "node_id": "9774417fcf1e88ae",
+      "label": "http | http-headers:",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-10T11:27:02.706986+00:00",
+      "port_id": "a84b72d417026512",
+      "service_name": "http",
+      "version": "| http-headers:",
+      "banner": ""
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "7dcff41c693ae567",
+      "target_id": "a84b72d417026512",
+      "edge_type": "HOSTS_PORT",
+      "properties": {}
+    },
+    {
+      "source_id": "a84b72d417026512",
+      "target_id": "9774417fcf1e88ae",
+      "edge_type": "RUNS_SERVICE",
+      "properties": {}
+    }
+  ],
+  "stats": {
+    "node_count": 3,
+    "edge_count": 2
+  }
+}

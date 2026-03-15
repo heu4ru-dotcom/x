@@ -1,0 +1,184 @@
+{
+  "url_list": [
+    "https://google.com/",
+    "https://google.com/?%2A=&gws_rd=ssl&hl=%2A",
+    "https://google.com/?gws_rd=ssl%24",
+    "https://google.com/?gws_rd=ssl%24&hl=%2A",
+    "https://google.com/?hl=",
+    "https://google.com/?hl=%2A",
+    "https://google.com/doodles",
+    "https://google.com/groups",
+    "https://google.com/imgres",
+    "https://google.com/index.html",
+    "https://google.com/m",
+    "https://google.com/m/finance",
+    "https://google.com/sdch",
+    "https://google.com/search",
+    "https://google.com/search/about",
+    "https://google.com/search/howsearchworks",
+    "https://google.com/search/howsearchworks?fg=1",
+    "https://google.com/setprefs",
+    "https://google.com/u",
+    "https://google.com/wml",
+    "https://google.com/wml/search",
+    "https://google.com/xhtml"
+  ],
+  "param_templates": [],
+  "count": 22,
+  "urls": [
+    {
+      "url": "https://google.com/",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?%2A=&gws_rd=ssl&hl=%2A",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?gws_rd=ssl%24",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?gws_rd=ssl%24&hl=%2A",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?hl=",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/?hl=%2A",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/doodles",
+      "origin": "EVIDENCE_JS",
+      "confidence": "medium",
+      "source": "https://google.com",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/groups",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/imgres",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/index.html",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/m",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/m/finance",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/sdch",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search/about",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search/howsearchworks",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/search/howsearchworks?fg=1",
+      "origin": "EVIDENCE_XHR",
+      "confidence": "medium",
+      "source": "katana",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/setprefs",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/u",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/wml",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/wml/search",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    },
+    {
+      "url": "https://google.com/xhtml",
+      "origin": "EVIDENCE_ROBOTS",
+      "confidence": "medium",
+      "source": "robots.txt",
+      "kb_assisted": false
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+    "claims": [
+        {
+            "title": "Open Port: 80",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "80/tcp  open     http",
+            "tool": "nmap",
+            "status": "confirmed",
+            "file_path": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=3eb5dd37f7172b9e166adda3420998c395e36f362b1bdbcdfe4756ab474f9615",
+            "evidence_source_type": "tool_generated",
+            "source": "nmap",
+            "evidence_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=3eb5dd37f7172b9e166adda3420998c395e36f362b1bdbcdfe4756ab474f9615",
+            "source_file": "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=3eb5dd37f7172b9e166adda3420998c395e36f362b1bdbcdfe4756ab474f9615",
+            "verification_status": "100% Verbatim Match"
+        },
+        {
+            "title": "Missing Content-Security-Policy (CSP) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents XSS and data injection attacks by restricting resource origins."
+        },
+        {
+            "title": "Missing HTTP Strict Transport Security (HSTS) Header",
+            "severity": "Medium",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Enforces HTTPS connections and prevents SSL-stripping attacks."
+        },
+        {
+            "title": "Missing X-Frame-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents clickjacking by controlling whether the page can be embedded in frames."
+        },
+        {
+            "title": "Missing X-Content-Type-Options Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Prevents MIME-type sniffing attacks. Should be set to 'nosniff'."
+        },
+        {
+            "title": "Missing Permissions-Policy Header",
+            "severity": "Low",
+            "confidence_label": "LEAD",
+            "evidence_snippet": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "lead",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 1,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "HTTP/1.1 200 OK\nServer: nginx/1.19.0\nDate: Sat, 28 Feb 2026 11:44:16 GMT\nContent-Type: text/html; charset=utf-8\nContent-Length: 6940\nConnection: keep-alive\nAccess-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Controls which browser features the page can use (camera, microphone, geolocation, etc.)."
+        },
+        {
+            "title": "Overly Permissive CORS: Access-Control-Allow-Origin: *",
+            "severity": "Medium",
+            "confidence_label": "CONFIRMED",
+            "evidence_snippet": "Access-Control-Allow-Origin: *",
+            "tool": "security_headers_analyzer",
+            "status": "confirmed",
+            "file_path": "raw_outputs/rt1_security_headers.txt",
+            "evidence_source_type": "tool_generated",
+            "source": "security_headers_analyzer",
+            "evidence_file": "raw_outputs/rt1_security_headers.txt",
+            "raw_ref": {
+                "file": "raw_outputs/rt1_security_headers.txt",
+                "locator": {
+                    "line_start": 7,
+                    "line_end": 7
+                }
+            },
+            "verbatim_quote": "Access-Control-Allow-Origin: *",
+            "source_file": "raw_outputs/rt1_security_headers.txt",
+            "recommendation": "Restrict CORS to specific trusted origins instead of allowing all origins with '*'."
+        }
+    ]
+}

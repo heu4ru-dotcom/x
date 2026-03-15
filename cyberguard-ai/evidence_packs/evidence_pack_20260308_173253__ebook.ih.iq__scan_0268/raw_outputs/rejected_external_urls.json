@@ -1,0 +1,12 @@
+[
+  "https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf",
+  "https://www.gstatic.com/recaptcha/releases/QvLuXwupqtKMva7GIh5eGl3U/recaptcha__en.js",
+  "https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf",
+  "/gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+  ":///gi,(r,n)=>{let a=n;return a=a.replace(/color:\\s*hsl\\((\\d+),\\s*(\\d+)%,\\s*(\\d+)%\\)",
+  "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=QvLuXwupqtKMva7GIh5eGl3U",
+  "https://www.google.com/recaptcha/api.js?render=explicit",
+  "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+  "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdsR38rAAAAAHdBliAMFMH5IIKf10nla6EDuP2W&co=aHR0cHM6Ly9lYm9vay5paC5pcTo0NDM.&hl=en&v=QvLuXwupqtKMva7GIh5eGl3U&size=invisible&anchor-ms=20000&execute-ms=30000&cb=k4lx65tc395p",
+  "https://www.gstatic.com/recaptcha/releases/QvLuXwupqtKMva7GIh5eGl3U/styles__ltr.css"
+]

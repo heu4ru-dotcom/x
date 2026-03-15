@@ -1,0 +1,53 @@
+[
+  {
+    "name": "id",
+    "occurrences": 12,
+    "sources": [
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=edoepoe1",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=2890967814",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Iduhemmanuel_57",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=E+i+s+s+a",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Rajuchoudhury241"
+    ],
+    "priority": "high"
+  },
+  {
+    "name": "amp;action",
+    "occurrences": 12,
+    "sources": [
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=edoepoe1",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=2890967814",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Iduhemmanuel_57",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=E+i+s+s+a",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Rajuchoudhury241"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "g",
+    "occurrences": 3,
+    "sources": [
+      "https://hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2FbugManagement",
+      "https://hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2Finfo",
+      "https://hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2Fadmin%2Frss"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "os",
+    "occurrences": 2,
+    "sources": [
+      "https://hackthissite.org/pages/programs/pages/programs/programs.php?os=3",
+      "https://hackthissite.org/pages/programs/pages/programs/programs.php?os=7"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "class",
+    "occurrences": 1,
+    "sources": [
+      "https://hackthissite.org/pages/programs/pages/programs/programs.php?class=2"
+    ],
+    "priority": "normal"
+  }
+]

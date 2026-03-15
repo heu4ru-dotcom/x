@@ -1,0 +1,11 @@
+{
+  "global": "COMPLETED",
+  "phases": {
+    "phase0": "COMPLETED",
+    "phase1": "PHASE_URLS_EXCEEDED",
+    "phase2": "COMPLETED",
+    "phase3": "SKIPPED_BY_POLICY",
+    "phase4": "SKIPPED",
+    "phase5": "COMPLETED"
+  }
+}

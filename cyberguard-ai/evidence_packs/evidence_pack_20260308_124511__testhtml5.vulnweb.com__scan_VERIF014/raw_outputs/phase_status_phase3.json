@@ -1,0 +1,11 @@
+{
+  "phase": 3,
+  "ran": true,
+  "reason": "PHASE_TIME_EXCEEDED",
+  "req_count": 0,
+  "elapsed_sec": 1631.64,
+  "urls_added": 4,
+  "engine": "playwright_container",
+  "xhr_captured": 42,
+  "pages_visited": 8
+}

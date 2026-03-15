@@ -1,0 +1,5 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-01 08:50 +0000
+Failed to resolve "testhtml5.vulnweb.com".
+WARNING: No targets were specified, so 0 hosts scanned.
+Nmap done: 0 IP addresses (0 hosts up) scanned in 1.07 seconds
+

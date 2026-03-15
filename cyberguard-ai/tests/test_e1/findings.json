@@ -1,0 +1,10 @@
+{
+    "claims": [
+        {
+            "id": "F1",
+            "title": "Port 22",
+            "evidence_snippet": "22/tcp open tcpwrapped",
+            "status": "suspected"
+        }
+    ]
+}

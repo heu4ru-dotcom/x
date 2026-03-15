@@ -1,0 +1,31 @@
+{
+    "finalized_findings_count": 5,
+    "reportable_findings_count": 5,
+    "report_markdown_count": 5,
+    "findings_titles": [
+        "Missing Content-Security-Policy (CSP) Header",
+        "Missing HTTP Strict Transport Security (HSTS) Header",
+        "Missing X-Frame-Options Header",
+        "Missing X-Content-Type-Options Header",
+        "Missing Permissions-Policy Header"
+    ],
+    "report_titles": [
+        "Missing Content-Security-Policy (CSP) Header",
+        "Missing HTTP Strict Transport Security (HSTS) Header",
+        "Missing X-Frame-Options Header",
+        "Missing X-Content-Type-Options Header",
+        "Missing Permissions-Policy Header"
+    ],
+    "missing_titles": [],
+    "extra_titles": [],
+    "findings_severity_distribution": {
+        "medium": 2,
+        "low": 3
+    },
+    "report_severity_distribution": {
+        "medium": 2,
+        "low": 3
+    },
+    "match_status": true,
+    "generation_timestamp": "2026-03-12T13:33:49.706467+00:00"
+}

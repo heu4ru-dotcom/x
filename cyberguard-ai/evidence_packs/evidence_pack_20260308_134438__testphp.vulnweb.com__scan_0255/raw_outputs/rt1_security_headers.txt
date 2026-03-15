@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+[1mServer[0m: nginx/1.19.0
+[1mDate[0m: Sun, 08 Mar 2026 10:45:03 GMT
+[1mContent-Type[0m: text/html; charset=UTF-8
+[1mX-Powered-By[0m: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1
+[1mAge[0m: 0
+[1mConnection[0m: keep-alive
+
+

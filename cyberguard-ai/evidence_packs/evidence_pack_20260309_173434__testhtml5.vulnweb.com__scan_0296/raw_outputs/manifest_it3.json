@@ -1,0 +1,87 @@
+{
+    "target": "testhtml5.vulnweb.com",
+    "scan_id": "0296",
+    "iteration": 3,
+    "timestamp": "2026-03-09T17:40:16.301984",
+    "files": [
+        {
+            "name": "attack_engine_raw_it0.txt",
+            "path": "raw_outputs/attack_engine_raw_it0.txt",
+            "tool": "attack_engine",
+            "bytes": 0,
+            "sha256": "",
+            "execution_ref": "atk_0_username"
+        },
+        {
+            "name": "attack_engine_raw_it0.txt",
+            "path": "raw_outputs/attack_engine_raw_it0.txt",
+            "tool": "attack_engine",
+            "bytes": 0,
+            "sha256": "",
+            "execution_ref": "atk_0_username"
+        },
+        {
+            "name": "attack_engine_raw_it0.txt",
+            "path": "raw_outputs/attack_engine_raw_it0.txt",
+            "tool": "attack_engine",
+            "bytes": 0,
+            "sha256": "",
+            "execution_ref": "atk_0_username"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 2086,
+            "sha256": "26e53459b841dcf18d6c6a87d1527d9dd9bad4987b3f51622dca77523cfd49c9",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 18798,
+            "sha256": "67ee59f74ef1faffcd4017143657b9a95e3cc3ff57539a6d03471cda7a2d58d5",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773067201.0552123,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773067201.0552123,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773067201.0552123,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it0.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

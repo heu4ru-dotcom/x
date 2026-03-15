@@ -1,0 +1,85 @@
+[
+  {
+    "source_url": "http://testphp.vulnweb.com/categories.php",
+    "action_url": "search.php?test=query",
+    "method": "POST",
+    "input_names": [
+      "searchFor",
+      "goButton"
+    ],
+    "input_details": [
+      {
+        "name": "searchFor",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "goButton",
+        "type": "submit",
+        "value": "go",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "http://testphp.vulnweb.com/guestbook.php",
+    "action_url": "",
+    "method": "POST",
+    "input_names": [
+      "name",
+      "text",
+      "submit"
+    ],
+    "input_details": [
+      {
+        "name": "name",
+        "type": "hidden",
+        "value": "anonymous user",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "text",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "submit",
+        "type": "submit",
+        "value": "add message",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  },
+  {
+    "source_url": "http://testphp.vulnweb.com/login.php",
+    "action_url": "userinfo.php",
+    "method": "POST",
+    "input_names": [
+      "uname",
+      "pass"
+    ],
+    "input_details": [
+      {
+        "name": "uname",
+        "type": "text",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      },
+      {
+        "name": "pass",
+        "type": "password",
+        "value": "",
+        "placeholder": "",
+        "id": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+# =============================================================================
+# CyberGuard-AI — Full Kali Linux Docker Image
+# =============================================================================
+# PURPOSE:
+#   This Dockerfile builds a container with the ENTIRE Kali Linux toolset
+#   (kali-linux-everything metapackage). It is intended for comprehensive
+#   penetration testing engagements where specialized tools are required.
+#
+# BUILD (expect 20-40 min and ~15-25 GB disk):
+#   docker build -f runtimes/Dockerfile.kali.full -t cyberguard-kali-full .
+#
+# RUN:
+#   docker run --rm -it cyberguard-kali-full bash
+# =============================================================================
+
+FROM kalilinux/kali-rolling:latest
+
+LABEL maintainer="CyberGuard-AI Team"
+LABEL description="Full Kali Linux toolset for CyberGuard-AI"
+
+# Prevent interactive prompts during the large installation
+ENV DEBIAN_FRONTEND=noninteractive
+
+# --- Stage 1: Install the full Kali metapackage ---
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+    kali-linux-everything \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+
+# --- Stage 2: Create a working directory for scan output ---
+WORKDIR /output
+
+# Default entrypoint — drop to bash for interactive use
+CMD ["bash"]

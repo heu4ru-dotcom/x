@@ -1,0 +1,23 @@
+{
+    "finalized_findings_count": 7,
+    "reportable_findings_count": 2,
+    "report_markdown_count": 2,
+    "findings_titles": [
+        "Open Port: 80",
+        "Open Port: 443"
+    ],
+    "report_titles": [
+        "Open Port: 80",
+        "Open Port: 443"
+    ],
+    "missing_titles": [],
+    "extra_titles": [],
+    "findings_severity_distribution": {
+        "medium": 2
+    },
+    "report_severity_distribution": {
+        "medium": 2
+    },
+    "match_status": true,
+    "generation_timestamp": "2026-03-08T14:40:08.748764+00:00"
+}

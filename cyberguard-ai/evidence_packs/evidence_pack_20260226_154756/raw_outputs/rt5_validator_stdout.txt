@@ -1,0 +1,7 @@
+--- STDOUT ---
+Validation Result: FAIL
+Violations Logged: evidence_packs\evidence_pack_20260226_154756\validator_output.json
+
+--- STDERR ---
+
+--- RETURN CODE: 4 ---

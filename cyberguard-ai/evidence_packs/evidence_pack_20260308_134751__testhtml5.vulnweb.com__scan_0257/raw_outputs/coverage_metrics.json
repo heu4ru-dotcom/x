@@ -1,0 +1,95 @@
+{
+  "pages_crawled": 2,
+  "urls_total": 7,
+  "unique_paths": 7,
+  "params_total": 0,
+  "forms_total": 1,
+  "js_files_total": 5,
+  "assets_total": 5,
+  "xhr_endpoints_total": 0,
+  "enum_attempted": 0,
+  "enum_found": 0,
+  "soft404_hits": 0,
+  "dedup_dropped": 0,
+  "sourcemaps_found": 0,
+  "js_secrets_suspects": 0,
+  "spa_markers": [],
+  "profile": "standard",
+  "phases_completed": [
+    "phase0",
+    "phase1",
+    "phase2",
+    "phase3",
+    "phase4",
+    "phase5"
+  ],
+  "phase_metrics": {
+    "phase0": {
+      "requests": 3,
+      "urls_added": 0,
+      "elapsed_sec": 2.13
+    },
+    "phase1": {
+      "requests": 0,
+      "urls_added": 7,
+      "elapsed_sec": 2.54
+    },
+    "phase2": {
+      "requests": 6,
+      "urls_added": 0,
+      "js_files_analyzed": 5,
+      "endpoints_found": 0,
+      "elapsed_sec": 3.0
+    },
+    "phase3": {
+      "skipped": true,
+      "reason": "tool_unavailable"
+    },
+    "phase4": {
+      "skipped": true
+    },
+    "phase5": {
+      "unique_forms": 1,
+      "unique_params": 0,
+      "high_priority_params": 0,
+      "elapsed_sec": 0.0
+    }
+  },
+  "stop_reason": "COMPLETED",
+  "phase_stop_reasons": {
+    "phase0": "COMPLETED",
+    "phase1": "COMPLETED",
+    "phase2": "COMPLETED",
+    "phase3": "TOOL_UNAVAILABLE",
+    "phase4": "SKIPPED",
+    "phase5": "COMPLETED"
+  },
+  "discovery_rounds": 1,
+  "round_metrics": [
+    {
+      "round": 1,
+      "urls_before": 0,
+      "urls_after": 7,
+      "new_urls": 7,
+      "gain_pct": 1.0
+    }
+  ],
+  "scan_strategy": {
+    "detected_techs": [
+      "nginx",
+      "angular"
+    ],
+    "matched_strategies": [
+      "angular"
+    ],
+    "adaptive_paths_count": 13,
+    "priority_checks": [
+      "config_exposure",
+      "source_maps",
+      "api_routes"
+    ],
+    "force_headless": true,
+    "max_recursive_rounds": 1
+  },
+  "elapsed_seconds": 76.14
+}

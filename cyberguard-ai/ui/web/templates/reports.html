@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block title %}📑 التقارير — CyberGuard-AI{% endblock %}
+
+{% block content %}
+<div class="view-section">
+    <header class="page-header mb-10">
+        <h1>📑 التقارير</h1>
+        <p class="text-muted">جميع تقارير الفحص المحفوظة في النظام — ابحث وفلتر واستعرض.</p>
+    </header>
+
+    <!-- Stats Summary -->
+    <section class="stats-row" style="margin-bottom: 2rem;">
+        <div class="glass-card stat-card">
+            <span class="stat-label">📋 إجمالي التقارير</span>
+            <span class="stat-value" id="reports-total">{{ reports|length if reports else 0 }}</span>
+        </div>
+        <div class="glass-card stat-card critical-card">
+            <span class="stat-label">🔴 تقارير حرجة</span>
+            <span class="stat-value" id="reports-critical">—</span>
+        </div>
+        <div class="glass-card stat-card accuracy-card">
+            <span class="stat-label">📅 آخر تقرير</span>
+            <span class="stat-value" style="font-size: 1.2rem; color: var(--success);" id="reports-latest">
+                {% if reports %}{{ reports[0].created|default('—') }}{% else %}—{% endif %}
+            </span>
+        </div>
+    </section>
+
+    <!-- Search & Filter -->
+    <div class="glass-card" style="margin-bottom: 1.5rem; padding: 1rem 1.5rem;">
+        <div class="flex gap-4 items-center" style="flex-wrap: wrap;">
+            <div class="form-group" style="margin-bottom: 0; flex: 1; min-width: 200px;">
+                <input type="text" id="search-reports" placeholder="🔍 ابحث عن هدف أو اسم حزمة..." style="margin: 0;">
+            </div>
+            <div class="form-group" style="margin-bottom: 0; min-width: 150px;">
+                <select id="filter-severity">
+                    <option value="">جميع المستويات</option>
+                    <option value="critical">🔴 حرجة</option>
+                    <option value="high">🟠 عالية</option>
+                    <option value="medium">🟡 متوسطة</option>
+                    <option value="low">🟢 منخفضة</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reports Grid -->
+    {% if reports %}
+    <div class="reports-grid" id="reports-grid">
+        {% for r in reports %}
+        <div class="report-card glass-card" data-target="{{ r.target|default('') }}"
+            data-pack="{{ r.pack_name|default('') }}">
+            <div class="rc-header">
+                <div class="rc-target">🎯 {{ r.target|default('Report #' ~ loop.index) }}</div>
+                <div class="rc-pack">📦 {{ r.pack_name }}</div>
+            </div>
+            <div class="rc-meta">
+                <div class="rc-date">📅 {{ r.created }}</div>
+                <div class="rc-actions">
+                    <a href="{{ r.url }}" class="primary"
+                        style="padding: 0.5rem 0.8rem; border-radius: 8px; text-decoration: none; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 0.3rem;">
+                        📄 عرض التقرير
+                    </a>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="glass-card" style="padding:3rem;text-align:center;">
+        <p class="text-muted" style="font-size:1.2rem;">📋 لا توجد تقارير محفوظة بعد.</p>
+        <p class="text-muted">ابدأ فحصاً جديداً من لوحة التحكم لإنشاء تقرير.</p>
+    </div>
+    {% endif %}
+</div>
+
+<script>
+    // Client-side search & filter
+    document.addEventListener('DOMContentLoaded', () => {
+        const searchInput = document.getElementById('search-reports');
+        const filterSelect = document.getElementById('filter-severity');
+        const cards = document.querySelectorAll('.report-card');
+
+        function filterReports() {
+            const query = (searchInput?.value || '').toLowerCase();
+            const severity = filterSelect?.value || '';
+            cards.forEach(card => {
+                const target = (card.dataset.target || '').toLowerCase();
+                const pack = (card.dataset.pack || '').toLowerCase();
+                const matchQuery = !query || target.includes(query) || pack.includes(query);
+                card.style.display = matchQuery ? '' : 'none';
+            });
+        }
+
+        searchInput?.addEventListener('input', filterReports);
+        filterSelect?.addEventListener('change', filterReports);
+    });
+</script>
+{% endblock %}

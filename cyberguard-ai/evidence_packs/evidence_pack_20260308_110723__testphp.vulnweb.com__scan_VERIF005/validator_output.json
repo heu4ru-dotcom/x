@@ -1,0 +1,44 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-08T11:08:09.991123",
+    "target": "http://testphp.vulnweb.com/",
+    "input_summary": {
+        "count": 6,
+        "sources": [
+            "security_headers_analyzer",
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=3df2069e925f773d69dcbde03a230fb8bf36e69444258b4cd5d2b4670afa57b8",
+            "raw_outputs/rt1_security_headers.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 6,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 1,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 1
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "5.6.40",
+                "reason": "Token '5.6.40' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": [
+            {
+                "id": "C-0",
+                "title": "Open Port: 80",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            }
+        ]
+    }
+}

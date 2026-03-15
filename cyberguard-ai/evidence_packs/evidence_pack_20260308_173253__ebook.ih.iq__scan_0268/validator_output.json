@@ -1,0 +1,39 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-08T17:40:08.888933",
+    "target": "http://ebook.ih.iq",
+    "input_summary": {
+        "count": 2,
+        "sources": [
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=8a53b25f515ba2ef1bcaf33ef9c9511fdef714aedabbf1fb6ca96777eed1ea2d"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 2,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 2,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "12-12",
+                "reason": "Token '12-12' found in report but NOT in evidence or schema fields (Hallucination)."
+            },
+            {
+                "token": "34-34",
+                "reason": "Token '34-34' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": []
+    }
+}

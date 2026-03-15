@@ -1,0 +1,76 @@
+{
+    "pack_id": "evidence_pack_20260224_164741",
+    "scan_id": "Scan #33",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-02-24T13:47:46.909850+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-02-24T13:47:55.136059+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-02-24T13:47:55.137581+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-02-24T13:48:03.472643+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "SKIPPED",
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)",
+            "ts": "2026-02-24T13:48:03.475646+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "SKIPPED",
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)",
+            "ts": "2026-02-24T13:48:03.485889+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "SKIPPED",
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)",
+            "ts": "2026-02-24T13:48:03.494998+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "SKIPPED",
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)",
+            "ts": "2026-02-24T13:48:03.503174+00:00"
+        }
+    ],
+    "skip_map": {
+        "RT2": {
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)"
+        },
+        "RT3": {
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)"
+        },
+        "RT4": {
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)"
+        },
+        "RT5": {
+            "reason": "STOPPED_BY_GATE (NO_SURFACE_AFTER_RECON)"
+        }
+    },
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "STOPPED",
+    "updated_at": "2026-02-24T13:48:03.566574+00:00",
+    "error": null,
+    "termination_reason": "NO_SURFACE_AFTER_RECON",
+    "error_code": null,
+    "error_summary": null
+}

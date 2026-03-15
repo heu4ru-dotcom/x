@@ -1,0 +1,30 @@
+{
+  "js_css": [
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/controllers/controllers.js",
+      "type": "js",
+      "size": 2582
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/post.js",
+      "type": "js",
+      "size": 3319
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/libs/sessvars.js",
+      "type": "js",
+      "size": 8869
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/app.js",
+      "type": "js",
+      "size": 1884
+    },
+    {
+      "url": "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "type": "js",
+      "size": 723
+    }
+  ],
+  "sourcemaps": []
+}

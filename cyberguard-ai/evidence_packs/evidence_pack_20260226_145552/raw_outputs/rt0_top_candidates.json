@@ -1,0 +1,42 @@
+[
+  {
+    "url": "http://testhtml5.vulnweb.com/login",
+    "base_url": "http://testhtml5.vulnweb.com/login",
+    "param": "username",
+    "value": "",
+    "method": "POST",
+    "is_form": true,
+    "is_hidden": false,
+    "param_location": "form_input",
+    "evidence_refs": [
+      "http://testhtml5.vulnweb.com"
+    ],
+    "discovered_on": "http://testhtml5.vulnweb.com",
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "http://testhtml5.vulnweb.com/login"
+  },
+  {
+    "url": "http://testhtml5.vulnweb.com/login",
+    "base_url": "http://testhtml5.vulnweb.com/login",
+    "param": "password",
+    "value": "",
+    "method": "POST",
+    "is_form": true,
+    "is_hidden": false,
+    "param_location": "form_input",
+    "evidence_refs": [
+      "http://testhtml5.vulnweb.com"
+    ],
+    "discovered_on": "http://testhtml5.vulnweb.com",
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "http://testhtml5.vulnweb.com/login"
+  }
+]

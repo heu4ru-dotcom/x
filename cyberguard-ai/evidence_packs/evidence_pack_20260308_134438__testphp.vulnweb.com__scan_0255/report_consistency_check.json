@@ -1,0 +1,13 @@
+{
+    "finalized_findings_count": 5,
+    "reportable_findings_count": 0,
+    "report_markdown_count": 0,
+    "findings_titles": [],
+    "report_titles": [],
+    "missing_titles": [],
+    "extra_titles": [],
+    "findings_severity_distribution": {},
+    "report_severity_distribution": {},
+    "match_status": true,
+    "generation_timestamp": "2026-03-08T10:45:19.067237+00:00"
+}

@@ -1,0 +1,24 @@
+{
+    "pack_id": "evidence_pack_20260223_184558",
+    "scan_id": "Scan #16",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-02-23T15:46:03.513461+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-02-23T16:39:38.793438+00:00",
+    "error": "Layer 3 structural integrity failed: missing report_final.md",
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

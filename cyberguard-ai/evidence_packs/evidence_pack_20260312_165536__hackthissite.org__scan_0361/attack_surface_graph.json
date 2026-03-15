@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "node_type": "host",
+      "node_id": "8726c8b1b28cc7cf",
+      "label": "hackthissite.org",
+      "properties": {},
+      "source_phase": "RT0",
+      "source_tool": "scan_engine",
+      "discovered_at": "2026-03-12T13:57:47.339565+00:00",
+      "hostname": "hackthissite.org",
+      "ip": "hackthissite.org",
+      "os_guess": ""
+    },
+    {
+      "node_type": "port",
+      "node_id": "9f0ab2afe74095c2",
+      "label": "80/tcp",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T14:01:22.977747+00:00",
+      "host_id": "8726c8b1b28cc7cf",
+      "port_number": 80,
+      "protocol": "tcp",
+      "state": "open"
+    },
+    {
+      "node_type": "service",
+      "node_id": "cafb544db99900e6",
+      "label": "http 443/tcp open  https",
+      "properties": {},
+      "source_phase": "RT1",
+      "source_tool": "nmap_scripts_safe",
+      "discovered_at": "2026-03-12T14:01:22.977747+00:00",
+      "port_id": "9f0ab2afe74095c2",
+      "service_name": "http",
+      "version": "443/tcp open  https",
+      "banner": ""
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "8726c8b1b28cc7cf",
+      "target_id": "9f0ab2afe74095c2",
+      "edge_type": "HOSTS_PORT",
+      "properties": {}
+    },
+    {
+      "source_id": "9f0ab2afe74095c2",
+      "target_id": "cafb544db99900e6",
+      "edge_type": "RUNS_SERVICE",
+      "properties": {}
+    }
+  ],
+  "stats": {
+    "node_count": 3,
+    "edge_count": 2
+  }
+}

@@ -1,0 +1,77 @@
+{
+    "pack_id": "evidence_pack_20260224_171159",
+    "scan_id": "Scan #41",
+    "scan_notes": "",
+    "target": "http://testphp.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-02-24T14:12:05.072390+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-02-24T14:12:13.708841+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-02-24T14:12:13.711526+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-02-24T14:12:22.181271+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-02-24T14:12:22.183803+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-02-24T14:12:26.526112+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "SKIPPED",
+            "reason": "STOPPED_BY_GATE (NO_DISCOVERY_ARTIFACTS)",
+            "ts": "2026-02-24T14:12:26.528665+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "SKIPPED",
+            "reason": "STOPPED_BY_GATE (NO_DISCOVERY_ARTIFACTS)",
+            "ts": "2026-02-24T14:12:26.539054+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "SKIPPED",
+            "reason": "STOPPED_BY_GATE (NO_DISCOVERY_ARTIFACTS)",
+            "ts": "2026-02-24T14:12:26.549098+00:00"
+        }
+    ],
+    "skip_map": {
+        "RT3": {
+            "reason": "STOPPED_BY_GATE (NO_DISCOVERY_ARTIFACTS)"
+        },
+        "RT4": {
+            "reason": "STOPPED_BY_GATE (NO_DISCOVERY_ARTIFACTS)"
+        },
+        "RT5": {
+            "reason": "STOPPED_BY_GATE (NO_DISCOVERY_ARTIFACTS)"
+        }
+    },
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "STOPPED",
+    "updated_at": "2026-02-24T14:12:26.631873+00:00",
+    "error": null,
+    "termination_reason": "NO_DISCOVERY_ARTIFACTS",
+    "error_code": null,
+    "error_summary": null
+}

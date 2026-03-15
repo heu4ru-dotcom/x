@@ -1,0 +1,24 @@
+{
+    "pack_id": "evidence_pack_20260301_115002__testhtml5.vulnweb.com__scan_0203",
+    "scan_id": "0203",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-01T08:50:05.811543+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-01T08:50:11.296585+00:00",
+    "error": "cannot access local variable 'rt0_param_templates' where it is not associated with a value",
+    "termination_reason": null,
+    "error_code": null,
+    "error_summary": null
+}

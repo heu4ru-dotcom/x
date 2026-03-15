@@ -1,0 +1,13 @@
+{
+    "by_type": {
+        "PORT_OPEN": 2,
+        "HTTP_STATUS": 1,
+        "HTTP_HEADER": 1
+    },
+    "by_confidence": {
+        "CONFIRMED": 4,
+        "LIKELY": 0,
+        "UNCONFIRMED": 0
+    },
+    "termination_code": "SUCCESS"
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CyberGuard-AI{% endblock %}</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <!-- CSRF meta tag for JS fetch calls (Double-Submit Cookie pattern) -->
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    {% block head %}{% endblock %}
+</head>
+
+<body>
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="nav-brand">🛡️ <span>CyberGuard</span></div>
+        <button id="mobile-menu-toggle" class="btn-ghost">☰</button>
+    </header>
+
+    <div class="app-layout">
+        <!-- Main Content (Left in RTL) -->
+        <main class="main-content">
+            <div class="container">
+                {% block content %}{% endblock %}
+            </div>
+        </main>
+
+        <!-- Sidebar (Right in RTL) -->
+        <aside class="sidebar" id="app-sidebar">
+            <div class="nav-brand">🛡️ <span>CyberGuard</span></div>
+
+            <a href="/profile" class="user-card-link {% if active_page == 'profile' %}active{% endif %}" style="text-decoration: none;">
+                <div class="user-card glass-card p-4 mb-8" style="border-radius: 20px; transition: all 0.3s ease; border: 1px solid rgba(255, 255, 255, 0.08);">
+                    <div class="avatar-initials" id="user-avatar-initials" style="width: 48px; height: 48px; font-size: 1.25rem; background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);">CG</div>
+                    <div class="user-info mr-3">
+                        <h3 id="user-fullname-disp" class="text-white font-bold mb-0" style="font-size: 0.95rem;">Loading...</h3>
+                        <small id="user-username-disp" class="text-muted" style="font-size: 0.75rem;">@...</small>
+                    </div>
+                </div>
+            </a>
+
+            <nav class="sidebar-nav flex flex-col gap-2">
+                <p class="nav-label text-muted mb-3 mt-4 uppercase text-xxs font-black tracking-widest opacity-60">الرئيسية</p>
+                <a href="/analytics" id="nav-analytics" class="nav-item {% if active_page == 'analytics' %}active{% endif %}">
+                    <span class="icon ml-2">📊</span> الرئيسية
+                </a>
+                <a href="/unified-dashboard" id="nav-dashboard"
+                    class="nav-item {% if active_page in ['dashboard', 'unified', 'redteam'] %}active{% endif %}">
+                    <span class="icon ml-2">🛡️</span> لوحة التحكم
+                </a>
+
+                <a href="{{ reporting_url }}" id="nav-reports"
+                    class="nav-item {% if active_page == 'reports' %}active{% endif %}">
+                    <span class="icon ml-2">📑</span> نظام التقارير
+                </a>
+
+                <p class="nav-label text-muted mb-3 mt-6 uppercase text-xxs font-black tracking-widest opacity-60">النظام</p>
+                <a href="/admin" id="nav-admin" class="nav-item hidden {% if active_page == 'admin' %}active{% endif %}">
+                    <span class="icon ml-2">⚙️</span> الإدارة
+                </a>
+                <a href="/settings" id="nav-settings" class="nav-item {% if active_page == 'settings' %}active{% endif %}">
+                    <span class="icon ml-2">🔧</span> الإعدادات
+                </a>
+            </nav>
+
+            <div class="sidebar-footer mt-auto pt-6 border-t border-border">
+                <button class="notification-bell" id="notification-bell">
+                    🔔 الإشعارات
+                    <span class="notification-count hidden" id="notification-count">0</span>
+                </button>
+                <button id="theme-toggle" class="btn-ghost w-full justify-start gap-2">
+                    🌓 وضع المظهر
+                </button>
+                <a href="#" id="logout-btn" class="btn-ghost text-danger w-full justify-start gap-2 mt-2">
+                    🚪 تسجيل الخروج
+                </a>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Generic Modals / Toasts -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="/static/js/layout.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+
+</html>

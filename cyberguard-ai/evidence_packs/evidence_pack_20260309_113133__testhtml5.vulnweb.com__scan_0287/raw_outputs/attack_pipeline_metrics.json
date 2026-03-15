@@ -1,0 +1,22 @@
+{
+  "promoted_attack_candidates_count": 5,
+  "executed_attacks_count": 4,
+  "sqlmap_candidates_count": 4,
+  "lightweight_http_probe_count": 0,
+  "candidates_by_type": {
+    "echo_test": 5,
+    "sqli": 5,
+    "xss": 5
+  },
+  "attacks_by_endpoint": {
+    "/ajax/like": 1,
+    "/login": 2,
+    "/ajax/popular": 1,
+    "/ajax/latest": 1
+  },
+  "attack_findings_before_rt5": 0,
+  "attack_sources_summary": {
+    "fuzzing_engine": 0,
+    "sqlmap": 4
+  }
+}

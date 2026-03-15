@@ -1,0 +1,66 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-03T14:52:45.482768",
+    "target": "https://google.com",
+    "input_summary": {
+        "count": 6,
+        "sources": [
+            "security_headers_analyzer",
+            "nmap"
+        ],
+        "file_refs": [
+            "rt1_nmap_safe.txt tool=nmap_scripts_safe sha256=f04d68e43a70a2655f97b2c18b08d14175bd8f234372034ddce4396d38b05933",
+            "raw_outputs/rt1_security_headers.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": true,
+        "validated_ok": 2,
+        "validated_fail": 4,
+        "integrity_fail_ratio": 0.6666666666666666,
+        "hallucination_violations_count": 0,
+        "evidence_mismatches_count": 4,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 2
+    },
+    "violations": {
+        "hallucinations": [],
+        "evidence_mismatches": [
+            {
+                "id": "C-2",
+                "snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-3",
+                "snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-4",
+                "snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            },
+            {
+                "id": "C-5",
+                "snippet": "HTTP/2 301\nlocation: \u001b]8;;https://www.google.com/\u001b\\https://www.google.com/\n\u001b]8;;\u001b\\content-type: text/html; charset=UTF-8\ncontent-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-hauB_kE65rI7wo8ylXCsEg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\nreporting-endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=dMumafbCFcvc5OUP2r6WkQ0&cad=crash&error=Page%20Crash&jsel=1&bver=2385&dpf=AzLbHFRzExWETF8YPPbHdS3DKUUiuXdwqL9jOrGpQ8o\"\ndate: Tue, 03 Mar 2026 11:52:20 GMT\nexpires: Thu, 02 Apr 2026 11:52:20 GMT\ncache-control: public, max-age=2592000\nserver: gws\ncontent-length: 220\nx-xss-protection: 0\nx-frame-options: SAMEORIGIN\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+                "reason": "Evidence snippet is NOT a verbatim substring of any raw output file (normalized)."
+            }
+        ],
+        "mojibake": [],
+        "c9_evidence_gate": [
+            {
+                "id": "C-0",
+                "title": "Open Port: 80",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            },
+            {
+                "id": "C-1",
+                "title": "Open Port: 443",
+                "confidence": "CONFIRMED",
+                "reason": "C9: CONFIRMED finding lacks reproduction_steps (should be LIKELY or LEAD)"
+            }
+        ]
+    }
+}

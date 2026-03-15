@@ -1,0 +1,9 @@
+{
+    "rt_phase": "RT0",
+    "progress": 5,
+    "last_action": "Initializing Evidence Pack",
+    "status": "RUNNING",
+    "scan_id": "aaaa1111",
+    "timestamp": "2026-02-26T19:36:26.567021",
+    "pack_id": "evidence_pack_20260226_193626__example.com__scan_aaaa1111"
+}

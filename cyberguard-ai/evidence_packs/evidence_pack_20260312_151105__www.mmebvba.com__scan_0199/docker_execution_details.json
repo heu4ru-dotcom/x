@@ -1,0 +1,98 @@
+[
+    {
+        "task_id": "rt1_security_headers",
+        "tool": "curl_security_headers",
+        "phase": "RT1",
+        "stdout": "HTTP/1.1 403 Forbidden\r\r\n\u001b[1mDate\u001b[0m: Thu, 12 Mar 2026 12:11:15 GMT\r\r\n\u001b[1mServer\u001b[0m: Apache\r\r\n\u001b[1mContent-Type\u001b[0m: text/html; charset=iso-8859-1\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:20.427059",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_security_headers"
+    },
+    {
+        "task_id": "rt1_robots_fetch",
+        "tool": "curl_robots",
+        "phase": "RT1",
+        "stdout": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\r\n<html><head>\r\n<title>403 Forbidden</title>\r\n</head><body>\r\n<h1>Forbidden</h1>\r\n<p>You don't have permission to access this resource.</p>\r\n</body></html>\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:20.427059",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_robots_fetch"
+    },
+    {
+        "task_id": "rt1_sitemap_fetch",
+        "tool": "curl_sitemap",
+        "phase": "RT1",
+        "stdout": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\r\n<html><head>\r\n<title>403 Forbidden</title>\r\n</head><body>\r\n<h1>Forbidden</h1>\r\n<p>You don't have permission to access this resource.</p>\r\n</body></html>\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:20.427591",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_sitemap_fetch"
+    },
+    {
+        "task_id": "rt1_nmap_safe",
+        "tool": "nmap_scripts_safe",
+        "phase": "RT1",
+        "stdout": "Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-12 12:11 +0000\r\nNmap scan report for www.mmebvba.com (31.3.96.40)\r\nHost is up (0.030s latency).\r\n\r\nPORT    STATE SERVICE\r\n80/tcp  open  http\r\n|_http-title: Did not follow redirect to https://www.mmebvba.com/\r\n| http-headers: \r\n|   Date: Thu, 12 Mar 2026 12:11:19 GMT\r\n|   Server: Apache\r\n|   Location: https://www.mmebvba.com/\r\n|   Content-Length: 232\r\n|   Connection: close\r\n|   Content-Type: text/html; charset=iso-8859-1\r\n|   \r\n|_  (Request type: GET)\r\n443/tcp open  https\r\n|_http-title: 400 Bad Request\r\n| http-headers: \r\n|   Date: Thu, 12 Mar 2026 12:11:20 GMT\r\n|   Server: Apache\r\n|   Content-Length: 362\r\n|   Connection: close\r\n|   Content-Type: text/html; charset=iso-8859-1\r\n|   \r\n|_  (Request type: GET)\r\n| ssl-cert: Subject: commonName=mmebv.be\r\n| Subject Alternative Name: DNS:mmebv.be, DNS:mmebv.com, DNS:mmebvba.com, DNS:mmesec.be, DNS:mmesec.com, DNS:www.mmebv.be, DNS:www.mmebv.com, DNS:www.mmebvba.com, DNS:www.mmesec.be, DNS:www.mmesec.com\r\n| Issuer: commonName=R13/organizationName=Let's Encrypt/countryName=US\r\n| Public Key type: rsa\r\n| Public Key bits: 2048\r\n| Signature Algorithm: sha256WithRSAEncryption\r\n| Not valid before: 2026-02-02T10:38:25\r\n| Not valid after:  2026-05-03T10:38:24\r\n| MD5:     3dd2 a13e 5287 acbb 7e75 06a4 02a5 9e7b\r\n| SHA-1:   ab3e d8dc c755 af23 1b2c 01d7 a51a 94fe 6232 586a\r\n|_SHA-256: a5c8 90a7 b14b 33e6 b3bb 3be4 b97c 3bd3 2163 950c bd00 44b9 2f68 9d3a c870 ae24\r\n\r\nNmap done: 1 IP address (1 host up) scanned in 3.84 seconds\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:20.427591",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_nmap_safe"
+    },
+    {
+        "task_id": "rt2_http_options",
+        "tool": "curl_options",
+        "phase": "RT2",
+        "stdout": "HTTP/1.1 403 Forbidden\r\r\n\u001b[1mDate\u001b[0m: Thu, 12 Mar 2026 12:11:24 GMT\r\r\n\u001b[1mServer\u001b[0m: Apache\r\r\n\u001b[1mContent-Length\u001b[0m: 199\r\r\n\u001b[1mContent-Type\u001b[0m: text/html; charset=iso-8859-1\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:25.761175",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_http_options"
+    },
+    {
+        "task_id": "rt2_admin_head",
+        "tool": "curl_auth_check",
+        "phase": "RT2",
+        "stdout": "HTTP/1.1 403 Forbidden\r\r\n\u001b[1mDate\u001b[0m: Thu, 12 Mar 2026 12:11:24 GMT\r\r\n\u001b[1mServer\u001b[0m: Apache\r\r\n\u001b[1mContent-Type\u001b[0m: text/html; charset=iso-8859-1\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:25.761175",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_admin_head"
+    },
+    {
+        "task_id": "rt2_login_head",
+        "tool": "curl_login_check",
+        "phase": "RT2",
+        "stdout": "HTTP/1.1 403 Forbidden\r\r\n\u001b[1mDate\u001b[0m: Thu, 12 Mar 2026 12:11:25 GMT\r\r\n\u001b[1mServer\u001b[0m: Apache\r\r\n\u001b[1mContent-Type\u001b[0m: text/html; charset=iso-8859-1\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:25.761175",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_login_head"
+    },
+    {
+        "task_id": "rt2_home_html",
+        "tool": "curl_home_body",
+        "phase": "RT2",
+        "stdout": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\r\n<html><head>\r\n<title>403 Forbidden</title>\r\n</head><body>\r\n<h1>Forbidden</h1>\r\n<p>You don't have permission to access this resource.</p>\r\n</body></html>\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T15:11:25.761175",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_home_html"
+    }
+]

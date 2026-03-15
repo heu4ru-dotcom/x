@@ -1,0 +1,22 @@
+[
+  {
+    "type": "host_fingerprint",
+    "metadata": {
+      "host": "testhtml5.vulnweb.com",
+      "type": "fingerprint",
+      "item_type": "host_fingerprint",
+      "timestamp": "2026-02-25T22:19:26.951681+00:00"
+    },
+    "reason": "Stored host_fingerprint for future discovery reference"
+  },
+  {
+    "type": "endpoint_patterns",
+    "metadata": {
+      "host": "testhtml5.vulnweb.com",
+      "type": "js_endpoints",
+      "item_type": "endpoint_patterns",
+      "timestamp": "2026-02-25T22:19:33.312995+00:00"
+    },
+    "reason": "Stored endpoint_patterns for future discovery reference"
+  }
+]

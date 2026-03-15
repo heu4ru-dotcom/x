@@ -1,0 +1,18 @@
+{
+    "claims": [
+        {
+            "title": "Open Port: 21 (tcpwrapped)",
+            "evidence_snippet": "21/tcp open tcpwrapped",
+            "status": "suspected",
+            "tool": "nmap",
+            "evidence_source_type": "tool_generated"
+        },
+        {
+            "title": "Open Port: 22 (tcpwrapped)",
+            "evidence_snippet": "22/tcp open tcpwrapped",
+            "status": "suspected",
+            "tool": "nmap",
+            "evidence_source_type": "tool_generated"
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "validator_version": "4.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-02-11T18:16:36.434716",
+    "target": "kf.iq",
+    "validation_summary": {
+        "all_pass": false,
+        "hallucination_violations_count": 2,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "product": "Target",
+                "reason": "Product/Service 'Target' found in report but NOT in evidence or allowlist."
+            },
+            {
+                "product": "Solaris",
+                "reason": "Product/Service 'Solaris' found in report but NOT in evidence or allowlist."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": []
+    }
+}

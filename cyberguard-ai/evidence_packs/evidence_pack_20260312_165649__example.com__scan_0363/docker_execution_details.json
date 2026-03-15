@@ -1,0 +1,98 @@
+[
+    {
+        "task_id": "rt1_security_headers",
+        "tool": "curl_security_headers",
+        "phase": "RT1",
+        "stdout": "HTTP/2 200 \r\r\n\u001b[1mdate\u001b[0m: Thu, 12 Mar 2026 13:57:53 GMT\r\r\n\u001b[1mcontent-type\u001b[0m: text/html\r\r\n\u001b[1mcf-ray\u001b[0m: 9db34f83bebde321-IST\r\r\n\u001b[1mlast-modified\u001b[0m: Wed, 11 Mar 2026 19:08:51 GMT\r\r\n\u001b[1mallow\u001b[0m: GET, HEAD\r\r\n\u001b[1maccept-ranges\u001b[0m: bytes\r\r\n\u001b[1mage\u001b[0m: 12042\r\r\n\u001b[1mcf-cache-status\u001b[0m: HIT\r\r\n\u001b[1mserver\u001b[0m: cloudflare\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:57:56.980152",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_security_headers"
+    },
+    {
+        "task_id": "rt1_robots_fetch",
+        "tool": "curl_robots",
+        "phase": "RT1",
+        "stdout": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more</a></p></div></body></html>\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:57:56.980671",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_robots_fetch"
+    },
+    {
+        "task_id": "rt1_sitemap_fetch",
+        "tool": "curl_sitemap",
+        "phase": "RT1",
+        "stdout": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more</a></p></div></body></html>\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:57:56.980671",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_sitemap_fetch"
+    },
+    {
+        "task_id": "rt1_nmap_safe",
+        "tool": "nmap_scripts_safe",
+        "phase": "RT1",
+        "stdout": "Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-12 13:57 +0000\r\nNmap scan report for example.com (104.18.27.120)\r\nHost is up (0.020s latency).\r\nOther addresses for example.com (not scanned): 104.18.26.120 2606:4700::6812:1a78 2606:4700::6812:1b78\r\n\r\nPORT    STATE SERVICE\r\n80/tcp  open  http\r\n| http-headers: \r\n|   Date: Thu, 12 Mar 2026 13:57:57 GMT\r\n|   Content-Type: text/html\r\n|   Connection: close\r\n|   CF-RAY: 9db34f98ecefe321-IST\r\n|   Last-Modified: Wed, 11 Mar 2026 19:06:45 GMT\r\n|   Allow: GET, HEAD\r\n|   Accept-Ranges: bytes\r\n|   Age: 12051\r\n|   cf-cache-status: HIT\r\n|   Server: cloudflare\r\n|   \r\n|_  (Request type: HEAD)\r\n|_http-title: Example Domain\r\n443/tcp open  https\r\n|_http-title: Example Domain\r\n| ssl-cert: Subject: commonName=example.com\r\n| Subject Alternative Name: DNS:example.com, DNS:*.example.com\r\n| Issuer: commonName=Cloudflare TLS Issuing ECC CA 3/organizationName=SSL Corporation/countryName=US\r\n| Public Key type: ec\r\n| Public Key bits: 256\r\n| Signature Algorithm: ecdsa-with-SHA256\r\n| Not valid before: 2026-02-13T18:53:48\r\n| Not valid after:  2026-05-14T18:57:50\r\n| MD5:     eb1c 27cc fdb1 4974 bc96 9743 7918 e92c\r\n| SHA-1:   3db0 e4bf 7a32 cd49 f9ae 4efc 3453 ced1 a579 02db\r\n|_SHA-256: 7a70 788f e1f5 a90e 81f7 acbd c164 22cb 6e5d 764b e8d0 f4da 9721 ba96 74aa 8ba9\r\n| http-headers: \r\n|   Date: Thu, 12 Mar 2026 13:57:57 GMT\r\n|   Content-Type: text/html\r\n|   Connection: close\r\n|   CF-RAY: 9db34f985ba1e321-IST\r\n|   last-modified: Wed, 11 Mar 2026 19:08:51 GMT\r\n|   allow: GET, HEAD\r\n|   Accept-Ranges: bytes\r\n|   Age: 12045\r\n|   cf-cache-status: HIT\r\n|   Server: cloudflare\r\n|   \r\n|_  (Request type: HEAD)\r\n\r\nNmap done: 1 IP address (1 host up) scanned in 2.35 seconds\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:57:56.980671",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt1_nmap_safe"
+    },
+    {
+        "task_id": "rt2_http_options",
+        "tool": "curl_options",
+        "phase": "RT2",
+        "stdout": "HTTP/2 405 \r\r\n\u001b[1mdate\u001b[0m: Thu, 12 Mar 2026 13:58:42 GMT\r\r\n\u001b[1mcontent-type\u001b[0m: text/html\r\r\n\u001b[1mserver\u001b[0m: cloudflare\r\r\n\u001b[1mcf-ray\u001b[0m: 9db350b5fa33e321-IST\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:58:43.844129",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_http_options"
+    },
+    {
+        "task_id": "rt2_admin_head",
+        "tool": "curl_auth_check",
+        "phase": "RT2",
+        "stdout": "HTTP/2 404 \r\r\n\u001b[1mdate\u001b[0m: Thu, 12 Mar 2026 13:58:43 GMT\r\r\n\u001b[1mcontent-type\u001b[0m: text/html\r\r\n\u001b[1mcf-ray\u001b[0m: 9db350b88f32e321-IST\r\r\n\u001b[1mage\u001b[0m: 190\r\r\n\u001b[1mcf-cache-status\u001b[0m: HIT\r\r\n\u001b[1mserver\u001b[0m: cloudflare\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:58:43.844129",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_admin_head"
+    },
+    {
+        "task_id": "rt2_login_head",
+        "tool": "curl_login_check",
+        "phase": "RT2",
+        "stdout": "HTTP/2 404 \r\r\n\u001b[1mdate\u001b[0m: Thu, 12 Mar 2026 13:58:43 GMT\r\r\n\u001b[1mcontent-type\u001b[0m: text/html\r\r\n\u001b[1mcf-ray\u001b[0m: 9db350bafc4fe321-IST\r\r\n\u001b[1mage\u001b[0m: 190\r\r\n\u001b[1mcf-cache-status\u001b[0m: HIT\r\r\n\u001b[1mserver\u001b[0m: cloudflare\r\r\n\r\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:58:43.844129",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_login_head"
+    },
+    {
+        "task_id": "rt2_home_html",
+        "tool": "curl_home_body",
+        "phase": "RT2",
+        "stdout": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more</a></p></div></body></html>\r\n\n",
+        "stderr": "",
+        "exit_code": 0,
+        "success": false,
+        "ts": "2026-03-12T16:58:43.844129",
+        "filename": "unknown_artifact.txt",
+        "execution_id": "rt2_home_html"
+    }
+]

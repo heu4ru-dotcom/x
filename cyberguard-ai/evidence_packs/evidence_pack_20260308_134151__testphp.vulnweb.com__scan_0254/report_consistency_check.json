@@ -1,0 +1,23 @@
+{
+    "finalized_findings_count": 5,
+    "reportable_findings_count": 0,
+    "report_markdown_count": 3,
+    "findings_titles": [],
+    "report_titles": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+    ],
+    "missing_titles": [],
+    "extra_titles": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+    ],
+    "findings_severity_distribution": {},
+    "report_severity_distribution": {
+        "info": 3
+    },
+    "match_status": false,
+    "generation_timestamp": "2026-03-08T10:42:37.837624+00:00"
+}

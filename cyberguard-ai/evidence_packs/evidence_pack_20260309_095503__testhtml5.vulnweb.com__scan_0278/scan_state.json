@@ -1,0 +1,47 @@
+{
+    "pack_id": "evidence_pack_20260309_095503__testhtml5.vulnweb.com__scan_0278",
+    "scan_id": "0278",
+    "scan_notes": "",
+    "target": "http://testhtml5.vulnweb.com",
+    "rt_phase": "RT2",
+    "rt_label": "Enumeration",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-09T06:55:39.676597+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-09T07:08:48.227923+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-09T07:08:48.237238+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-09T07:10:42.406206+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-09T07:10:42.415722+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-09T07:12:06.711814+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 65,
+    "last_action": "Scan Complete",
+    "status": "FAILED",
+    "updated_at": "2026-03-09T07:15:28.938344+00:00",
+    "error": "'TrafficBudget' object has no attribute 'used'",
+    "termination_reason": null
+}

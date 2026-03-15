@@ -1,0 +1,2 @@
+{"event_id": "63367edc-4b58-4117-bea3-7cd5a672f44c", "session_id": 196, "ts": "2026-03-12T11:13:06.649381+00:00", "type": "session_started", "phase": "RT0", "message": "Starting scan session for https://www.mmebvba.com/", "severity": "INFO", "meta": {"model": "llama3.3:70b", "red_team": true}}
+{"event_id": "a46fb699-cfd1-41e9-901d-b963bf9f9b3c", "session_id": 196, "ts": "2026-03-12T11:13:13.618067+00:00", "type": "scan_failed", "phase": "ERROR", "message": "Scan workflow crashed: 'NoneType' object has no attribute 'group'", "severity": "ERROR", "meta": {}}

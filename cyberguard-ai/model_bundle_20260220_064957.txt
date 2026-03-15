@@ -1,0 +1,2107 @@
+﻿
+==== REPO ROOT ====
+
+RepoRoot: G:\shanon ai agent\cyberguard-ai
+LatestPack: G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_064454
+PackName: evidence_pack_20260220_064454
+Timestamp: 2026-02-20T06:49:57.7821481+03:00
+
+==== ROOT LOGS (tails) ====
+
+---- G:\shanon ai agent\cyberguard-ai\scan_error.log (tail 250) ----
+python : 2026-02-11 10:50:47,212 - EvidenceScanner - INFO - Starting deep scan on kf.iq with evidence collection...
+At line:1 char:1
++ python scripts/run_evidence_scan.py kf.iq 2>scan_error.log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-02-11 10:5...e collection...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-02-11 10:50:47,374 - core.model_loader - INFO - GPU detected: NVIDIA GeForce RTX 5090 (31.84 GB)
+2026-02-11 10:50:47,378 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-11 10:50:47,591 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:50:47,592 - core.model_loader - INFO - Ollama model qwen2.5:7b loaded successfully
+2026-02-11 10:50:47,592 - core.latent_mas - INFO - Initialized agent: Planner (role: Security Testing Strategist and 
+Planner)
+2026-02-11 10:50:47,592 - core.latent_mas - INFO - Initialized agent: Scanner (role: Vulnerability Scanner and Data 
+Collector)
+2026-02-11 10:50:47,655 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                
+     https://docs.trychroma.com/telemetry for more information.
+2026-02-11 10:50:47,710 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-11 10:50:47,721 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-11 10:50:47,721 - core.latent_mas - INFO - Initialized agent: Critic (role: Security Analyst and Vulnerability 
+Evaluator)
+2026-02-11 10:50:47,731 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-11 10:50:47,731 - core.latent_mas - INFO - Initialized agent: Solver (role: Technical Writer and Remediation 
+Expert)
+2026-02-11 10:50:47,731 - core.latent_mas - INFO - LatentMAS system initialized
+2026-02-11 10:50:47,733 - core.latent_mas - INFO - Starting sequential collaboration with 4 agents
+2026-02-11 10:50:47,733 - core.latent_mas - INFO - Agent 1/4: Planner
+2026-02-11 10:50:47,733 - core.latent_mas - INFO - Agent Planner thinking about task...
+2026-02-11 10:50:51,234 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:50:51,234 - core.latent_mas - INFO - Agent 2/4: Scanner
+2026-02-11 10:50:51,234 - core.latent_mas - INFO - Agent Scanner thinking about task...
+2026-02-11 10:50:51,477 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:50:51,757 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: host kf.iq
+2026-02-11 10:50:54,493 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:50:54,690 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: host kf.iq
+2026-02-11 10:50:55,356 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:50:55,545 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: subfinder -d 
+kf.iq
+2026-02-11 10:50:56,657 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:50:56,850 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: nmap -sC -sV 
+-p- kf.iq
+2026-02-11 10:53:29,828 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:53:30,056 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: nmap -sC -sV 
+-p- kf.iq
+2026-02-11 10:55:55,008 - core.latent_mas - INFO - Agent 3/4: Critic
+2026-02-11 10:55:55,008 - core.latent_mas - INFO - Agent Critic thinking about task...
+2026-02-11 10:55:59,394 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:55:59,572 - storage.vector_db - INFO - Stored knowledge chunk: 0d781cfd-ed2b-40ac-b703-5eec66a9cc52
+2026-02-11 10:55:59,572 - core.latent_mas - INFO - Agent 4/4: Solver
+2026-02-11 10:55:59,573 - core.latent_mas - INFO - Agent Solver thinking about task...
+2026-02-11 10:56:06,354 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-11 10:56:06,355 - core.latent_mas - INFO - Sequential collaboration completed
+2026-02-11 10:56:06,355 - EvidenceScanner - INFO - Scan completed. Aggregating evidence...
+2026-02-11 10:56:06,469 - core.evidence_collector - INFO - Evidence pack zipped at: G:\shanon ai 
+agent\cyberguard-ai\evidence_packs\evidence_pack_20260211_105047.zip
+---- G:\shanon ai agent\cyberguard-ai\scan_execution.log (tail 250) ----
+---- G:\shanon ai agent\cyberguard-ai\latent_mas.log (tail 250) ----
+2026-02-20 06:31:50,006 - core.model_loader - INFO - GPU detected: NVIDIA GeForce RTX 5090 (31.84 GB)
+2026-02-20 06:31:50,012 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-20 06:31:50,294 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-20 06:31:50,294 - core.model_loader - INFO - Ollama model qwen2.5:7b loaded successfully
+2026-02-20 06:31:50,295 - core.latent_mas - INFO - Initialized agent: Planner (role: Security Testing Strategist and Planner)
+2026-02-20 06:31:50,295 - core.latent_mas - INFO - Initialized agent: Scanner (role: Vulnerability Scanner and Data Collector)
+2026-02-20 06:31:50,342 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-20 06:31:50,399 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:31:50,413 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:31:50,413 - core.latent_mas - INFO - Initialized agent: Critic (role: Security Analyst and Vulnerability Evaluator)
+2026-02-20 06:31:50,426 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:31:50,426 - core.latent_mas - INFO - Initialized agent: Refiner (role: Vulnerability Validation and Noise Reduction Expert)
+2026-02-20 06:31:50,426 - core.latent_mas - INFO - LatentMAS system initialized
+2026-02-20 06:31:50,426 - EvidenceScanner - INFO - Executing Layer 1 Pre-Scan Structural Gate...
+2026-02-20 06:31:50,426 - EvidenceScanner - INFO - Layer 1 Gate PASS: Structural Integrity Verified.
+2026-02-20 06:31:50,426 - EvidenceScanner - INFO - Executing Layer 4 MAS Self-Test...
+2026-02-20 06:31:50,426 - EvidenceScanner - INFO - Layer 4 Gate PASS: MAS Self-Test Verified.
+2026-02-20 06:31:50,427 - EvidenceScanner - INFO - --- STARTING PHASE RT1 ---
+2026-02-20 06:31:50,427 - EvidenceScanner - INFO - Starting Phase RT0: Route Discovery...
+2026-02-20 06:31:50,428 - core.discovery - INFO - Starting RT0 Discovery on https://kf.iq
+2026-02-20 06:31:50,429 - EvidenceScanner - ERROR - RT0 Discovery Failed: name 'canon_url' is not defined
+2026-02-20 06:31:50,430 - EvidenceScanner - INFO - Executing 4 tasks for RT1...
+2026-02-20 06:31:50,430 - EvidenceScanner - INFO - [RT1] Executing rt1_security_headers: curl -I -L -k https://kf.iq
+2026-02-20 06:31:50,434 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:31:50,486 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -I -L -k https://kf.iq
+2026-02-20 06:31:51,274 - EvidenceScanner - INFO - [RT1] Executing rt1_robots_fetch: curl -s -L -k https://kf.iq/robots.txt
+2026-02-20 06:31:51,276 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:31:51,337 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://kf.iq/robots.txt
+2026-02-20 06:31:52,005 - EvidenceScanner - INFO - [RT1] Executing rt1_sitemap_fetch: curl -s -L -k https://kf.iq/sitemap.xml
+2026-02-20 06:31:52,008 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:31:52,052 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://kf.iq/sitemap.xml
+2026-02-20 06:31:52,720 - EvidenceScanner - INFO - [RT1] Executing rt1_nmap_safe: nmap --script=http-title,http-headers,ssl-cert -p 80,443 kf.iq
+2026-02-20 06:31:52,722 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v nmap
+2026-02-20 06:31:52,777 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: nmap --script=http-title,http-headers,ssl-cert -p 80,443 kf.iq
+2026-02-20 06:31:55,495 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_security_headers (19 lines)
+2026-02-20 06:31:55,495 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_security_headers - Regex didn't match?
+2026-02-20 06:31:55,496 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_robots (1300 lines)
+2026-02-20 06:31:55,496 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_robots - Regex didn't match?
+2026-02-20 06:31:55,497 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_sitemap (1300 lines)
+2026-02-20 06:31:55,498 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_sitemap - Regex didn't match?
+2026-02-20 06:31:55,498 - agents.scanner - INFO - [DEBUG_OBS] Extracting from nmap_scripts_safe (44 lines)
+2026-02-20 06:31:55,498 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for nmap_scripts_safe
+2026-02-20 06:31:55,571 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260220_063149\raw_outputs/manifest_it1.json files=5
+2026-02-20 06:31:55,571 - EvidenceScanner - WARNING - ADAPTIVE_GATE STOP (Surface): NO_SURFACE_AFTER_RECON
+2026-02-20 06:31:55,575 - EvidenceScanner - INFO - Traffic budget snapshot saved to evidence_packs\evidence_pack_20260220_063149\traffic.json
+2026-02-20 06:31:55,655 - core.evidence_collector - INFO - Evidence pack zipped: G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_063149.zip
+2026-02-20 06:31:55,655 - EvidenceScanner - INFO - Layer 3 Gate Bypass: Scan stopped early by gate (NO_SURFACE_AFTER_RECON)
+2026-02-20 06:31:55,656 - EvidenceScanner - INFO - Layer 2/5 Gate Bypass: Scan stopped early by gate (NO_SURFACE_AFTER_RECON)
+2026-02-20 06:31:55,686 - runtimes.docker_runtime - INFO - Stopping persistent session...
+2026-02-20 06:38:40,818 - EvidenceScanner - INFO - Secure Boot: Integrity Verified.
+2026-02-20 06:38:40,819 - EvidenceScanner - INFO - Starting deep scan on 127.0.0.1 with evidence collection...
+2026-02-20 06:38:40,820 - EvidenceScanner - INFO - Target Normalized: Host=127.0.0.1, BaseURL=https://127.0.0.1
+2026-02-20 06:38:40,830 - EvidenceScanner - INFO - Starting persistent Docker session: cg_session_scan_12ca17b49af2
+2026-02-20 06:38:40,832 - runtimes.docker_runtime - INFO - Using versioned image: cyberguard-kali:v7
+2026-02-20 06:38:40,832 - runtimes.docker_runtime - INFO - Starting persistent Docker session [cyberguard-kali:v7]...
+2026-02-20 06:38:41,071 - runtimes.docker_runtime - INFO - Session started: 864f61f6721e
+2026-02-20 06:38:41,072 - EvidenceScanner - INFO - Install Approval Gate Active (Mode: auto-approve, Enabled: True)
+2026-02-20 06:38:41,072 - EvidenceScanner - INFO - Target: https://127.0.0.1
+2026-02-20 06:38:41,072 - EvidenceScanner - INFO - Pack: evidence_packs\evidence_pack_20260220_063841
+2026-02-20 06:38:41,073 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260220_063841\raw_outputs/manifest_it0.json files=1
+2026-02-20 06:38:41,073 - root - INFO - Initializing ModelLoader for qwen2.5:7b...
+2026-02-20 06:38:41,244 - core.model_loader - INFO - GPU detected: NVIDIA GeForce RTX 5090 (31.84 GB)
+2026-02-20 06:38:41,251 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-20 06:38:43,098 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-20 06:38:43,098 - core.model_loader - INFO - Ollama model qwen2.5:7b loaded successfully
+2026-02-20 06:38:43,098 - core.latent_mas - INFO - Initialized agent: Planner (role: Security Testing Strategist and Planner)
+2026-02-20 06:38:43,098 - core.latent_mas - INFO - Initialized agent: Scanner (role: Vulnerability Scanner and Data Collector)
+2026-02-20 06:38:43,141 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-20 06:38:43,188 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:38:43,201 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:38:43,202 - core.latent_mas - INFO - Initialized agent: Critic (role: Security Analyst and Vulnerability Evaluator)
+2026-02-20 06:38:43,215 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:38:43,215 - core.latent_mas - INFO - Initialized agent: Refiner (role: Vulnerability Validation and Noise Reduction Expert)
+2026-02-20 06:38:43,215 - core.latent_mas - INFO - LatentMAS system initialized
+2026-02-20 06:38:43,215 - EvidenceScanner - INFO - Executing Layer 1 Pre-Scan Structural Gate...
+2026-02-20 06:38:43,215 - EvidenceScanner - INFO - Layer 1 Gate PASS: Structural Integrity Verified.
+2026-02-20 06:38:43,215 - EvidenceScanner - INFO - Executing Layer 4 MAS Self-Test...
+2026-02-20 06:38:43,215 - EvidenceScanner - INFO - Layer 4 Gate PASS: MAS Self-Test Verified.
+2026-02-20 06:38:43,216 - EvidenceScanner - INFO - --- STARTING PHASE RT1 ---
+2026-02-20 06:38:43,216 - EvidenceScanner - INFO - Starting Phase RT0: Route Discovery...
+2026-02-20 06:38:43,218 - core.discovery - INFO - Starting RT0 Discovery on https://127.0.0.1
+2026-02-20 06:38:47,329 - EvidenceScanner - INFO - RT0 Complete: Found 0 URLs, 0 Parameters.
+2026-02-20 06:38:47,330 - EvidenceScanner - INFO - Executing 4 tasks for RT1...
+2026-02-20 06:38:47,330 - EvidenceScanner - INFO - [RT1] Executing rt1_security_headers: curl -I -L -k https://127.0.0.1
+2026-02-20 06:38:47,333 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:38:47,397 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -I -L -k https://127.0.0.1
+2026-02-20 06:38:47,483 - EvidenceScanner - INFO - [RT1] Executing rt1_robots_fetch: curl -s -L -k https://127.0.0.1/robots.txt
+2026-02-20 06:38:47,486 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:38:47,550 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://127.0.0.1/robots.txt
+2026-02-20 06:38:47,584 - EvidenceScanner - INFO - [RT1] Executing rt1_sitemap_fetch: curl -s -L -k https://127.0.0.1/sitemap.xml
+2026-02-20 06:38:47,586 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:38:47,645 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://127.0.0.1/sitemap.xml
+2026-02-20 06:38:47,708 - EvidenceScanner - INFO - [RT1] Executing rt1_nmap_safe: nmap --script=http-title,http-headers,ssl-cert -p 80,443 127.0.0.1
+2026-02-20 06:38:47,709 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v nmap
+2026-02-20 06:38:47,761 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: nmap --script=http-title,http-headers,ssl-cert -p 80,443 127.0.0.1
+2026-02-20 06:38:47,924 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_security_headers (4 lines)
+2026-02-20 06:38:47,924 - agents.scanner - INFO - [DEBUG_OBS] Found 1 observations for curl_security_headers
+2026-02-20 06:38:47,924 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_robots (3 lines)
+2026-02-20 06:38:47,924 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_robots - Regex didn't match?
+2026-02-20 06:38:47,924 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_sitemap (3 lines)
+2026-02-20 06:38:47,924 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_sitemap - Regex didn't match?
+2026-02-20 06:38:47,925 - agents.scanner - INFO - [DEBUG_OBS] Extracting from nmap_scripts_safe (10 lines)
+2026-02-20 06:38:47,925 - agents.scanner - INFO - [DEBUG_OBS] No observations found for nmap_scripts_safe - Regex didn't match?
+2026-02-20 06:38:47,944 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260220_063841\raw_outputs/manifest_it1.json files=5
+2026-02-20 06:38:47,945 - EvidenceScanner - WARNING - ADAPTIVE_GATE STOP (Surface): NO_SURFACE_AFTER_RECON
+2026-02-20 06:38:47,946 - EvidenceScanner - INFO - Traffic budget snapshot saved to evidence_packs\evidence_pack_20260220_063841\traffic.json
+2026-02-20 06:38:47,976 - core.evidence_collector - INFO - Evidence pack zipped: G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_063841.zip
+2026-02-20 06:38:47,976 - EvidenceScanner - INFO - Layer 3 Gate Bypass: Scan stopped early by gate (NO_SURFACE_AFTER_RECON)
+2026-02-20 06:38:47,976 - EvidenceScanner - INFO - Layer 2/5 Gate Bypass: Scan stopped early by gate (NO_SURFACE_AFTER_RECON)
+2026-02-20 06:38:48,307 - runtimes.docker_runtime - INFO - Stopping persistent session...
+2026-02-20 06:43:35,743 - EvidenceScanner - INFO - Secure Boot: Integrity Verified.
+2026-02-20 06:43:35,743 - EvidenceScanner - INFO - Starting deep scan on 127.0.0.1 with evidence collection...
+2026-02-20 06:43:35,751 - EvidenceScanner - INFO - Target Normalized: Host=127.0.0.1, BaseURL=https://127.0.0.1
+2026-02-20 06:43:35,763 - EvidenceScanner - INFO - Starting persistent Docker session: cg_session_scan_12ca17b49af2
+2026-02-20 06:43:35,765 - runtimes.docker_runtime - INFO - Using versioned image: cyberguard-kali:v7
+2026-02-20 06:43:35,765 - runtimes.docker_runtime - INFO - Starting persistent Docker session [cyberguard-kali:v7]...
+2026-02-20 06:43:35,947 - runtimes.docker_runtime - INFO - Session started: c999ed53c8a0
+2026-02-20 06:43:35,948 - EvidenceScanner - INFO - Install Approval Gate Active (Mode: auto-approve, Enabled: True)
+2026-02-20 06:43:35,948 - EvidenceScanner - INFO - Target: https://127.0.0.1
+2026-02-20 06:43:35,948 - EvidenceScanner - INFO - Pack: evidence_packs\evidence_pack_20260220_064335
+2026-02-20 06:43:35,949 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260220_064335\raw_outputs/manifest_it0.json files=1
+2026-02-20 06:43:35,950 - root - INFO - Initializing ModelLoader for qwen2.5:7b...
+2026-02-20 06:43:36,105 - core.model_loader - INFO - GPU detected: NVIDIA GeForce RTX 5090 (31.84 GB)
+2026-02-20 06:43:36,111 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-20 06:43:36,321 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-20 06:43:36,322 - core.model_loader - INFO - Ollama model qwen2.5:7b loaded successfully
+2026-02-20 06:43:36,322 - core.latent_mas - INFO - Initialized agent: Planner (role: Security Testing Strategist and Planner)
+2026-02-20 06:43:36,322 - core.latent_mas - INFO - Initialized agent: Scanner (role: Vulnerability Scanner and Data Collector)
+2026-02-20 06:43:36,366 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-20 06:43:36,412 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:43:36,426 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:43:36,426 - core.latent_mas - INFO - Initialized agent: Critic (role: Security Analyst and Vulnerability Evaluator)
+2026-02-20 06:43:36,438 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:43:36,438 - core.latent_mas - INFO - Initialized agent: Refiner (role: Vulnerability Validation and Noise Reduction Expert)
+2026-02-20 06:43:36,438 - core.latent_mas - INFO - LatentMAS system initialized
+2026-02-20 06:43:36,438 - EvidenceScanner - INFO - Executing Layer 1 Pre-Scan Structural Gate...
+2026-02-20 06:43:36,438 - EvidenceScanner - INFO - Layer 1 Gate PASS: Structural Integrity Verified.
+2026-02-20 06:43:36,438 - EvidenceScanner - INFO - Executing Layer 4 MAS Self-Test...
+2026-02-20 06:43:36,438 - EvidenceScanner - INFO - Layer 4 Gate PASS: MAS Self-Test Verified.
+2026-02-20 06:43:36,439 - EvidenceScanner - INFO - --- STARTING PHASE RT1 ---
+2026-02-20 06:43:36,439 - EvidenceScanner - INFO - Starting Phase RT0: Route Discovery...
+2026-02-20 06:43:36,440 - core.discovery - INFO - Starting RT0 Discovery on https://127.0.0.1
+2026-02-20 06:43:40,511 - EvidenceScanner - INFO - RT0 Complete: Found 0 URLs, 0 Parameters.
+2026-02-20 06:43:40,512 - EvidenceScanner - INFO - Executing 4 tasks for RT1...
+2026-02-20 06:43:40,512 - EvidenceScanner - INFO - [RT1] Executing rt1_security_headers: curl -I -L -k https://127.0.0.1
+2026-02-20 06:43:40,515 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:43:40,583 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -I -L -k https://127.0.0.1
+2026-02-20 06:43:40,641 - EvidenceScanner - INFO - [RT1] Executing rt1_robots_fetch: curl -s -L -k https://127.0.0.1/robots.txt
+2026-02-20 06:43:40,643 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:43:40,721 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://127.0.0.1/robots.txt
+2026-02-20 06:43:40,756 - EvidenceScanner - INFO - [RT1] Executing rt1_sitemap_fetch: curl -s -L -k https://127.0.0.1/sitemap.xml
+2026-02-20 06:43:40,758 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:43:40,825 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://127.0.0.1/sitemap.xml
+2026-02-20 06:43:40,856 - EvidenceScanner - INFO - [RT1] Executing rt1_nmap_safe: nmap --script=http-title,http-headers,ssl-cert -p 80,443 127.0.0.1
+2026-02-20 06:43:40,859 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v nmap
+2026-02-20 06:43:40,913 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: nmap --script=http-title,http-headers,ssl-cert -p 80,443 127.0.0.1
+2026-02-20 06:43:41,067 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_security_headers (4 lines)
+2026-02-20 06:43:41,068 - agents.scanner - INFO - [DEBUG_OBS] Found 1 observations for curl_security_headers
+2026-02-20 06:43:41,068 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_robots (3 lines)
+2026-02-20 06:43:41,068 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_robots - Regex didn't match?
+2026-02-20 06:43:41,068 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_sitemap (3 lines)
+2026-02-20 06:43:41,068 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_sitemap - Regex didn't match?
+2026-02-20 06:43:41,068 - agents.scanner - INFO - [DEBUG_OBS] Extracting from nmap_scripts_safe (10 lines)
+2026-02-20 06:43:41,068 - agents.scanner - INFO - [DEBUG_OBS] No observations found for nmap_scripts_safe - Regex didn't match?
+2026-02-20 06:43:41,087 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260220_064335\raw_outputs/manifest_it1.json files=5
+2026-02-20 06:43:41,088 - EvidenceScanner - WARNING - ADAPTIVE_GATE STOP (Surface): NO_SURFACE_AFTER_RECON
+2026-02-20 06:43:41,090 - EvidenceScanner - INFO - Traffic budget snapshot saved to evidence_packs\evidence_pack_20260220_064335\traffic.json
+2026-02-20 06:43:41,121 - core.evidence_collector - INFO - Evidence pack zipped: G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_064335.zip
+2026-02-20 06:43:41,123 - EvidenceScanner - INFO - Layer 3 Gate Bypass: Scan stopped early by gate (NO_SURFACE_AFTER_RECON)
+2026-02-20 06:43:41,123 - EvidenceScanner - INFO - Layer 2/5 Gate Bypass: Scan stopped early by gate (NO_SURFACE_AFTER_RECON)
+2026-02-20 06:43:41,517 - runtimes.docker_runtime - INFO - Stopping persistent session...
+2026-02-20 06:44:53,877 - EvidenceScanner - INFO - Secure Boot: Integrity Verified.
+2026-02-20 06:44:53,878 - EvidenceScanner - INFO - Starting deep scan on kf.iq with evidence collection...
+2026-02-20 06:44:53,879 - EvidenceScanner - INFO - Target Normalized: Host=kf.iq, BaseURL=https://kf.iq
+2026-02-20 06:44:53,891 - EvidenceScanner - INFO - Starting persistent Docker session: cg_session_scan_b94740da5802
+2026-02-20 06:44:53,894 - runtimes.docker_runtime - INFO - Using versioned image: cyberguard-kali:v7
+2026-02-20 06:44:53,894 - runtimes.docker_runtime - INFO - Starting persistent Docker session [cyberguard-kali:v7]...
+2026-02-20 06:44:54,072 - runtimes.docker_runtime - INFO - Session started: 205945b0eba4
+2026-02-20 06:44:54,074 - EvidenceScanner - INFO - Install Approval Gate Active (Mode: auto-approve, Enabled: True)
+2026-02-20 06:44:54,074 - EvidenceScanner - INFO - Target: https://kf.iq
+2026-02-20 06:44:54,074 - EvidenceScanner - INFO - Pack: evidence_packs\evidence_pack_20260220_064454
+2026-02-20 06:44:54,075 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260220_064454\raw_outputs/manifest_it0.json files=1
+2026-02-20 06:44:54,075 - root - INFO - Initializing ModelLoader for qwen2.5:7b...
+2026-02-20 06:44:54,364 - core.model_loader - INFO - GPU detected: NVIDIA GeForce RTX 5090 (31.84 GB)
+2026-02-20 06:44:54,371 - httpx - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-20 06:44:54,576 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-20 06:44:54,576 - core.model_loader - INFO - Ollama model qwen2.5:7b loaded successfully
+2026-02-20 06:44:54,576 - core.latent_mas - INFO - Initialized agent: Planner (role: Security Testing Strategist and Planner)
+2026-02-20 06:44:54,576 - core.latent_mas - INFO - Initialized agent: Scanner (role: Vulnerability Scanner and Data Collector)
+2026-02-20 06:44:54,628 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-20 06:44:54,684 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:44:54,698 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:44:54,698 - core.latent_mas - INFO - Initialized agent: Critic (role: Security Analyst and Vulnerability Evaluator)
+2026-02-20 06:44:54,712 - storage.vector_db - INFO - Initialized ChromaDB at chroma_db
+2026-02-20 06:44:54,712 - core.latent_mas - INFO - Initialized agent: Refiner (role: Vulnerability Validation and Noise Reduction Expert)
+2026-02-20 06:44:54,712 - core.latent_mas - INFO - LatentMAS system initialized
+2026-02-20 06:44:54,712 - EvidenceScanner - INFO - Executing Layer 1 Pre-Scan Structural Gate...
+2026-02-20 06:44:54,712 - EvidenceScanner - INFO - Layer 1 Gate PASS: Structural Integrity Verified.
+2026-02-20 06:44:54,712 - EvidenceScanner - INFO - Executing Layer 4 MAS Self-Test...
+2026-02-20 06:44:54,712 - EvidenceScanner - INFO - Layer 4 Gate PASS: MAS Self-Test Verified.
+2026-02-20 06:44:54,713 - EvidenceScanner - INFO - --- STARTING PHASE RT1 ---
+2026-02-20 06:44:54,713 - EvidenceScanner - INFO - Starting Phase RT0: Route Discovery...
+2026-02-20 06:44:54,714 - core.discovery - INFO - Starting RT0 Discovery on https://kf.iq
+2026-02-20 06:45:35,380 - EvidenceScanner - INFO - RT0 Complete: Found 136 URLs, 3 Parameters.
+2026-02-20 06:45:35,380 - EvidenceScanner - INFO - Executing 4 tasks for RT1...
+2026-02-20 06:45:35,380 - EvidenceScanner - INFO - [RT1] Executing rt1_security_headers: curl -I -L -k https://kf.iq
+2026-02-20 06:45:35,384 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:45:35,451 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -I -L -k https://kf.iq
+2026-02-20 06:45:36,123 - EvidenceScanner - INFO - [RT1] Executing rt1_robots_fetch: curl -s -L -k https://kf.iq/robots.txt
+2026-02-20 06:45:36,126 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:45:36,200 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://kf.iq/robots.txt
+2026-02-20 06:45:36,866 - EvidenceScanner - INFO - [RT1] Executing rt1_sitemap_fetch: curl -s -L -k https://kf.iq/sitemap.xml
+2026-02-20 06:45:36,868 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v curl
+2026-02-20 06:45:36,915 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: curl -s -L -k https://kf.iq/sitemap.xml
+2026-02-20 06:45:37,495 - EvidenceScanner - INFO - [RT1] Executing rt1_nmap_safe: nmap --script=http-title,http-headers,ssl-cert -p 80,443 kf.iq
+2026-02-20 06:45:37,497 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: command -v nmap
+2026-02-20 06:45:37,572 - runtimes.docker_runtime - INFO - Running command in Docker [cyberguard-kali]: nmap --script=http-title,http-headers,ssl-cert -p 80,443 kf.iq
+2026-02-20 06:45:40,365 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_security_headers (19 lines)
+2026-02-20 06:45:40,365 - agents.scanner - INFO - [DEBUG_OBS] No observations found for curl_security_headers - Regex didn't match?
+2026-02-20 06:45:40,366 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_robots (1300 lines)
+2026-02-20 06:45:40,368 - agents.scanner - INFO - [DEBUG_OBS] Found 330 observations for curl_robots
+2026-02-20 06:45:40,407 - agents.scanner - INFO - [DEBUG_OBS] Extracting from curl_sitemap (1300 lines)
+2026-02-20 06:45:40,410 - agents.scanner - INFO - [DEBUG_OBS] Found 330 observations for curl_sitemap
+2026-02-20 06:45:40,447 - agents.scanner - INFO - [DEBUG_OBS] Extracting from nmap_scripts_safe (44 lines)
+2026-02-20 06:45:40,447 - agents.scanner - INFO - [DEBUG_OBS] Found 2 observations for nmap_scripts_safe
+2026-02-20 06:45:40,525 - core.evidence_collector - INFO - MANIFEST_WRITTEN: evidence_packs\evidence_pack_20260220_064454\raw_outputs/manifest_it1.json files=5
+2026-02-20 06:45:40,535 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+2026-02-20 06:45:40,535 - core.latent_mas - INFO - Sequential collaboration starting: agents=4, seeded=True
+2026-02-20 06:45:40,535 - core.latent_mas - INFO - == Agent 1/4: Planner ==
+2026-02-20 06:45:40,535 - core.latent_mas - INFO - [TRACE_MAS] Planner CALL: findings_in=0
+2026-02-20 06:45:41,591 - httpx - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-20 06:45:41,591 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+2026-02-20 06:45:41,591 - core.latent_mas - INFO - [TRACE_MAS] Planner DONE: findings_out=0
+2026-02-20 06:45:41,591 - core.latent_mas - INFO - == Agent 2/4: Scanner ==
+2026-02-20 06:45:41,591 - core.latent_mas - INFO - [TRACE_MAS] Scanner CALL: findings_in=0
+2026-02-20 06:45:41,592 - agents.scanner - INFO - SCANNER_EVIDENCE_LOADED: chars=335616
+2026-02-20 06:45:41,592 - agents.scanner - INFO - Agent Scanner: EvidenceOnly mode â€” parsing manifest.
+2026-02-20 06:45:41,597 - agents.scanner - INFO - [DEBUG_SCANNER] analyze_findings found 2 port claims.
+2026-02-20 06:45:41,598 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=2
+2026-02-20 06:45:41,598 - core.latent_mas - INFO - [TRACE_MAS] Scanner DONE: findings_out=0
+2026-02-20 06:45:41,598 - core.latent_mas - INFO - == Agent 3/4: Critic ==
+2026-02-20 06:45:41,598 - core.latent_mas - INFO - [TRACE_MAS] Critic CALL: findings_in=0
+2026-02-20 06:45:41,598 - agents.critic - INFO - Agent Critic evaluating 0 findings. (pack_path=evidence_packs\evidence_pack_20260220_064454, manifest=evidence_packs\evidence_pack_20260220_064454\raw_outputs\manifest_it1.json)
+2026-02-20 06:45:41,603 - agents.critic - INFO - [CRITIC] Loaded 662 observations for verification.
+2026-02-20 06:45:41,603 - core.latent_mas - INFO - [DEBUG_WM_POSTINIT] findings=0
+2026-02-20 06:45:41,620 - EvidenceScanner - ERROR - PIPELINE_CRASH in iteration 1: name 'iteration' is not defined
+2026-02-20 06:45:41,624 - EvidenceScanner - INFO - Traffic budget snapshot saved to evidence_packs\evidence_pack_20260220_064454\traffic.json
+2026-02-20 06:45:41,712 - core.evidence_collector - INFO - Evidence pack zipped: G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_064454.zip
+2026-02-20 06:45:41,712 - EvidenceScanner - ERROR - Layer 2/5 Gate Failed: validator_output.json missing
+2026-02-20 06:45:42,141 - runtimes.docker_runtime - INFO - Stopping persistent session...
+---- G:\shanon ai agent\cyberguard-ai\scanner_debug.log (tail 250) ----
+
+--- TOOL: host (Exit: 0) ---
+kf.iq has address 5.135.106.53
+kf.iq mail is handled by 0 kf-iq.mail.protection.outlook.com.
+
+-------------------------
+
+--- TOOL: host (Exit: 0) ---
+kf.iq has address 5.135.106.53
+kf.iq mail is handled by 0 kf-iq.mail.protection.outlook.com.
+
+-------------------------
+
+--- TOOL: subfinder (Exit: 127) ---
+Error (Exit 127):
+sh: 1: subfinder: not found
+
+
+-------------------------
+
+--- TOOL: nmap (Exit: 0) ---
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-11 07:50 +0000
+Nmap scan report for kf.iq (5.135.106.53)
+Host is up (0.00067s latency).
+Not shown: 65523 filtered tcp ports (no-response)
+PORT     STATE SERVICE    VERSION
+21/tcp   open  tcpwrapped
+| ssl-cert: Subject: commonName=reloux.alkafeel.info
+| Subject Alternative Name: DNS:autoconfig.reloux.alkafeel.info, DNS:autodiscover.reloux.alkafeel.info, DNS:cpanel.reloux.alkafeel.info, DNS:cpcalendars.reloux.alkafeel.info, DNS:cpcontacts.reloux.alkafeel.info, DNS:ipv6.reloux.alkafeel.info, DNS:mail.reloux.alkafeel.info, DNS:reloux.alkafeel.info, DNS:webdisk.reloux.alkafeel.info, DNS:webmail.reloux.alkafeel.info, DNS:whm.reloux.alkafeel.info, DNS:www.reloux.alkafeel.info
+| Not valid before: 2025-03-27T12:54:51
+|_Not valid after:  2025-06-25T12:54:50
+|_ssl-date: TLS randomness does not represent time
+22/tcp   open  tcpwrapped
+|_ssh-hostkey: ERROR: Script execution failed (use -d to debug)
+80/tcp   open  tcpwrapped
+|_http-server-header: Apache
+|_http-title: Did not follow redirect to https://kf.iq/
+110/tcp  open  tcpwrapped
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_ssl-date: TLS randomness does not represent time
+111/tcp  open  tcpwrapped
+| rpcinfo: 
+|   program version    port/proto  service
+|   100000  2,3,4        111/tcp   rpcbind
+|   100000  2,3,4        111/udp   rpcbind
+|   100000  3,4          111/tcp6  rpcbind
+|_  100000  3,4          111/udp6  rpcbind
+143/tcp  open  tcpwrapped
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_ssl-date: TLS randomness does not represent time
+443/tcp  open  tcpwrapped
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_ssl-date: TLS randomness does not represent time
+|_http-trane-info: Problem with XML parsing of /evox/about
+|_http-server-header: Apache
+|_http-title: 400 Bad Request
+587/tcp  open  tcpwrapped
+| smtp-commands: reloux.alkafeel.info Hello kf.iq [104.28.211.73], SIZE 52428800, 8BITMIME, PIPELINING, PIPECONNECT, STARTTLS, HELP
+|_ Commands supported: AUTH STARTTLS HELO EHLO MAIL RCPT DATA BDAT NOOP QUIT RSET HELP
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_ssl-date: TLS randomness does not represent time
+993/tcp  open  tcpwrapped
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_ssl-date: TLS randomness does not represent time
+|_imap-capabilities: Pre-login LOGIN-REFERRALS AUTH=LOGINA0001 SASL-IR LITERAL+ more OK capabilities listed post-login have ID IDLE ENABLE IMAP4rev1 AUTH=PLAIN NAMESPACE
+995/tcp  open  tcpwrapped
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+2083/tcp open  tcpwrapped
+3306/tcp open  tcpwrapped
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 145.47 seconds
+
+-------------------------
+
+--- TOOL: nmap (Exit: 0) ---
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-11 07:53 +0000
+Nmap scan report for kf.iq (5.135.106.53)
+Host is up (0.00050s latency).
+Not shown: 65524 filtered tcp ports (no-response)
+PORT     STATE SERVICE  VERSION
+21/tcp   open  ftp      Pure-FTPd
+| ssl-cert: Subject: commonName=reloux.alkafeel.info
+| Subject Alternative Name: DNS:autoconfig.reloux.alkafeel.info, DNS:autodiscover.reloux.alkafeel.info, DNS:cpanel.reloux.alkafeel.info, DNS:cpcalendars.reloux.alkafeel.info, DNS:cpcontacts.reloux.alkafeel.info, DNS:ipv6.reloux.alkafeel.info, DNS:mail.reloux.alkafeel.info, DNS:reloux.alkafeel.info, DNS:webdisk.reloux.alkafeel.info, DNS:webmail.reloux.alkafeel.info, DNS:whm.reloux.alkafeel.info, DNS:www.reloux.alkafeel.info
+| Not valid before: 2025-03-27T12:54:51
+|_Not valid after:  2025-06-25T12:54:50
+|_ssl-date: TLS randomness does not represent time
+22/tcp   open  ssh      OpenSSH 8.0 (protocol 2.0)
+| ssh-hostkey: 
+|   3072 a3:2a:9f:3f:3c:5e:cb:dd:a1:c4:ff:16:4c:dd:9b:75 (RSA)
+|   256 e8:10:e5:df:99:e2:3d:69:bd:85:a5:6b:fa:7d:46:7e (ECDSA)
+|_  256 8d:b8:77:be:28:09:cc:e0:9c:32:20:07:a7:cb:06:2b (ED25519)
+80/tcp   open  http     Apache httpd
+|_http-server-header: Apache
+|_http-title: Did not follow redirect to https://kf.iq/
+110/tcp  open  pop3     Dovecot pop3d
+|_pop3-capabilities: AUTH-RESP-CODE UIDL CAPA RESP-CODES USER TOP SASL(PLAIN LOGIN) STLS PIPELINING
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+111/tcp  open  rpcbind  2-4 (RPC #100000)
+| rpcinfo: 
+|   program version    port/proto  service
+|   100000  2,3,4        111/tcp   rpcbind
+|   100000  2,3,4        111/udp   rpcbind
+|   100000  3,4          111/tcp6  rpcbind
+|_  100000  3,4          111/udp6  rpcbind
+143/tcp  open  imap     Dovecot imapd
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_imap-capabilities: IDLE SASL-IR post-login more ENABLE LITERAL+ IMAP4rev1 Pre-login LOGIN-REFERRALS AUTH=LOGINA0001 listed capabilities have ID OK STARTTLS AUTH=PLAIN NAMESPACE
+443/tcp  open  ssl/http Apache httpd
+| http-cookie-flags: 
+|   /: 
+|     PHPSESSID: 
+|_      httponly flag not set
+|_http-title: \xD9\x85\xD8\xB1\xD9\x83\xD8\xB2 \xD8\xA7\xD9\x84\xD9\x83\xD9\x81\xD9\x8A\xD9\x84 \xD9\x84\xD8\xAA\xD9\x82\xD9\x86\xD9\x8A\xD8\xA9 \xD8\xA7\xD9\x84\xD9\x85\xD8\xB9\xD9\x84\xD9\x88\xD9\x85\xD8\xA7\xD8\xAA
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_http-server-header: Apache
+587/tcp  open  smtp     Exim smtpd 4.97.1
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+| smtp-commands: reloux.alkafeel.info Hello kf.iq [104.28.211.73], SIZE 52428800, 8BITMIME, PIPELINING, PIPECONNECT, STARTTLS, HELP
+|_ Commands supported: AUTH STARTTLS HELO EHLO MAIL RCPT DATA BDAT NOOP QUIT RSET HELP
+993/tcp  open  imaps?
+|_imap-capabilities: IDLE SASL-IR have more ENABLE LITERAL+ IMAP4rev1 Pre-login LOGIN-REFERRALS AUTH=LOGINA0001 listed capabilities ID post-login AUTH=PLAIN OK NAMESPACE
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+|_ssl-date: TLS randomness does not represent time
+995/tcp  open  pop3s?
+|_ssl-date: TLS randomness does not represent time
+|_pop3-capabilities: AUTH-RESP-CODE UIDL SASL(PLAIN LOGIN) CAPA TOP USER RESP-CODES PIPELINING
+| ssl-cert: Subject: commonName=alkafeel.nl
+| Subject Alternative Name: DNS:*.alkafeel.nl, DNS:*.kf.iq, DNS:alkafeel.nl, DNS:kf.iq
+| Not valid before: 2026-01-05T02:18:05
+|_Not valid after:  2026-04-05T02:18:04
+3306/tcp open  mysql    MySQL (unauthorized)
+Service Info: Host: reloux.alkafeel.info
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 143.93 seconds
+
+-------------------------
+---- G:\shanon ai agent\cyberguard-ai\agent_flow_debug.log (tail 250) ----
+============================================================
+Agent 2/5: Scanner
+  RECEIVED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 1/5: Planner
+  RECEIVED memory.input_context (196422 chars):
+  [TOOL OUTPUT]
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 15:06 +0000
+
+Nmap scan report for kf.iq (5.135.106.53)
+
+Host is up (0.038s latency).
+
+Not shown: 989 filtered tcp ports (no-response)
+
+PORT     STATE SERVICE    VERSION
+
+21/tcp   open  tcpwrapped
+
+22/tcp   open  tcpwrapped
+
+80/tcp   open  tcpwrapped
+
+110/tcp  open  tcpwrapped
+
+111/tcp  open  tcpwrapped
+
+143/tcp  open  tcpwrapped
+
+443/tcp  open  tcpwrapped
+
+587/tcp  open  tcpwrapped
+
+993/tcp  open  tcpwrapped
+
+995/tcp  open  tcpw
+  RETURNED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 2/5: Scanner
+  RECEIVED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 1/5: Planner
+  RECEIVED memory.input_context (196449 chars):
+  [TOOL OUTPUT]
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 15:07 +0000
+
+Nmap scan report for kf.iq (5.135.106.53)
+
+Host is up (0.047s latency).
+
+Not shown: 988 filtered tcp ports (no-response)
+
+PORT     STATE SERVICE    VERSION
+
+21/tcp   open  tcpwrapped
+
+22/tcp   open  tcpwrapped
+
+80/tcp   open  tcpwrapped
+
+110/tcp  open  tcpwrapped
+
+111/tcp  open  tcpwrapped
+
+143/tcp  open  tcpwrapped
+
+443/tcp  open  tcpwrapped
+
+465/tcp  open  tcpwrapped
+
+587/tcp  open  tcpwrapped
+
+993/tcp  open  tcpw
+  RETURNED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 2/5: Scanner
+  RECEIVED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 1/5: Planner
+  RECEIVED memory.input_context (196422 chars):
+  [TOOL OUTPUT]
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 15:08 +0000
+
+Nmap scan report for kf.iq (5.135.106.53)
+
+Host is up (0.039s latency).
+
+Not shown: 989 filtered tcp ports (no-response)
+
+PORT     STATE SERVICE    VERSION
+
+21/tcp   open  tcpwrapped
+
+22/tcp   open  tcpwrapped
+
+80/tcp   open  tcpwrapped
+
+110/tcp  open  tcpwrapped
+
+111/tcp  open  tcpwrapped
+
+143/tcp  open  tcpwrapped
+
+443/tcp  open  tcpwrapped
+
+587/tcp  open  tcpwrapped
+
+993/tcp  open  tcpwrapped
+
+995/tcp  open  tcpw
+  RETURNED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 2/5: Scanner
+  RECEIVED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 1/5: Planner
+  RECEIVED memory.input_context (196449 chars):
+  [TOOL OUTPUT]
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 15:09 +0000
+
+Nmap scan report for kf.iq (5.135.106.53)
+
+Host is up (0.043s latency).
+
+Not shown: 988 filtered tcp ports (no-response)
+
+PORT     STATE SERVICE    VERSION
+
+21/tcp   open  tcpwrapped
+
+22/tcp   open  tcpwrapped
+
+80/tcp   open  tcpwrapped
+
+110/tcp  open  tcpwrapped
+
+111/tcp  open  tcpwrapped
+
+143/tcp  open  tcpwrapped
+
+443/tcp  open  tcpwrapped
+
+465/tcp  open  tcpwrapped
+
+587/tcp  open  tcpwrapped
+
+993/tcp  open  tcpw
+  RETURNED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 2/5: Scanner
+  RECEIVED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 1/5: Planner
+  RECEIVED memory.input_context (196422 chars):
+  [TOOL OUTPUT]
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 15:12 +0000
+
+Nmap scan report for kf.iq (5.135.106.53)
+
+Host is up (0.034s latency).
+
+Not shown: 989 filtered tcp ports (no-response)
+
+PORT     STATE SERVICE    VERSION
+
+21/tcp   open  tcpwrapped
+
+22/tcp   open  tcpwrapped
+
+80/tcp   open  tcpwrapped
+
+110/tcp  open  tcpwrapped
+
+111/tcp  open  tcpwrapped
+
+143/tcp  open  tcpwrapped
+
+443/tcp  open  tcpwrapped
+
+587/tcp  open  tcpwrapped
+
+993/tcp  open  tcpwrapped
+
+995/tcp  open  tcpw
+  RETURNED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 2/5: Scanner
+  RECEIVED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 1/5: Planner
+  RECEIVED memory.input_context (196449 chars):
+  [TOOL OUTPUT]
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-12 15:13 +0000
+
+Nmap scan report for kf.iq (5.135.106.53)
+
+Host is up (0.041s latency).
+
+Not shown: 988 filtered tcp ports (no-response)
+
+PORT     STATE SERVICE    VERSION
+
+21/tcp   open  tcpwrapped
+
+22/tcp   open  tcpwrapped
+
+80/tcp   open  tcpwrapped
+
+110/tcp  open  tcpwrapped
+
+111/tcp  open  tcpwrapped
+
+143/tcp  open  tcpwrapped
+
+443/tcp  open  tcpwrapped
+
+465/tcp  open  tcpwrapped
+
+587/tcp  open  tcpwrapped
+
+993/tcp  open  tcpw
+  RETURNED memory.input_context (0 chars):
+  
+
+============================================================
+Agent 2/5: Scanner
+  RECEIVED memory.input_context (0 chars):
+  
+
+==== PACK ARTIFACT PRESENCE ====
+
+observations.jsonl exists: True
+trace.jsonl exists: True
+validator_output.json exists: False
+manifest_it0.json exists: True
+manifest_it1.json exists: True
+rt1_security_headers.txt exists: True
+
+==== PACK: LIST raw_outputs (names only) ====
+
+
+Name                      Length LastWriteTime        
+----                      ------ -------------        
+manifest_it0.json            486 2026-02-20 6:44:54 AM
+rt0_candidate_params.json   1441 2026-02-20 6:45:35 AM
+rt0_discovered_urls.json    6238 2026-02-20 6:45:35 AM
+rt0_top_candidates.json     1441 2026-02-20 6:45:35 AM
+rt1_security_headers.txt     358 2026-02-20 6:45:40 AM
+rt1_sitemap_fetch.txt      41317 2026-02-20 6:45:40 AM
+rt1_robots_fetch.txt       41317 2026-02-20 6:45:40 AM
+rt1_nmap_safe.txt           1815 2026-02-20 6:45:40 AM
+manifest_it1.json           3447 2026-02-20 6:45:40 AM
+
+
+
+
+==== PACK: manifest_it0.json (full) ====
+
+{
+    "target": "unknown",
+    "iteration": 0,
+    "timestamp": "2026-02-20T06:44:54.075447",
+    "files": [
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [],
+    "canonical_aliases": []
+}
+
+==== PACK: manifest_it1.json (full) ====
+
+{
+    "target": "unknown",
+    "iteration": 1,
+    "timestamp": "2026-02-20T06:45:40.447982",
+    "files": [
+        {
+            "name": "rt1_security_headers.txt",
+            "path": "raw_outputs/rt1_security_headers.txt",
+            "tool": "curl_security_headers",
+            "bytes": 358,
+            "sha256": "d45b660af3f5ef63282860e3f6d5f0bad4b87822311699c2eace2f0e83fe4cf5",
+            "execution_ref": "rt1_security_headers"
+        },
+        {
+            "name": "rt1_robots_fetch.txt",
+            "path": "raw_outputs/rt1_robots_fetch.txt",
+            "tool": "curl_robots",
+            "bytes": 41317,
+            "sha256": "7c63b6a70893f1f6b87bfc0871c6f9b824134d11eec82c353f63cc66c204ebc4",
+            "execution_ref": "rt1_robots_fetch"
+        },
+        {
+            "name": "rt1_sitemap_fetch.txt",
+            "path": "raw_outputs/rt1_sitemap_fetch.txt",
+            "tool": "curl_sitemap",
+            "bytes": 41317,
+            "sha256": "7c63b6a70893f1f6b87bfc0871c6f9b824134d11eec82c353f63cc66c204ebc4",
+            "execution_ref": "rt1_sitemap_fetch"
+        },
+        {
+            "name": "rt1_nmap_safe.txt",
+            "path": "raw_outputs/rt1_nmap_safe.txt",
+            "tool": "nmap_scripts_safe",
+            "bytes": 1815,
+            "sha256": "80eff0af472de9d1e8f4bad8aa2e3b54b88053d7de1628da65a4b80cc8c08ccb",
+            "execution_ref": "rt1_nmap_safe"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 255306,
+            "sha256": "11294d33d735e98d69c8aa80b0812bcb474a458dafe24c16af4d6dfcf4c0c53b",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "rt1_security_headers",
+            "tool": "curl_security_headers",
+            "command": "curl -I -L -k https://kf.iq",
+            "phase": "RT1",
+            "timestamp": "2026-02-20T06:45:40.454614",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_security_headers.txt"
+            ]
+        },
+        {
+            "id": "rt1_robots_fetch",
+            "tool": "curl_robots",
+            "command": "curl -s -L -k https://kf.iq/robots.txt",
+            "phase": "RT1",
+            "timestamp": "2026-02-20T06:45:40.483558",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_robots_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_sitemap_fetch",
+            "tool": "curl_sitemap",
+            "command": "curl -s -L -k https://kf.iq/sitemap.xml",
+            "phase": "RT1",
+            "timestamp": "2026-02-20T06:45:40.510524",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_sitemap_fetch.txt"
+            ]
+        },
+        {
+            "id": "rt1_nmap_safe",
+            "tool": "nmap_scripts_safe",
+            "command": "nmap --script=http-title,http-headers,ssl-cert -p 80,443 kf.iq",
+            "phase": "RT1",
+            "timestamp": "2026-02-20T06:45:40.517183",
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "rt1_nmap_safe.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}
+
+==== PACK: rt1_security_headers.txt (head 150) ====
+
+---- G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_064454\raw_outputs\rt1_security_headers.txt (head 150) ----
+HTTP/2 200 
+
+
+[1mexpires[0m: Thu, 19 Nov 1981 08:52:00 GMT
+
+
+[1mcache-control[0m: no-store, no-cache, must-revalidate
+
+
+[1mpragma[0m: no-cache
+
+
+[1mset-cookie[0m: PHPSESSID=167817c83a9b7c48fb92215e4dd7827b; path=/
+
+
+[1mcontent-type[0m: text/html; charset=UTF-8
+
+
+[1mdate[0m: Fri, 20 Feb 2026 03:45:35 GMT
+
+
+[1mserver[0m: Apache
+
+
+
+
+
+
+
+==== PACK: observations.jsonl (head 5 lines) ====
+
+---- G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_064454\observations.jsonl (head 5) ----
+{"observation_type": "HTTP_HEADER", "subject": "http_response", "key": "background-color", "value": "#e8e8e8;", "raw_ref": {"file_path": "raw_outputs/rt1_robots_fetch.txt", "line_start": 73, "line_end": 73}, "meta": {}, "schema_version": 1, "timestamp": "2026-02-20T06:45:40.366288", "observation_id": "2ab0344110186a1523f73035f67a36f638ddb60a2d3e445faef80254205b93ec", "id": "69a43468"}
+{"observation_type": "HTTP_HEADER", "subject": "http_response", "key": "background", "value": "#fff;", "raw_ref": {"file_path": "raw_outputs/rt1_robots_fetch.txt", "line_start": 78, "line_end": 78}, "meta": {}, "schema_version": 1, "timestamp": "2026-02-20T06:45:40.366288", "observation_id": "9181b194b85dd014f45cf6b1c8efc1b5fd17262db22b7dc51dd781b89baf15a4", "id": "8767cb02"}
+{"observation_type": "HTTP_HEADER", "subject": "http_response", "key": "padding", "value": "15px;", "raw_ref": {"file_path": "raw_outputs/rt1_robots_fetch.txt", "line_start": 79, "line_end": 79}, "meta": {}, "schema_version": 1, "timestamp": "2026-02-20T06:45:40.366288", "observation_id": "5f8d037c813d1e64810b6e55c75e765d65f6270ed52eeefeb590512fdb1b4cdb", "id": "ddc44a4f"}
+{"observation_type": "HTTP_HEADER", "subject": "http_response", "key": "margin-bottom", "value": "30px;", "raw_ref": {"file_path": "raw_outputs/rt1_robots_fetch.txt", "line_start": 80, "line_end": 80}, "meta": {}, "schema_version": 1, "timestamp": "2026-02-20T06:45:40.366288", "observation_id": "da7caa332498eb3c7e5e5ba16da2d8296c87a2e1d8827d0b99150c52abac6e99", "id": "c8dac513"}
+{"observation_type": "HTTP_HEADER", "subject": "http_response", "key": "margin-top", "value": "35px;", "raw_ref": {"file_path": "raw_outputs/rt1_robots_fetch.txt", "line_start": 81, "line_end": 81}, "meta": {}, "schema_version": 1, "timestamp": "2026-02-20T06:45:40.366288", "observation_id": "5025af0b89035cf1c74daa7e872618b0aa81278bea6f210479aba185a99ac90b", "id": "e126c57c"}
+
+==== PACK: trace.jsonl (tail 80 lines) ====
+
+---- G:\shanon ai agent\cyberguard-ai\evidence_packs\evidence_pack_20260220_064454\trace.jsonl (tail 80) ----
+{"action": "start", "iteration": 0, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Scan session initialized", "refs": {}, "stage": "system", "status": "OK", "ts": "2026-02-20T03:44:54.074911Z"}
+{"action": "tool_run", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Executed curl_security_headers", "refs": {"raw_files": ["raw_outputs/rt1_security_headers.txt"]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:36.123941Z"}
+{"action": "tool_run", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Executed curl_robots", "refs": {"raw_files": ["raw_outputs/rt1_robots_fetch.txt"]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:36.865490Z"}
+{"action": "tool_run", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Executed curl_sitemap", "refs": {"raw_files": ["raw_outputs/rt1_sitemap_fetch.txt"]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:37.494819Z"}
+{"action": "tool_run", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Executed nmap_scripts_safe", "refs": {"raw_files": ["raw_outputs/rt1_nmap_safe.txt"]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:40.364142Z"}
+{"action": "parse_observations", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Extracted 0 observations from curl_security_headers", "refs": {"observation_ids": []}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:40.365767Z"}
+{"action": "parse_observations", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Extracted 330 observations from curl_robots", "refs": {"observation_ids": ["69a43468", "8767cb02", "ddc44a4f", "c8dac513", "e126c57c", "242b1347", "8f1df448", "baf540ab", "9f28dbde", "39f3916d", "7663aadf", "2bcff580", "bb543403", "ec1aeb44", "e0f30473", "b79e8ba1", "ff7eff82", "91836586", "ca934a5d", "b3ae31af", "4738cde4", "2f3e2ee9", "490129bd", "7faef725", "274eb96b", "46d40317", "e7851afb", "6f0099ad", "5a292220", "d8509c3f", "b0cfaf03", "0847adb7", "a0f11b99", "af7cdea0", "b60dd87e", "ee85634b", "1a3f6831", "9acc5a05", "65d0138e", "56699c07", "8f66444e", "dcb66e92", "4164ac5c", "3df7ab5b", "e9e5c6db", "adf590dc", "6f228a09", "602a5448", "12b9c0dd", "830c55ee", "b090a6c1", "50e96ef9", "bd7b4edd", "97d41f1f", "5482e5a5", "8792d589", "467fa189", "fb291428", "c65cf79b", "2046a85c", "764588df", "a34a8f04", "491e301e", "a0d45e1c", "eb69eb3b", "22377754", "8b55ab5c", "448825c4", "00babce5", "8f5a45d8", "301c23b7", "6bcda138", "1ddd6b34", "1b3690ad", "5ea3604a", "bb749dfc", "5bc1eed0", "e6ad35a8", "299dabdc", "91988de6", "6de75016", "6da6f19e", "91a00bc6", "24259eae", "b8f27d0e", "552aafae", "39df1e5c", "468833eb", "d7571f8b", "f036af23", "d7d00d1e", "ad3c25fd", "6eff8074", "ce60fe8a", "1d61044b", "3b18d4ec", "01008640", "e352d123", "06375273", "800b8e59", "f22148d9", "b2af00fc", "0ff5dda9", "506bad44", "25179f0b", "163a5629", "390cbb61", "fcd047a1", "775b190e", "31b32863", "638cc10a", "cab690d0", "c4080a43", "6b13b0f9", "f413c33e", "c6ee9ccd", "b5a8d61b", "81c2f55f", "814c24a8", "3c0b1585", "72158687", "d2003e84", "17965a70", "306040c4", "5c7ad557", "ddbcf523", "110516cd", "58ff7486", "dafcc194", "33a30a2e", "f3b5cd8f", "712e463d", "4b373316", "4bd4803e", "3410e9e0", "9f9067eb", "0f4565da", "69b5439c", "d7cdf5ba", "63e05e2f", "4a1a6ecf", "31fa0753", "85dd6a2f", "3b73ca05", "7a5be51a", "2f337e84", "ffc991f4", "8eb683cd", "f7983cec", "e859261c", "3045cd64", "ee1ca26d", "4f91d1cc", "8c8a9c78", "b2e93025", "ebb3648a", "77d3ec28", "72d3a290", "a69dc410", "326b7b1f", "361b13e0", "7cf77aaf", "bc8b98d8", "b0fbf628", "77b35848", "cba69993", "ac3cb406", "33b0b7ee", "2fa8dd26", "8972139a", "75e80fc9", "d0349167", "655108af", "5cbf3a25", "a7d91209", "278bab65", "fcb49309", "bccb89c3", "d7c7ef19", "229a147e", "6dedd97b", "1dff0580", "a4cfd3ff", "21d8f05d", "2803e378", "5d00c09b", "e093f66c", "bc665a4f", "48778e5d", "0d4639d9", "17753871", "16388779", "efd1735f", "666af2c2", "b373ae4a", "205de486", "9099906f", "b3ba2603", "a8f7acbf", "f716b9bc", "c230a8f7", "f5e51cd4", "66350344", "45833df2", "465bf348", "141e5881", "7f820b6c", "6a625db0", "df4f5da7", "d42204f1", "6b15bb9c", "98aa6d1f", "649d1c57", "28d71634", "dd0fe297", "8b300d5d", "778f37d6", "e11218f9", "0654ec35", "71037773", "2ee8dbf8", "f7dc6ab2", "ca005073", "f0f24730", "7caf4c10", "dbff44e6", "7be52766", "b9c74aca", "3cfb0755", "b2334c29", "b1a232b0", "82a09374", "9404866f", "4224024c", "d694ce79", "8fb6ad6e", "31e85497", "13d95632", "32b64bda", "497bde09", "900f9fbf", "1ffa1ed5", "2c1726c8", "582e5990", "32ebff3c", "c8dc1bb6", "00569186", "c802d596", "5d8952f3", "5f895245", "edf44739", "3901d6e5", "06ccb942", "a3836de6", "74f3d4d4", "bb77a9f0", "2d5506b5", "355f02af", "f64101dc", "876465b4", "8e5a6434", "8735d2c8", "24299e44", "c31a046b", "41904578", "60b3d5ef", "149e04ff", "29c5be32", "a1923e47", "4dce44b1", "b6ffbede", "a676edf4", "629818fe", "6f6a19b0", "f0d6caa3", "ff5c1758", "4c2c2ef7", "e55b89c6", "a674e29c", "f322ad5e", "c1d37847", "372f7aef", "c59d0fdc", "34cd4e1f", "1ff84920", "743e0631", "937425aa", "5aba026c", "fd9354c4", "50713a37", "e24cc9ee", "586f6e63", "887cb1a8", "f5d6e382", "b14f1de8", "598603a7", "8d236e12", "940be83e", "e2001f0e", "52bb1fbd", "6cccb3e8", "d6dd43a0", "05233071", "5e8caaa4", "fdad8abf", "ec7944c2", "d81dcba0", "16b4b864", "cbc32c3a", "fb9796f9", "1347b8ba", "1a78f422", "f0cc5b4b", "7ace8550", "cf210577", "11c76310", "ff53b2d3", "783a053f", "0c867e2d", "72852123", "4eb5c49d", "6d446791", "0efb3aea", "2cfa34e3", "d74f5dac", "ecd18703", "83bfaf2c", "9ede8d9b", "d82135bc", "2c369bf8"]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:40.406800Z"}
+{"action": "parse_observations", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Extracted 330 observations from curl_sitemap", "refs": {"observation_ids": ["875ae624", "55f142cb", "a6149704", "e3981332", "784371d4", "be85c28c", "e2d16076", "08ede4b7", "15938aba", "9b2430da", "d346367f", "e86d6d37", "cad12030", "b913faaa", "b267b4c1", "53e4ad47", "5cdd126c", "e626ffb8", "c2ea4f72", "4ebc8b46", "2c740eea", "e1791b14", "0334e6c8", "f9f0bd91", "92e791c9", "96a4bd20", "a0dc71d4", "3664b84f", "95897a35", "0dbb4738", "ca0f342f", "f81bce4c", "8c175cf0", "8171ecae", "70f91a19", "d0d03c3e", "b4584a95", "f75d69dc", "c263911d", "9c5ade07", "9a9789c0", "f2def3d1", "85c18363", "80659e41", "cce9f7e9", "795508d6", "1cfb938b", "fb1a439c", "273f280c", "5a8e1ad5", "dc814312", "9f173810", "2dea671a", "be72124d", "db6b61ab", "0fa44211", "70adb628", "0c57ed22", "a6fb0a05", "e213431b", "27207894", "7f050cb0", "b8eb8580", "b8b23d5c", "c90daa40", "ef60e427", "367bb4fc", "231ef45d", "10882ece", "5788bbb7", "f671d434", "1f98186b", "f352e68f", "343068a8", "bc06dde0", "0189caed", "a8a1580b", "373b521d", "6c7d990a", "f00bbe7d", "0e842190", "dfa06082", "c27638cc", "6b27b7b9", "05ddf81c", "08f19898", "f82355ad", "2f5364e1", "a1464ed9", "798c227f", "18d21b0b", "0a28c3c2", "998a2675", "3948f6af", "225b9d6f", "4d726e2f", "a06d4b8f", "7b185e0f", "af929bf2", "2eb5e27b", "0d02aa0a", "a556428e", "ccb46855", "051559f9", "04dc495f", "351b0c5d", "6711a6e2", "6e253881", "72bd70b8", "b31d7df1", "1bc60958", "3e7c6de4", "1d341374", "0a59a133", "eb16cb35", "764be241", "88c8fdde", "c8c3d3ae", "4f5cabaf", "4e49cd61", "8b62b62e", "42092119", "86a224eb", "4bee7201", "3d59bd27", "407d8135", "f96af628", "15066333", "93a96abd", "79800bb8", "37af9147", "6abba00f", "aa5de395", "ae2f3d1a", "eeb7db6d", "91db4a66", "164b1808", "e39b221b", "47652056", "deeda289", "75479db1", "b2403f6f", "6cb69a96", "9716721f", "66b3cddb", "821b2bf2", "8361ce71", "fe85bcf8", "acce6f25", "b6d3108b", "2d279eac", "e5429329", "467c636e", "c31b4dea", "2b8600e8", "31d3ca82", "d0a24d9c", "220d913a", "04e01811", "fa6f4573", "b1fc856f", "c36aa5b6", "30906a67", "4a15fb0b", "7104b5ef", "ce23bbe0", "ab4524f7", "c69c05b4", "18b75b23", "2b1ac97d", "5616759e", "432c2faa", "cfca8ec1", "352d5d56", "53b51646", "d2ac276f", "76e95d8c", "17c86621", "6260e77b", "b8a98ada", "bf5693aa", "9496dcfd", "dc45b682", "3944d113", "b574c2ee", "4cce1726", "33ab7cbe", "763aa3fa", "d9572478", "fc840628", "eed922db", "7f09d78f", "48df8cee", "c0be8431", "1324f134", "bf8f3cdc", "66900cba", "8d2f9dc6", "566871f2", "99685475", "d8b2b7d6", "4c8b7f8f", "2173ab14", "70946b84", "4c274624", "a4fa2aaf", "1952efc8", "ca320cf7", "46b088e6", "cf34d66a", "98af99f9", "1c488f51", "79b4bdf7", "e122db16", "58f721c2", "90612dc1", "488bafa0", "ef30028e", "fd3a0b9d", "bd0dd40f", "4d79882b", "d161bfb0", "3a17bacf", "db772512", "d7efdbf1", "849db8d9", "59314370", "7e9e7bc6", "edb5e85f", "3998af3e", "0788d8ad", "270afd07", "56dd39e3", "da8208dc", "55edded4", "9c7a558d", "26a0439f", "ee82511e", "b8c14bde", "c6278603", "95c1a79b", "722d547d", "1b696d07", "d767154a", "74f10503", "027735a1", "e955e8ec", "7a5fc101", "7c3ffd9a", "26eff01c", "cfa8074f", "0229060d", "1813536e", "1aaacaf4", "91c11ec2", "890f76a9", "def10741", "dd7411dd", "7aee51e5", "749d800d", "14042ab0", "64b9d528", "261a0b5a", "7037b2fd", "581dc525", "baa35052", "806b218b", "a6067e90", "14516e11", "310c8fbb", "b5d1e350", "12a6e442", "40a2d509", "575dee7f", "d3e05842", "adbc458e", "41097ee2", "58bff72a", "b6d5717d", "f21a0f64", "c3639249", "5e25bf8b", "fa07e847", "62b86b66", "9068bf95", "f8880f18", "ca950a7d", "0e8d8e8f", "ae06d67d", "e2aecf9a", "4904e02a", "0c10badd", "5ec2f78f", "b9cac07b", "ba782884", "d483b640", "f6ec2aa3", "662b5df6", "4058ed8d", "66740748", "ca93351f", "96a4772a", "cf53b3f9", "0115cc0c", "d96ce2b2", "abb80ba9", "0a29ca3c", "7b3903b4", "32312b90", "302a5b52", "d3fe4d41", "ecbe34dc", "eaa02ebe", "1ef830cd", "c6e461e6", "712bead6", "7443e370", "b7efdec9", "610d3310", "a3e444f3", "b47d865a", "029bee6a", "277f2c1b", "5391e1ef", "24f27483", "53668f33", "1b661024", "d2857aa4", "0d1fda66", "fb274351"]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:40.446479Z"}
+{"action": "parse_observations", "iteration": 1, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Extracted 2 observations from nmap_scripts_safe", "refs": {"observation_ids": ["06a24275", "1faaa563"]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:40.447982Z"}
+{"action": "parse_findings", "iteration": 0, "meta": {}, "pack_id": "evidence_pack_20260220_064454", "reason": "Generated 2 technical findings", "refs": {"finding_ids": [null, null]}, "stage": "scanner", "status": "OK", "ts": "2026-02-20T03:45:41.598935Z"}
+
+==== CODE SNIPPET: run_evidence_scan.py (lines 220..320) ====
+
+---- scripts\run_evidence_scan.py lines 220..320 ----
+  220:         # Last resort fallback if JSON fails
+  221:         logger.error(f"CRITICAL: Failed to print SCAN_RESULT_JSON: {e}")
+  222:         # Print a minimal error contract
+  223:         print('SCAN_RESULT_JSON: {"status":"failed","error":"JSON_SERIALIZATION_ERROR","exit_code":1}')
+  224: 
+  225: def run_deep_scan_with_evidence(target: str, model_name: str = "qwen2.5:7b"):
+  226:     logger.info(f"Starting deep scan on {target} with evidence collection...")
+  227:     
+  228:     # Track state for finally block
+  229:     collector = None
+  230:     exit_code = 0
+  231:     failure_reason = None
+  232:     zip_path = None
+  233:     toolchain_status = {"docker_required": True, "docker_available": False}
+  234:     docker = None
+  235: 
+  236:     try:
+  237:         # 0. CONFIG & ROE GATE (Part 1)
+  238:         from core.config import get_config
+  239:         config = get_config()
+  240: 
+  241:         # Step 2: Initialize Collector early for trace logging
+  242:         collector = EvidenceCollector(target)
+  243:         _update_scan_state(collector.pack_path, "RT0", 5, "Initializing Pipeline")
+  244:         
+  245:         # 0.3 Traffic Budget Initialization
+  246:         # Safely extract max_urls to avoid AttrDict * int TypeError
+  247:         raw_max = config.discovery.get("max_urls")
+  248:         max_urls = raw_max if isinstance(raw_max, int) else 250
+  249:         
+  250:         budget = TrafficBudget(
+  251:             max_requests=max_urls * 2,
+  252:             rate_per_sec=2.0,
+  253:             burst=5
+  254:         )
+  255:         _update_scan_state(collector.pack_path, "RT0", 10, "Initializing Traffic Budget")
+  256:         collector.append_trace(create_record("system", "traffic_budget_init", 
+  257:                                  os.path.basename(collector.pack_path), iteration=0, 
+  258:                                  reason=f"Budget init: max={budget.max_requests} rate={budget.current_rate}"))
+  259: 
+  260:         
+  261:         # 0.1 Target Validation (ROE)
+  262:         import ipaddress
+  263:         
+  264:         # Check Allowlist
+  265:         allowed = False
+  266:         import fnmatch
+  267:         for pattern in config.redteam.target_allowlist:
+  268:             if fnmatch.fnmatch(target, pattern):
+  269:                 allowed = True
+  270:                 break
+  271:         
+  272:         if not allowed:
+  273:             raise ValueError(f"Target {target} NOT in allowlist. Scan aborted by ROE Gate.")
+  274: 
+  275:         # Check Private Ranges
+  276:         if config.redteam.deny_private_ranges:
+  277:             try:
+  278:                 # Resolve hostname to IP first if needed (basic check)
+  279:                 # For now, just check if it looks like an IP
+  280:                 try:
+  281:                     ip = ipaddress.ip_address(target)
+  282:                     if ip.is_private:
+  283:                         raise ValueError(f"Target {target} is a Private IP. Denied by ROE.")
+  284:                 except ValueError:
+  285:                     # It's a domain, resolve it?
+  286:                     # For isolation, we rely on the Docker container to block or the allowlist.
+  287:                     # But if we can resolv, do it.
+  288:                     pass 
+  289:             except Exception as e:
+  290:                 # If resolution fails, we proceed (Docker will fail if no net)
+  291:                 pass
+  292: 
+  293:         # 0.2 PREFLIGHT (RT0) - TARGET NORMALIZATION
+  294:         # Parse --target into scheme, host, port, path
+  295:         # Default scheme: https://
+  296:         original_target = target
+  297:         if "://" not in target:
+  298:              target = f"https://{target}"
+  299:         
+  300:         from urllib.parse import urlparse
+  301:         parsed = urlparse(target)
+  302:         
+  303:         target_scheme = parsed.scheme
+  304:         target_host = parsed.hostname or target # Fallback if parsing fails
+  305:         target_port = parsed.port
+  306:         target_path = parsed.path
+  307:         
+  308:         # Base URL for Web Tools (curl, sqlmap)
+  309:         if target_port:
+  310:              base_url = f"{target_scheme}://{target_host}:{target_port}"
+  311:         else:
+  312:              base_url = f"{target_scheme}://{target_host}"
+  313:              
+  314:         # Host for Network Tools (nmap)
+  315:         # Nmap generally prefers hostname/IP.
+  316:         nmap_target = target_host
+  317:         
+  318:         logger.info(f"Target Normalized: Host={target_host}, BaseURL={base_url}")
+  319: 
+  320:         from runtimes.docker_runtime import get_docker_runtime
+
+==== CODE SEARCH: iteration references (run_evidence_scan.py + latent_mas.py + evidence_collector.py) ====
+
+
+  scripts\run_evidence_scan.py:255:        _update_scan_state(collector.pack_path, "RT0", 10, "Initializing 
+Traffic Budget")
+  scripts\run_evidence_scan.py:256:        collector.append_trace(create_record("system", 
+"traffic_budget_init", 
+> scripts\run_evidence_scan.py:257:                                 os.path.basename(collector.pack_path), 
+iteration=0, 
+  scripts\run_evidence_scan.py:258:                                 reason=f"Budget init: 
+max={budget.max_requests} rate={budget.current_rate}"))
+  scripts\run_evidence_scan.py:259:
+  scripts\run_evidence_scan.py:260:        
+  scripts\run_evidence_scan.py:365:        # Step 3: Record system start
+  scripts\run_evidence_scan.py:366:        collector.append_trace(create_record("system", "start", 
+> scripts\run_evidence_scan.py:367:                               os.path.basename(collector.pack_path), 
+iteration=0, reason="Scan session initialized"))
+  scripts\run_evidence_scan.py:368:
+> scripts\run_evidence_scan.py:369:        # 2. SCAN LOOP (Dynamic iteration based on mode)
+  scripts\run_evidence_scan.py:370:        # Red Team mode (RedTeam=True) runs 3 iterations for deep 
+exploration/SQLi.
+> scripts\run_evidence_scan.py:371:        # Standard mode (RedTeam=False) runs 1 iteration for base recon 
+only.
+  scripts\run_evidence_scan.py:372:        max_iterations = 3 if (config and hasattr(config, "redteam_mode") 
+and config.redteam_mode.enabled) else 1
+  scripts\run_evidence_scan.py:373:        all_mas_claims = []
+  scripts\run_evidence_scan.py:374:        pipeline_responses = []
+  scripts\run_evidence_scan.py:376:
+  scripts\run_evidence_scan.py:377:        # Manifest for RT0 (Preflight)
+> scripts\run_evidence_scan.py:378:        collector.generate_manifest([], iteration=0) 
+  scripts\run_evidence_scan.py:379:        
+  scripts\run_evidence_scan.py:380:        # Prepare ModelLoader (Required by LatentMAS)
+  scripts\run_evidence_scan.py:381:        logging.info(f"Initializing ModelLoader for {model}...")
+  scripts\run_evidence_scan.py:470:        from core.exploration_library import ExplorationActionLibrary
+  scripts\run_evidence_scan.py:471:
+> scripts\run_evidence_scan.py:472:        for iteration in range(1, max_iterations + 1):
+> scripts\run_evidence_scan.py:473:            logger.info(f"--- STARTING PHASE RT{iteration} ---")
+  scripts\run_evidence_scan.py:474:            
+  scripts\run_evidence_scan.py:475:            # ---------------------------------------------------------
+  scripts\run_evidence_scan.py:476:            # PHASE RT0: Route Discovery (Passive) - ONCE (at start of loop 
+1)
+  scripts\run_evidence_scan.py:477:            # ---------------------------------------------------------
+> scripts\run_evidence_scan.py:478:            if iteration == 1:
+  scripts\run_evidence_scan.py:479:                logger.info("Starting Phase RT0: Route Discovery...")
+  scripts\run_evidence_scan.py:480:                try:
+  scripts\run_evidence_scan.py:481:                    from core.discovery import RouteDiscoveryAgent
+  scripts\run_evidence_scan.py:493:            # PHASE RT3: SQLMap Orchestration (Enhanced)
+  scripts\run_evidence_scan.py:494:            # ---------------------------------------------------------
+> scripts\run_evidence_scan.py:495:            if iteration == 3:
+  scripts\run_evidence_scan.py:496:                 _update_scan_state(collector.pack_path, "RT3", 65, "SQLMap 
+Orchestration")
+  scripts\run_evidence_scan.py:497:                 logger.info("Starting Phase RT3: SQLMap Orchestration...")
+  scripts\run_evidence_scan.py:498:                 new_evidence = []
+  scripts\run_evidence_scan.py:573:                               new_evidence.append({
+  scripts\run_evidence_scan.py:574:                                   "tool": "sqlmap",
+> scripts\run_evidence_scan.py:575:                                   "iteration": iteration,
+  scripts\run_evidence_scan.py:576:                                   "stdout": stdout + "\n" + stderr,
+  scripts\run_evidence_scan.py:577:                                   "command": base_cmd,
+  scripts\run_evidence_scan.py:578:                                   "custom_filename": f"{slug}.txt",
+  scripts\run_evidence_scan.py:609:                             tool=ev.get("tool"),
+  scripts\run_evidence_scan.py:610:                             stdout=ev.get("stdout", ""),
+> scripts\run_evidence_scan.py:611:                             iteration=iteration,
+  scripts\run_evidence_scan.py:612:                             task_id=ev.get("task_id")
+  scripts\run_evidence_scan.py:613:                         )
+  scripts\run_evidence_scan.py:614:                         for obs in obs_list:
+  scripts\run_evidence_scan.py:615:                             collector.append_observation(obs)
+> scripts\run_evidence_scan.py:616:                     collector.generate_manifest(new_evidence, 
+iteration=iteration)
+  scripts\run_evidence_scan.py:617:                     evidence_log.extend(new_evidence)
+  scripts\run_evidence_scan.py:618:
+  scripts\run_evidence_scan.py:619:                 continue # Skip default library tasks for RT3
+  scripts\run_evidence_scan.py:620:            
+  scripts\run_evidence_scan.py:621:            # 2.1 EXECUTE PLAYBOOK TASKS (Deterministic) - Default for RT1, 
+RT2, etc.
+> scripts\run_evidence_scan.py:622:            # Fetch tasks for this phase/iteration
+> scripts\run_evidence_scan.py:623:            _update_scan_state(collector.pack_path, f"RT{iteration}", 25 + 
+(iteration-1)*20, f"Running Phase RT{iteration}")
+> scripts\run_evidence_scan.py:624:            tasks = 
+ExplorationActionLibrary.get_exploration_tasks(iteration, base_url, target_host)
+  scripts\run_evidence_scan.py:625:            new_evidence = []
+  scripts\run_evidence_scan.py:626:            
+  scripts\run_evidence_scan.py:627:            if tasks:
+> scripts\run_evidence_scan.py:628:                logger.info(f"Executing {len(tasks)} tasks for 
+RT{iteration}...")
+  scripts\run_evidence_scan.py:629:                for task in tasks:
+  scripts\run_evidence_scan.py:630:                    cmd = task['command']
+  scripts\run_evidence_scan.py:631:                    tool_name = task['tool']
+> scripts\run_evidence_scan.py:632:                    task_id = task.get('task_id', 
+f"rt{iteration}_{tool_name}")
+> scripts\run_evidence_scan.py:633:                    phase = task.get('phase', f"RT{iteration}")
+  scripts\run_evidence_scan.py:634:                    
+  scripts\run_evidence_scan.py:635:                    logger.info(f"[{phase}] Executing {task_id}: {cmd}")
+  scripts\run_evidence_scan.py:636:                    
+  scripts\run_evidence_scan.py:662:                        new_evidence.append({
+  scripts\run_evidence_scan.py:663:                            "tool": tool_name,
+> scripts\run_evidence_scan.py:664:                            "iteration": iteration,
+  scripts\run_evidence_scan.py:665:                            "stdout": stdout + "\n" + stderr,
+  scripts\run_evidence_scan.py:666:                            "command": cmd,
+  scripts\run_evidence_scan.py:667:                            "custom_filename": f"{task_id}.txt",
+  scripts\run_evidence_scan.py:672:                        # Step 3: Trace tool run
+  scripts\run_evidence_scan.py:673:                        collector.append_trace(create_record("scanner", 
+"tool_run", 
+> scripts\run_evidence_scan.py:674:                                 os.path.basename(collector.pack_path), 
+iteration=iteration, 
+  scripts\run_evidence_scan.py:675:                                 reason=f"Executed {tool_name}", 
+refs={"raw_files": [f"raw_outputs/{task_id}.txt"]}))
+  scripts\run_evidence_scan.py:676:
+  scripts\run_evidence_scan.py:677:                    except Exception as exe_err:
+  scripts\run_evidence_scan.py:679:                        new_evidence.append({
+  scripts\run_evidence_scan.py:680:                            "tool": tool_name,
+> scripts\run_evidence_scan.py:681:                            "iteration": iteration,
+  scripts\run_evidence_scan.py:682:                            "stdout": f"EXECUTION FAILED: {exe_err}",
+  scripts\run_evidence_scan.py:683:                            "command": cmd,
+  scripts\run_evidence_scan.py:684:                            "custom_filename": f"{task_id}_FAILED.txt",
+  scripts\run_evidence_scan.py:702:                        tool=tool_name, 
+  scripts\run_evidence_scan.py:703:                        stdout=stdout, 
+> scripts\run_evidence_scan.py:704:                        iteration=iteration, 
+  scripts\run_evidence_scan.py:705:                        task_id=task_id
+  scripts\run_evidence_scan.py:706:                    )
+  scripts\run_evidence_scan.py:707:                    for obs in obs_list:
+  scripts\run_evidence_scan.py:714:                    # Step 3: Trace observation extraction
+  scripts\run_evidence_scan.py:715:                    collector.append_trace(create_record("scanner", 
+"parse_observations", 
+> scripts\run_evidence_scan.py:716:                             os.path.basename(collector.pack_path), 
+iteration=iteration,
+  scripts\run_evidence_scan.py:717:                             reason=f"Extracted {len(obs_list)} 
+observations from {tool_name}",
+  scripts\run_evidence_scan.py:718:                             refs={"observation_ids": [o.get("id") for o in 
+obs_list]}))
+  scripts\run_evidence_scan.py:719:
+  scripts\run_evidence_scan.py:720:                # Manifest Update with enhanced metadata
+> scripts\run_evidence_scan.py:721:                collector.generate_manifest(new_evidence, 
+iteration=iteration)
+  scripts\run_evidence_scan.py:722:                evidence_log.extend(new_evidence)
+  scripts\run_evidence_scan.py:723:                
+  scripts\run_evidence_scan.py:724:                # Update Context
+  scripts\run_evidence_scan.py:726:                    "text": "\n".join([f"[TOOL 
+OUTPUT]\n{e['stdout']}\n[/TOOL OUTPUT]" for e in new_evidence]),
+  scripts\run_evidence_scan.py:727:                    "pack_path": collector.pack_path,
+> scripts\run_evidence_scan.py:728:                    "manifest_path": os.path.join(collector.pack_path, 
+"raw_outputs", f"manifest_it{iteration}.json"),
+  scripts\run_evidence_scan.py:729:                    "raw_outputs_path": os.path.join(collector.pack_path, 
+"raw_outputs")
+  scripts\run_evidence_scan.py:730:                }
+  scripts\run_evidence_scan.py:731:
+  scripts\run_evidence_scan.py:732:                # --- STEP 4: ADAPTIVE GATES (A: Surface Check) ---
+> scripts\run_evidence_scan.py:733:                if iteration == 1:
+  scripts\run_evidence_scan.py:734:                    obs_list = collector.load_observations()
+  scripts\run_evidence_scan.py:735:                    s_metrics = gates.compute_surface_metrics(obs_list)
+> scripts\run_evidence_scan.py:736:                    decision = gates.gate_decision(iteration, s_metrics, 
+{"ok": 0, "reject": 0})
+  scripts\run_evidence_scan.py:737:                    
+  scripts\run_evidence_scan.py:738:                    if decision["action"] == "STOP":
+  scripts\run_evidence_scan.py:739:                        reason_code = decision["reason"]
+  scripts\run_evidence_scan.py:740:                        logger.warning(f"ADAPTIVE_GATE STOP (Surface): 
+{reason_code}")
+  scripts\run_evidence_scan.py:741:                        collector.append_trace(create_record("system", 
+"stop_gate", 
+> scripts\run_evidence_scan.py:742:                                    os.path.basename(collector.pack_path), 
+iteration=iteration, 
+  scripts\run_evidence_scan.py:743:                                    status="OK", reason=reason_code))
+  scripts\run_evidence_scan.py:744:                        collector.termination_reason = reason_code
+> scripts\run_evidence_scan.py:745:                        _update_scan_state(collector.pack_path, 
+f"RT{iteration}", progress=100, 
+  scripts\run_evidence_scan.py:746:                                           last_action=f"Stopped by Gate: 
+{reason_code}", 
+  scripts\run_evidence_scan.py:747:                                           status="STOPPED", 
+termination_reason=reason_code)
+> scripts\run_evidence_scan.py:748:                        break # Exit iteration loop 1..3
+  scripts\run_evidence_scan.py:749:
+  scripts\run_evidence_scan.py:750:                # 
+------------------------------------------------------------------
+  scripts\run_evidence_scan.py:751:                # LAYER 2: RED TEAM AUTOPSY (PHASE INTEGRITY)
+  scripts\run_evidence_scan.py:753:                manifest_path = current_context["manifest_path"]
+  scripts\run_evidence_scan.py:754:                if not os.path.exists(manifest_path):
+> scripts\run_evidence_scan.py:755:                     logger.error(f"Layer 2 Gate Failed: Manifest missing 
+for RT{iteration}")
+  scripts\run_evidence_scan.py:756:                     # Fail-Closed logic: If strictly required, we should 
+exit.
+  scripts\run_evidence_scan.py:757:                     # However, to allow partial debugging, we might log 
+heavily. 
+  scripts\run_evidence_scan.py:758:                     # Directive says: "Fail-Closed immediately".
+  scripts\run_evidence_scan.py:759:                     exit_code = 2
+> scripts\run_evidence_scan.py:760:                     raise RuntimeError(f"Layer 2 Gate Failed: Manifest 
+integrity violation Phase RT{iteration}")
+  scripts\run_evidence_scan.py:761:                
+  scripts\run_evidence_scan.py:762:                # Check manifest content
+  scripts\run_evidence_scan.py:763:                with open(manifest_path, 'r') as mf:
+  scripts\run_evidence_scan.py:765:                    if not mdata.get("files") and tasks:
+  scripts\run_evidence_scan.py:766:                        # If tasks executed but no files -> suspicious
+> scripts\run_evidence_scan.py:767:                        logger.warning(f"Layer 2 Warning: Phase 
+RT{iteration} executed tasks but produced no files.")
+  scripts\run_evidence_scan.py:768:            
+  scripts\run_evidence_scan.py:769:            # 2.3 MAS REASONING (RT1-RT3 reasoning)
+> scripts\run_evidence_scan.py:770:            task_prompt = f"Analyze findings from Phase RT{iteration}. 
+Target: {target}."
+  scripts\run_evidence_scan.py:771:            try:
+  scripts\run_evidence_scan.py:772:                responses = pipeline.sequential_collaboration(task_prompt, 
+current_context)
+  scripts\run_evidence_scan.py:773:                pipeline_responses.append(responses)
+  scripts\run_evidence_scan.py:788:
+  scripts\run_evidence_scan.py:789:                # --- STEP 4: ADAPTIVE GATES (B/C: Reliability Check) ---
+> scripts\run_evidence_scan.py:790:                # 1. Get Validator Stats (Rejects for this iteration)
+  scripts\run_evidence_scan.py:791:                reject_count = 0
+  scripts\run_evidence_scan.py:792:                rejected_jsonl = os.path.join(collector.pack_path, 
+"rejected_claims.jsonl")
+  scripts\run_evidence_scan.py:793:                if os.path.exists(rejected_jsonl):
+  scripts\run_evidence_scan.py:798:                                try:
+  scripts\run_evidence_scan.py:799:                                    claim = json.loads(line)
+> scripts\run_evidence_scan.py:800:                                    if claim.get("iteration") == iteration:
+  scripts\run_evidence_scan.py:801:                                        reject_count += 1
+  scripts\run_evidence_scan.py:802:                                except: pass
+  scripts\run_evidence_scan.py:803:                    except: pass
+  scripts\run_evidence_scan.py:808:
+  scripts\run_evidence_scan.py:809:                # 3. Evaluate Decision
+> scripts\run_evidence_scan.py:810:                decision = gates.gate_decision(iteration, s_metrics, 
+v_stats)
+  scripts\run_evidence_scan.py:811:                
+  scripts\run_evidence_scan.py:812:                if decision["action"] == "STOP":
+  scripts\run_evidence_scan.py:813:                    reason_code = decision["reason"]
+  scripts\run_evidence_scan.py:814:                    logger.warning(f"ADAPTIVE_GATE STOP (Reliability): 
+{reason_code}")
+  scripts\run_evidence_scan.py:815:                    collector.append_trace(create_record("system", 
+"stop_gate", 
+> scripts\run_evidence_scan.py:816:                                os.path.basename(collector.pack_path), 
+iteration=iteration, 
+  scripts\run_evidence_scan.py:817:                                status="OK", reason=reason_code))
+  scripts\run_evidence_scan.py:818:                    collector.termination_reason = reason_code
+  scripts\run_evidence_scan.py:819:                    break
+  scripts\run_evidence_scan.py:823:                    logger.warning(f"ADAPTIVE_GATE SKIP: {reason_code}")
+  scripts\run_evidence_scan.py:824:                    collector.append_trace(create_record("system", 
+"skip_phase", 
+> scripts\run_evidence_scan.py:825:                                os.path.basename(collector.pack_path), 
+iteration=iteration, 
+  scripts\run_evidence_scan.py:826:                                status="OK", reason=reason_code))
+> scripts\run_evidence_scan.py:827:                    if iteration == 2:
+  scripts\run_evidence_scan.py:828:                        collector.termination_reason = reason_code
+  scripts\run_evidence_scan.py:829:                        break
+  scripts\run_evidence_scan.py:830:
+  scripts\run_evidence_scan.py:836:                    "traceback": traceback.format_exc()
+  scripts\run_evidence_scan.py:837:                }
+> scripts\run_evidence_scan.py:838:                logger.error(f"PIPELINE_CRASH in iteration {iteration}: 
+{error_data['error_message']}")
+  scripts\run_evidence_scan.py:839:                break # Stop loop on crash
+  scripts\run_evidence_scan.py:840:
+  scripts\run_evidence_scan.py:841:        # 3. RT4 REPORT GENERATION (Token-Bound Hardening)
+  scripts\run_evidence_scan.py:863:        # Sanitize Meta-Tokens (Part 5)
+  scripts\run_evidence_scan.py:864:        def _sanitize_report_text(text):
+> scripts\run_evidence_scan.py:865:            forbidden = ["Iteration", "Phase", "Agent Loop", "Starting 
+Iteration", "Forced Exploration Mode", "Automated Security Assessment"]
+  scripts\run_evidence_scan.py:866:            for token in forbidden:
+  scripts\run_evidence_scan.py:867:                text = text.replace(token, "")
+  scripts\run_evidence_scan.py:868:            return text
+  core\evidence_collector.py:135:        for entry in evidence_log:
+  core\evidence_collector.py:136:            tool      = entry.get("tool", "unknown")
+> core\evidence_collector.py:137:            iteration = entry.get("iteration", 0)
+  core\evidence_collector.py:138:            custom    = entry.get("custom_filename")
+  core\evidence_collector.py:139:
+  core\evidence_collector.py:140:            stdout = entry.get("stdout", "")
+  core\evidence_collector.py:141:            if stdout:
+> core\evidence_collector.py:142:                filename = custom or f"{tool}_raw_it{iteration}.txt"
+  core\evidence_collector.py:143:                self._write_text(f"raw_outputs/{filename}", stdout)
+  core\evidence_collector.py:144:            else:
+> core\evidence_collector.py:145:                logger.debug(f"Skipping empty stdout: tool={tool} 
+it={iteration}")
+  core\evidence_collector.py:146:
+  core\evidence_collector.py:147:            stderr = entry.get("stderr", "")
+  core\evidence_collector.py:148:            if stderr:
+  core\evidence_collector.py:149:                self._write_text(
+> core\evidence_collector.py:150:                    f"raw_outputs/{tool}_stderr_it{iteration}.txt", stderr
+  core\evidence_collector.py:151:                )
+  core\evidence_collector.py:152:
+  core\evidence_collector.py:153:    def add_raw_evidence(self, filename: str, content: str) -> None:
+  core\evidence_collector.py:303:        self,
+  core\evidence_collector.py:304:        evidence_log: List[Dict[str, Any]],
+> core\evidence_collector.py:305:        iteration: int = 0,
+  core\evidence_collector.py:306:        target: Optional[str] = None,
+  core\evidence_collector.py:307:    ) -> None:
+  core\evidence_collector.py:308:        """
+  core\evidence_collector.py:312:        Args:
+  core\evidence_collector.py:313:            evidence_log: List of tool execution metadata dicts.
+> core\evidence_collector.py:314:            iteration:    Current scan iteration number.
+  core\evidence_collector.py:315:            target:       Optional override (defaults to self.target).
+  core\evidence_collector.py:316:        """
+  core\evidence_collector.py:317:        raw_dir = self._path("raw_outputs")
+  core\evidence_collector.py:319:        manifest: Dict[str, Any] = {
+  core\evidence_collector.py:320:            "target":            target or self.target,
+> core\evidence_collector.py:321:            "iteration":         iteration,
+  core\evidence_collector.py:322:            "timestamp":         datetime.now().isoformat(),
+  core\evidence_collector.py:323:            "files":             [],
+  core\evidence_collector.py:324:            "executions":        [],
+  core\evidence_collector.py:328:        for entry in evidence_log:
+  core\evidence_collector.py:329:            tool     = entry.get("tool", "unknown")
+> core\evidence_collector.py:330:            it       = entry.get("iteration", 0)
+  core\evidence_collector.py:331:            task_id  = entry.get("task_id", "unknown")
+  core\evidence_collector.py:332:            filename = entry.get("custom_filename") or 
+f"{tool}_raw_it{it}.txt"
+  core\evidence_collector.py:333:            filepath = os.path.join(raw_dir, filename)
+  core\evidence_collector.py:370:                )
+  core\evidence_collector.py:371:
+> core\evidence_collector.py:372:        rel = f"raw_outputs/manifest_it{iteration}.json"
+  core\evidence_collector.py:373:        
+  core\evidence_collector.py:374:        # Step 1: Include observations.jsonl in the manifest if it exists
+  core\evidence_collector.py:375:        obs_path = self._path("observations.jsonl")
+  core\evidence_collector.py:420:        self,
+  core\evidence_collector.py:421:        planning_data: Optional[Dict[str, Any]],
+> core\evidence_collector.py:422:        iteration: int = 0,
+  core\evidence_collector.py:423:    ) -> None:
+  core\evidence_collector.py:424:        """
+  core\evidence_collector.py:425:        Save isolated planning data for audit trail (M7/M10).
+  core\evidence_collector.py:434:        }
+  core\evidence_collector.py:435:        self._write_json(
+> core\evidence_collector.py:436:            f"planning/planning_plan_it{iteration}.json",
+  core\evidence_collector.py:437:            plan,
+  core\evidence_collector.py:438:            ensure_ascii=False,
+  core\evidence_collector.py:439:        )
+  core\evidence_collector.py:441:        hypotheses = data.get("hypotheses", data.get("reasons", []))
+  core\evidence_collector.py:442:        self._write_json(
+> core\evidence_collector.py:443:            f"planning/planning_hypotheses_it{iteration}.json",
+  core\evidence_collector.py:444:            {"hypotheses": hypotheses},
+  core\evidence_collector.py:445:            ensure_ascii=False,
+  core\evidence_collector.py:446:        )
+  core\evidence_collector.py:447:
+  core\evidence_collector.py:448:        logger.info(
+> core\evidence_collector.py:449:            f"PLANNING_WRITE: it{iteration} "
+  core\evidence_collector.py:450:            f"plan_keys={list(plan.keys())} "
+  core\evidence_collector.py:451:            f"hypo_count={len(hypotheses)}"
+  core\evidence_collector.py:452:        )
+  core\evidence_collector.py:455:        self,
+  core\evidence_collector.py:456:        kb_hits: Optional[List[Dict[str, Any]]],
+> core\evidence_collector.py:457:        iteration: int = 0,
+  core\evidence_collector.py:458:    ) -> None:
+  core\evidence_collector.py:459:        """
+  core\evidence_collector.py:460:        Save KB hits for Validator gating audit (M7/M10).
+  core\evidence_collector.py:463:        hits = kb_hits or []
+  core\evidence_collector.py:464:        self._write_json(
+> core\evidence_collector.py:465:            f"planning/kb_hits_it{iteration}.json",
+  core\evidence_collector.py:466:            hits,
+  core\evidence_collector.py:467:            ensure_ascii=False,
+  core\evidence_collector.py:468:        )
+> core\evidence_collector.py:469:        logger.info(f"PLANNING_WRITE: it{iteration} kb_hits={len(hits)}")
+  core\evidence_collector.py:470:
+  core\evidence_collector.py:471:    # ------------------------------------------------------------------
+  core\evidence_collector.py:472:    # Packaging
+
+
+
+
+==== CODE SEARCH: validator invocation / validator_output / Layer 2 / Gate (run_evidence_scan.py) ====
+
+
+  scripts\run_evidence_scan.py:15:from core.evidence_collector import EvidenceCollector
+  scripts\run_evidence_scan.py:16:from core.classifier import EvidenceClassifier
+  scripts\run_evidence_scan.py:17:from core.trace import create_record, trace_ok, trace_error
+> scripts\run_evidence_scan.py:18:import core.gates as gates
+  scripts\run_evidence_scan.py:19:from core.traffic_budget import TrafficBudget
+  scripts\run_evidence_scan.py:20:
+  scripts\run_evidence_scan.py:21:# Configure logging
+  scripts\run_evidence_scan.py:22:logging.basicConfig(
+  scripts\run_evidence_scan.py:23:    level=logging.INFO,
+  scripts\run_evidence_scan.py:24:    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+  scripts\run_evidence_scan.py:59:        "RT2": "Enumeration",
+  scripts\run_evidence_scan.py:60:        "RT3": "Weakness Validation",
+  scripts\run_evidence_scan.py:61:        "RT4": "Report Generation",
+> scripts\run_evidence_scan.py:62:        "RT5": "Validator Gate"
+  scripts\run_evidence_scan.py:63:    }
+  scripts\run_evidence_scan.py:64:
+  scripts\run_evidence_scan.py:65:    state = {
+  scripts\run_evidence_scan.py:66:        "pack_id": os.path.basename(pack_dir),
+  scripts\run_evidence_scan.py:67:        "rt_phase": rt_phase,
+  scripts\run_evidence_scan.py:68:        "rt_label": labels.get(rt_phase, "Unknown Phase"),
+  scripts\run_evidence_scan.py:83:    except Exception as e:
+  scripts\run_evidence_scan.py:84:        logger.debug(f"Failed to update scan_state.json: {e}")
+  scripts\run_evidence_scan.py:85:
+> scripts\run_evidence_scan.py:86:def _write_scan_result(collector: EvidenceCollector, target: str, status: 
+str, failure_reason: str = None, zip_path: str = None, toolchain: dict = None, exit_code: int = 0, 
+config=None, gate=None, docker=None):
+  scripts\run_evidence_scan.py:87:    """
+  scripts\run_evidence_scan.py:88:    Writes the final SCAN_RESULT_JSON contract.
+  scripts\run_evidence_scan.py:89:    v4.0: Adds Kali Versioning and Install Memory.
+  scripts\run_evidence_scan.py:90:    """
+  scripts\run_evidence_scan.py:91:    
+  scripts\run_evidence_scan.py:92:    # ... (existing payload construction) ...
+  scripts\run_evidence_scan.py:109:        payload["kali_version_current"] = docker.get_current_image_version()
+  scripts\run_evidence_scan.py:110:        payload["kali_image_active"] = docker.image_name
+  scripts\run_evidence_scan.py:111:        
+> scripts\run_evidence_scan.py:112:    if gate:
+> scripts\run_evidence_scan.py:113:        payload["install_memory"] = gate.get_memory_summary()
+  scripts\run_evidence_scan.py:114:        
+  scripts\run_evidence_scan.py:115:    # Red Team Compliance v2.0
+  scripts\run_evidence_scan.py:116:    if config and hasattr(config, "redteam_mode"):
+  scripts\run_evidence_scan.py:117:        payload["mode"] = "red_team" if config.redteam_mode.enabled else 
+"standard"
+  scripts\run_evidence_scan.py:118:        if config.redteam_mode.enabled:
+  scripts\run_evidence_scan.py:119:            payload["red_team_engagement_id"] = 
+config.redteam_mode.engagement_id
+  scripts\run_evidence_scan.py:121:            # We could count actions from the audit log if we parsed it 
+here, 
+  scripts\run_evidence_scan.py:122:            # but for now we just report the mode and engagement.
+  scripts\run_evidence_scan.py:123:
+> scripts\run_evidence_scan.py:124:        # gate.evidence_log has them, but maybe overkill for summary.
+  scripts\run_evidence_scan.py:125:        # We'll stick to memory summary.
+  scripts\run_evidence_scan.py:126:    
+  scripts\run_evidence_scan.py:127:    # Execution Integrity (Secure Boot)
+  scripts\run_evidence_scan.py:128:    # Already computed at start, but ensuring it persists?
+  scripts\run_evidence_scan.py:129:    # run_evidence_scan doesn't hold the sig_hash in a var passed here 
+easily globally
+  scripts\run_evidence_scan.py:130:    # UNLESS execute_signature writes it to a file we read, OR we re-verify?
+  scripts\run_evidence_scan.py:234:    docker = None
+  scripts\run_evidence_scan.py:235:
+  scripts\run_evidence_scan.py:236:    try:
+> scripts\run_evidence_scan.py:237:        # 0. CONFIG & ROE GATE (Part 1)
+  scripts\run_evidence_scan.py:238:        from core.config import get_config
+  scripts\run_evidence_scan.py:239:        config = get_config()
+  scripts\run_evidence_scan.py:240:
+  scripts\run_evidence_scan.py:241:        # Step 2: Initialize Collector early for trace logging
+  scripts\run_evidence_scan.py:242:        collector = EvidenceCollector(target)
+  scripts\run_evidence_scan.py:243:        _update_scan_state(collector.pack_path, "RT0", 5, "Initializing 
+Pipeline")
+  scripts\run_evidence_scan.py:270:                break
+  scripts\run_evidence_scan.py:271:        
+  scripts\run_evidence_scan.py:272:        if not allowed:
+> scripts\run_evidence_scan.py:273:            raise ValueError(f"Target {target} NOT in allowlist. Scan 
+aborted by ROE Gate.")
+  scripts\run_evidence_scan.py:274:
+  scripts\run_evidence_scan.py:275:        # Check Private Ranges
+  scripts\run_evidence_scan.py:276:        if config.redteam.deny_private_ranges:
+  scripts\run_evidence_scan.py:277:            try:
+  scripts\run_evidence_scan.py:278:                # Resolve hostname to IP first if needed (basic check)
+  scripts\run_evidence_scan.py:279:                # For now, just check if it looks like an IP
+  scripts\run_evidence_scan.py:343:        evidence_log = []
+  scripts\run_evidence_scan.py:344:        recon_findings = []
+  scripts\run_evidence_scan.py:345:        
+> scripts\run_evidence_scan.py:346:        # 1.1 Install Approval Gate Wiring
+> scripts\run_evidence_scan.py:347:        # 1.1 Install Approval Gate Wiring (ALWAYS ENABLED v4.0)
+> scripts\run_evidence_scan.py:348:        from core.install_gate import InstallApprovalGate
+> scripts\run_evidence_scan.py:349:        from core.tools import set_install_gate
+  scripts\run_evidence_scan.py:350:        
+> scripts\run_evidence_scan.py:351:        # Instantiate Gate
+> scripts\run_evidence_scan.py:352:        gate = InstallApprovalGate(collector, docker, evidence_log, 
+config.install)
+> scripts\run_evidence_scan.py:353:        set_install_gate(gate)
+  scripts\run_evidence_scan.py:354:        
+> scripts\run_evidence_scan.py:355:        logger.info(f"Install Approval Gate Active (Mode: 
+{config.install.approval_mode}, Enabled: {config.install.enabled})")
+  scripts\run_evidence_scan.py:356:
+  scripts\run_evidence_scan.py:357:
+  scripts\run_evidence_scan.py:358:        
+  scripts\run_evidence_scan.py:359:        logger.info(f"Target: {target}")
+  scripts\run_evidence_scan.py:360:        logger.info(f"Pack: {collector.pack_path}")
+  scripts\run_evidence_scan.py:361:        
+  scripts\run_evidence_scan.py:410:        pipeline = LatentMAS(**kwargs)
+  scripts\run_evidence_scan.py:411:        
+  scripts\run_evidence_scan.py:412:        # ------------------------------------------------------------------
+> scripts\run_evidence_scan.py:413:        # LAYER 1: PRE-SCAN STRUCTURAL GATE (FAIL-CLOSED)
+  scripts\run_evidence_scan.py:414:        # ------------------------------------------------------------------
+> scripts\run_evidence_scan.py:415:        logger.info("Executing Layer 1 Pre-Scan Structural Gate...")
+  scripts\run_evidence_scan.py:416:        
+> scripts\run_evidence_scan.py:417:        # 1.1 Docker Gate
+  scripts\run_evidence_scan.py:418:        if toolchain_status["docker_required"] and not 
+toolchain_status["docker_available"]:
+> scripts\run_evidence_scan.py:419:             logger.error("Layer 1 Gate Failed: Docker required but 
+unavailable.")
+  scripts\run_evidence_scan.py:420:             exit_code = 2
+> scripts\run_evidence_scan.py:421:             raise RuntimeError("Layer 1 Gate Failed: Docker unavailable.")
+  scripts\run_evidence_scan.py:422:             
+> scripts\run_evidence_scan.py:423:        # 1.2 Agent Gate
+  scripts\run_evidence_scan.py:424:        if len(pipeline.agents) < 1:
+> scripts\run_evidence_scan.py:425:             logger.error(f"Layer 1 Gate Failed: LatentMAS initialized with 
+{len(pipeline.agents)} agents (Expected >=1).")
+  scripts\run_evidence_scan.py:426:             exit_code = 2
+> scripts\run_evidence_scan.py:427:             raise RuntimeError("Layer 1 Gate Failed: No agents wired.")
+  scripts\run_evidence_scan.py:428:             
+> scripts\run_evidence_scan.py:429:        # 1.3 Persistence Gate
+  scripts\run_evidence_scan.py:430:        if not os.path.exists(collector.pack_path):
+  scripts\run_evidence_scan.py:431:             exit_code = 2
+> scripts\run_evidence_scan.py:432:             raise RuntimeError("Layer 1 Gate Failed: Pack path does not 
+exist.")
+  scripts\run_evidence_scan.py:433:             
+  scripts\run_evidence_scan.py:434:        manifest0 = os.path.join(collector.pack_path, "raw_outputs", 
+"manifest_it0.json")
+  scripts\run_evidence_scan.py:435:        if not os.path.exists(manifest0):
+  scripts\run_evidence_scan.py:436:             exit_code = 2
+> scripts\run_evidence_scan.py:437:             raise RuntimeError("Layer 1 Gate Failed: Initial manifest 
+missing.")
+  scripts\run_evidence_scan.py:438:             
+> scripts\run_evidence_scan.py:439:        logger.info("Layer 1 Gate PASS: Structural Integrity Verified.")
+  scripts\run_evidence_scan.py:440:
+  scripts\run_evidence_scan.py:441:        # ------------------------------------------------------------------
+  scripts\run_evidence_scan.py:442:        # LAYER 4: MAS SELF-TEST (IN-MEMORY)
+  scripts\run_evidence_scan.py:443:        # ------------------------------------------------------------------
+  scripts\run_evidence_scan.py:444:        logger.info("Executing Layer 4 MAS Self-Test...")
+  scripts\run_evidence_scan.py:445:        try:
+  scripts\run_evidence_scan.py:454:             if not model_loader.model:
+  scripts\run_evidence_scan.py:455:                 raise RuntimeError("ModelLoader has no model loaded.")
+  scripts\run_evidence_scan.py:456:                 
+> scripts\run_evidence_scan.py:457:             logger.info("Layer 4 Gate PASS: MAS Self-Test Verified.")
+  scripts\run_evidence_scan.py:458:        except Exception as e:
+> scripts\run_evidence_scan.py:459:             logger.error(f"Layer 4 Gate FAILED: {e}")
+  scripts\run_evidence_scan.py:460:             exit_code = 3
+  scripts\run_evidence_scan.py:461:             raise e
+  scripts\run_evidence_scan.py:462:        
+  scripts\run_evidence_scan.py:463:        current_context = {
+  scripts\run_evidence_scan.py:464:            "text": "Initial Red Team Assessment Context.",
+  scripts\run_evidence_scan.py:465:            "pack_path": collector.pack_path,
+  scripts\run_evidence_scan.py:561:                           est_duration = config.sqlmap.max_requests * 
+(config.sqlmap.timeout + 1.0) + 60
+  scripts\run_evidence_scan.py:562:                           
+  scripts\run_evidence_scan.py:563:                           try:
+> scripts\run_evidence_scan.py:564:                               gate.ensure_tool("sqlmap", 
+task_id="rt3_orchestration")
+  scripts\run_evidence_scan.py:565:                               res_sql = docker.run_command(base_cmd, 
+timeout=int(est_duration))
+  scripts\run_evidence_scan.py:566:                               
+  scripts\run_evidence_scan.py:567:                               stdout = res_sql["stdout"]
+  scripts\run_evidence_scan.py:568:                               stderr = res_sql["stderr"]
+  scripts\run_evidence_scan.py:569:                               
+  scripts\run_evidence_scan.py:570:                               if "429 Too Many Requests" in stdout or "500 
+Internal Server Error" in stdout:
+  scripts\run_evidence_scan.py:635:                    logger.info(f"[{phase}] Executing {task_id}: {cmd}")
+  scripts\run_evidence_scan.py:636:                    
+  scripts\run_evidence_scan.py:637:                    try:
+> scripts\run_evidence_scan.py:638:                        # v4.0 HARDENING: DYNAMIC TOOL EXECUTION W/ GATE
+  scripts\run_evidence_scan.py:639:                        # 1. Resolve Binary
+  scripts\run_evidence_scan.py:640:                        cmd_parts = shlex.split(cmd)
+  scripts\run_evidence_scan.py:641:                        bin_info = resolve_binary(tool_name, cmd_parts)
+  scripts\run_evidence_scan.py:642:                        binary = bin_info["binary"]
+  scripts\run_evidence_scan.py:643:                        
+> scripts\run_evidence_scan.py:644:                        # 2. Gate Check (Fail-Closed)
+  scripts\run_evidence_scan.py:645:                        # ensure_tool handles checking existence and 
+prompting if missing
+> scripts\run_evidence_scan.py:646:                        if not gate.ensure_tool(binary, task_id=task_id):
+  scripts\run_evidence_scan.py:647:                             raise RuntimeError(f"Tool execution DENIED or 
+INSTALL FAILED: {binary}")
+  scripts\run_evidence_scan.py:648:
+  scripts\run_evidence_scan.py:649:                        # 3. Docker Execution (Persistent Session)
+  scripts\run_evidence_scan.py:650:                        # We use the docker runtime directly.
+  scripts\run_evidence_scan.py:651:                        res = docker.run_command(cmd, timeout=300)
+  scripts\run_evidence_scan.py:652:                        
+  scripts\run_evidence_scan.py:729:                    "raw_outputs_path": os.path.join(collector.pack_path, 
+"raw_outputs")
+  scripts\run_evidence_scan.py:730:                }
+  scripts\run_evidence_scan.py:731:
+> scripts\run_evidence_scan.py:732:                # --- STEP 4: ADAPTIVE GATES (A: Surface Check) ---
+  scripts\run_evidence_scan.py:733:                if iteration == 1:
+  scripts\run_evidence_scan.py:734:                    obs_list = collector.load_observations()
+> scripts\run_evidence_scan.py:735:                    s_metrics = gates.compute_surface_metrics(obs_list)
+> scripts\run_evidence_scan.py:736:                    decision = gates.gate_decision(iteration, s_metrics, 
+{"ok": 0, "reject": 0})
+  scripts\run_evidence_scan.py:737:                    
+  scripts\run_evidence_scan.py:738:                    if decision["action"] == "STOP":
+  scripts\run_evidence_scan.py:739:                        reason_code = decision["reason"]
+> scripts\run_evidence_scan.py:740:                        logger.warning(f"ADAPTIVE_GATE STOP (Surface): 
+{reason_code}")
+> scripts\run_evidence_scan.py:741:                        collector.append_trace(create_record("system", 
+"stop_gate", 
+  scripts\run_evidence_scan.py:742:                                    os.path.basename(collector.pack_path), 
+iteration=iteration, 
+  scripts\run_evidence_scan.py:743:                                    status="OK", reason=reason_code))
+  scripts\run_evidence_scan.py:744:                        collector.termination_reason = reason_code
+  scripts\run_evidence_scan.py:745:                        _update_scan_state(collector.pack_path, 
+f"RT{iteration}", progress=100, 
+> scripts\run_evidence_scan.py:746:                                           last_action=f"Stopped by Gate: 
+{reason_code}", 
+  scripts\run_evidence_scan.py:747:                                           status="STOPPED", 
+termination_reason=reason_code)
+  scripts\run_evidence_scan.py:748:                        break # Exit iteration loop 1..3
+  scripts\run_evidence_scan.py:749:
+  scripts\run_evidence_scan.py:750:                # 
+------------------------------------------------------------------
+> scripts\run_evidence_scan.py:751:                # LAYER 2: RED TEAM AUTOPSY (PHASE INTEGRITY)
+  scripts\run_evidence_scan.py:752:                # 
+------------------------------------------------------------------
+  scripts\run_evidence_scan.py:753:                manifest_path = current_context["manifest_path"]
+  scripts\run_evidence_scan.py:754:                if not os.path.exists(manifest_path):
+> scripts\run_evidence_scan.py:755:                     logger.error(f"Layer 2 Gate Failed: Manifest missing 
+for RT{iteration}")
+  scripts\run_evidence_scan.py:756:                     # Fail-Closed logic: If strictly required, we should 
+exit.
+  scripts\run_evidence_scan.py:757:                     # However, to allow partial debugging, we might log 
+heavily. 
+  scripts\run_evidence_scan.py:758:                     # Directive says: "Fail-Closed immediately".
+  scripts\run_evidence_scan.py:759:                     exit_code = 2
+> scripts\run_evidence_scan.py:760:                     raise RuntimeError(f"Layer 2 Gate Failed: Manifest 
+integrity violation Phase RT{iteration}")
+  scripts\run_evidence_scan.py:761:                
+  scripts\run_evidence_scan.py:762:                # Check manifest content
+  scripts\run_evidence_scan.py:763:                with open(manifest_path, 'r') as mf:
+  scripts\run_evidence_scan.py:764:                    mdata = json.load(mf)
+  scripts\run_evidence_scan.py:765:                    if not mdata.get("files") and tasks:
+  scripts\run_evidence_scan.py:766:                        # If tasks executed but no files -> suspicious
+> scripts\run_evidence_scan.py:767:                        logger.warning(f"Layer 2 Warning: Phase 
+RT{iteration} executed tasks but produced no files.")
+  scripts\run_evidence_scan.py:768:            
+  scripts\run_evidence_scan.py:769:            # 2.3 MAS REASONING (RT1-RT3 reasoning)
+  scripts\run_evidence_scan.py:770:            task_prompt = f"Analyze findings from Phase RT{iteration}. 
+Target: {target}."
+  scripts\run_evidence_scan.py:771:            try:
+  scripts\run_evidence_scan.py:772:                responses = pipeline.sequential_collaboration(task_prompt, 
+current_context)
+  scripts\run_evidence_scan.py:773:                pipeline_responses.append(responses)
+  scripts\run_evidence_scan.py:786:                            ok_count = len(round_claims)
+  scripts\run_evidence_scan.py:787:                        except: pass
+  scripts\run_evidence_scan.py:788:
+> scripts\run_evidence_scan.py:789:                # --- STEP 4: ADAPTIVE GATES (B/C: Reliability Check) ---
+  scripts\run_evidence_scan.py:790:                # 1. Get Validator Stats (Rejects for this iteration)
+  scripts\run_evidence_scan.py:791:                reject_count = 0
+  scripts\run_evidence_scan.py:792:                rejected_jsonl = os.path.join(collector.pack_path, 
+"rejected_claims.jsonl")
+  scripts\run_evidence_scan.py:793:                if os.path.exists(rejected_jsonl):
+  scripts\run_evidence_scan.py:794:                    try:
+  scripts\run_evidence_scan.py:795:                        with open(rejected_jsonl, "r", encoding="utf-8") as 
+rf:
+  scripts\run_evidence_scan.py:804:                
+  scripts\run_evidence_scan.py:805:                v_stats = {"ok": ok_count, "reject": reject_count}
+  scripts\run_evidence_scan.py:806:                obs_list = collector.load_observations()
+> scripts\run_evidence_scan.py:807:                s_metrics = gates.compute_surface_metrics(obs_list)
+  scripts\run_evidence_scan.py:808:
+  scripts\run_evidence_scan.py:809:                # 3. Evaluate Decision
+> scripts\run_evidence_scan.py:810:                decision = gates.gate_decision(iteration, s_metrics, 
+v_stats)
+  scripts\run_evidence_scan.py:811:                
+  scripts\run_evidence_scan.py:812:                if decision["action"] == "STOP":
+  scripts\run_evidence_scan.py:813:                    reason_code = decision["reason"]
+> scripts\run_evidence_scan.py:814:                    logger.warning(f"ADAPTIVE_GATE STOP (Reliability): 
+{reason_code}")
+> scripts\run_evidence_scan.py:815:                    collector.append_trace(create_record("system", 
+"stop_gate", 
+  scripts\run_evidence_scan.py:816:                                os.path.basename(collector.pack_path), 
+iteration=iteration, 
+  scripts\run_evidence_scan.py:817:                                status="OK", reason=reason_code))
+  scripts\run_evidence_scan.py:818:                    collector.termination_reason = reason_code
+  scripts\run_evidence_scan.py:819:                    break
+  scripts\run_evidence_scan.py:820:
+  scripts\run_evidence_scan.py:821:                if decision["action"] == "SKIP_EXPLOIT":
+  scripts\run_evidence_scan.py:822:                    reason_code = decision["reason"]
+> scripts\run_evidence_scan.py:823:                    logger.warning(f"ADAPTIVE_GATE SKIP: {reason_code}")
+  scripts\run_evidence_scan.py:824:                    collector.append_trace(create_record("system", 
+"skip_phase", 
+  scripts\run_evidence_scan.py:825:                                os.path.basename(collector.pack_path), 
+iteration=iteration, 
+  scripts\run_evidence_scan.py:826:                                status="OK", reason=reason_code))
+  scripts\run_evidence_scan.py:827:                    if iteration == 2:
+  scripts\run_evidence_scan.py:828:                        collector.termination_reason = reason_code
+  scripts\run_evidence_scan.py:829:                        break
+  scripts\run_evidence_scan.py:852:        if collector.termination_reason:
+  scripts\run_evidence_scan.py:853:            final_narrative = (
+  scripts\run_evidence_scan.py:854:                f"# Adaptive Scan Termination: 
+{collector.termination_reason}\n\n"
+> scripts\run_evidence_scan.py:855:                "The automated assessment has concluded early based on 
+evidence-driven adaptive gates.\n\n"
+  scripts\run_evidence_scan.py:856:                f"**Termination Reason**: 
+{collector.termination_reason}\n\n"
+  scripts\run_evidence_scan.py:857:                "Initial reconnaissance did not yield sufficient attack 
+surface or artifacts to warrant further deep exploitation, "
+  scripts\run_evidence_scan.py:858:                "or the process was halted to maintain pipeline 
+reliability."
+  scripts\run_evidence_scan.py:859:            )
+  scripts\run_evidence_scan.py:860:        else:
+  scripts\run_evidence_scan.py:861:            final_narrative = pipeline_responses[-1][-1]['response'] if 
+pipeline_responses and pipeline_responses[-1] else "No narrative produced."
+  scripts\run_evidence_scan.py:919:
+  scripts\run_evidence_scan.py:920:        zip_path = collector.package_final()
+  scripts\run_evidence_scan.py:921:        
+> scripts\run_evidence_scan.py:922:        # RT5: VALIDATOR GATE (Part 2)
+> scripts\run_evidence_scan.py:923:        # Execute validator.py against the generated report and findings
+  scripts\run_evidence_scan.py:924:        # Bypass if early stop (expected fewer artifacts)
+  scripts\run_evidence_scan.py:925:        if not error_data and not collector.termination_reason:
+> scripts\run_evidence_scan.py:926:            logger.info("Executing RT5 Validator Gate...")
+  scripts\run_evidence_scan.py:927:            import subprocess
+  scripts\run_evidence_scan.py:928:            
+  scripts\run_evidence_scan.py:929:            # The validator script path
+> scripts\run_evidence_scan.py:930:            validator_script = os.path.join(os.path.dirname(__file__), 
+"validator.py")
+  scripts\run_evidence_scan.py:931:            
+  scripts\run_evidence_scan.py:932:            # We need to run it against the PACK path
+> scripts\run_evidence_scan.py:933:            # python validator.py --evidence <pack_path>
+  scripts\run_evidence_scan.py:934:            try:
+  scripts\run_evidence_scan.py:935:                # Use current python executable
+  scripts\run_evidence_scan.py:936:                # Use current python executable
+> scripts\run_evidence_scan.py:937:                val_out_path = os.path.join(collector.pack_path, 
+"validator_output.json")
+  scripts\run_evidence_scan.py:938:                cmd = [sys.executable, validator_script, "--evidence", 
+collector.pack_path, "--out", val_out_path]
+  scripts\run_evidence_scan.py:939:                # Force stdout capture
+  scripts\run_evidence_scan.py:940:                res = subprocess.run(cmd, capture_output=True, text=True, 
+timeout=60)
+  scripts\run_evidence_scan.py:941:                
+  scripts\run_evidence_scan.py:942:                # Check output file for validation result 
+(Zero-Hallucination Strictness)
+  scripts\run_evidence_scan.py:943:                validator_passed = False
+  scripts\run_evidence_scan.py:1002:        if exit_code == 0 and collector:
+  scripts\run_evidence_scan.py:1003:            # Bypass Layer 3 for adaptive stops (expected behavior to have 
+fewer artifacts)
+  scripts\run_evidence_scan.py:1004:            if collector.termination_reason in ["NO_SURFACE_AFTER_RECON", 
+"NO_DISCOVERY_ARTIFACTS"]:
+> scripts\run_evidence_scan.py:1005:                 logger.info(f"Layer 3 Gate Bypass: Scan stopped early by 
+gate ({collector.termination_reason})")
+  scripts\run_evidence_scan.py:1006:            else:
+  scripts\run_evidence_scan.py:1007:                findings_path = os.path.join(collector.pack_path, 
+"findings.json")
+  scripts\run_evidence_scan.py:1008:                report_path = os.path.join(collector.pack_path, 
+"report_final.md")
+  scripts\run_evidence_scan.py:1009:                
+  scripts\run_evidence_scan.py:1010:                # 3.1 Findings Existence
+  scripts\run_evidence_scan.py:1011:                if not os.path.exists(findings_path):
+> scripts\run_evidence_scan.py:1012:                     logger.error("Layer 3 Gate Failed: findings.json 
+missing")
+  scripts\run_evidence_scan.py:1013:                     exit_code = 2
+  scripts\run_evidence_scan.py:1014:                     failure_reason = "Layer 3 structural integrity 
+failed: missing findings.json"
+  scripts\run_evidence_scan.py:1015:                
+  scripts\run_evidence_scan.py:1016:                # 3.2 Report Existence & Content
+  scripts\run_evidence_scan.py:1017:                if not os.path.exists(report_path):
+> scripts\run_evidence_scan.py:1018:                     logger.error("Layer 3 Gate Failed: report_final.md 
+missing")
+  scripts\run_evidence_scan.py:1019:                     exit_code = 2
+  scripts\run_evidence_scan.py:1020:                     failure_reason = "Layer 3 structural integrity 
+failed: missing report_final.md"
+  scripts\run_evidence_scan.py:1021:                elif os.path.getsize(report_path) == 0:
+> scripts\run_evidence_scan.py:1022:                     logger.error("Layer 3 Gate Failed: report_final.md is 
+empty")
+  scripts\run_evidence_scan.py:1023:                     exit_code = 2
+  scripts\run_evidence_scan.py:1024:                     failure_reason = "Layer 3 structural integrity 
+failed: empty report_final.md"
+  scripts\run_evidence_scan.py:1025:                 
+  scripts\run_evidence_scan.py:1026:        # 
+------------------------------------------------------------------
+> scripts\run_evidence_scan.py:1027:        # LAYER 2: RT5 VALIDATOR INTEGRITY CHECK (Post-Loop)
+  scripts\run_evidence_scan.py:1028:        # 
+------------------------------------------------------------------
+  scripts\run_evidence_scan.py:1029:        # If we are supposedly successful, the validator MUST have passed.
+> scripts\run_evidence_scan.py:1030:        _update_scan_state(collector.pack_path, "RT5", 95, "Running 
+Validator Gate")
+  scripts\run_evidence_scan.py:1031:        if exit_code == 0 and collector:
+> scripts\run_evidence_scan.py:1032:             # SKIP validator check if stopped early by gate (legitimate 
+early path)
+  scripts\run_evidence_scan.py:1033:             if collector.termination_reason in ["NO_SURFACE_AFTER_RECON", 
+"NO_DISCOVERY_ARTIFACTS"]:
+> scripts\run_evidence_scan.py:1034:                 logger.info(f"Layer 2/5 Gate Bypass: Scan stopped early 
+by gate ({collector.termination_reason})")
+  scripts\run_evidence_scan.py:1035:             else:
+> scripts\run_evidence_scan.py:1036:                 val_out_path = os.path.join(collector.pack_path, 
+"validator_output.json")
+  scripts\run_evidence_scan.py:1037:                 if not os.path.exists(val_out_path):
+> scripts\run_evidence_scan.py:1038:                     logger.error("Layer 2/5 Gate Failed: 
+validator_output.json missing")
+  scripts\run_evidence_scan.py:1039:                     exit_code = 4
+> scripts\run_evidence_scan.py:1040:                     failure_reason = "Layer 2 Gate Failed: Validator did 
+not execute or produce output."
+  scripts\run_evidence_scan.py:1041:                 else:
+  scripts\run_evidence_scan.py:1042:                     try:
+  scripts\run_evidence_scan.py:1043:                         with open(val_out_path, 'r') as vf:
+  scripts\run_evidence_scan.py:1044:                             vdata = json.load(vf)
+  scripts\run_evidence_scan.py:1045:                             if not vdata.get("validation_summary", 
+{}).get("all_pass", False):
+> scripts\run_evidence_scan.py:1046:                                 logger.error("Layer 2/5 Gate Failed: 
+Validator rejected findings.")
+  scripts\run_evidence_scan.py:1047:                                 exit_code = 4
+> scripts\run_evidence_scan.py:1048:                                 failure_reason = "Layer 2 Gate Failed: 
+Validator rejected findings (Hallucination/Integrity)."
+  scripts\run_evidence_scan.py:1049:                     except:
+  scripts\run_evidence_scan.py:1050:                         exit_code = 4
+> scripts\run_evidence_scan.py:1051:                         failure_reason = "Layer 2 Gate Failed: Validator 
+output currupted."
+  scripts\run_evidence_scan.py:1052:
+  scripts\run_evidence_scan.py:1053:        # CONTRACT: Always Emit SCAN_RESULT_JSON
+  scripts\run_evidence_scan.py:1054:        try:
+  scripts\run_evidence_scan.py:1055:            status = "success" if exit_code == 0 else "failed"
+  scripts\run_evidence_scan.py:1056:            final_ui_status = status.upper()
+  scripts\run_evidence_scan.py:1057:            if exit_code == 0 and getattr(collector, "termination_reason", 
+None):
+  scripts\run_evidence_scan.py:1073:                toolchain=toolchain_status,
+  scripts\run_evidence_scan.py:1074:                exit_code=exit_code,
+  scripts\run_evidence_scan.py:1075:                config=config, # Pass config
+> scripts\run_evidence_scan.py:1076:                gate=gate, # Pass gate
+  scripts\run_evidence_scan.py:1077:                docker=docker # Pass docker
+  scripts\run_evidence_scan.py:1078:            )
+  scripts\run_evidence_scan.py:1079:
+  scripts\run_evidence_scan.py:1080:            # FORCE EXIT CODE SYNC
+  scripts\run_evidence_scan.py:1081:            if exit_code != 0:
+  scripts\run_evidence_scan.py:1082:                sys.exit(exit_code)
+  scripts\run_evidence_scan.py:1092:
+  scripts\run_evidence_scan.py:1093:if __name__ == "__main__":
+  scripts\run_evidence_scan.py:1094:    import argparse
+> scripts\run_evidence_scan.py:1095:    parser = argparse.ArgumentParser(description="CyberGuard-AI 
+Evidence-Gated Scanner")
+  scripts\run_evidence_scan.py:1096:    parser.add_argument("--target", required=True, help="Target IP or 
+Domain")
+  scripts\run_evidence_scan.py:1097:    parser.add_argument("--model", default="qwen2.5:7b", help="Model to 
+use (default: qwen2.5:7b)")
+  scripts\run_evidence_scan.py:1098:    
+> scripts\run_evidence_scan.py:1099:    # Internal Lab / Install Gate Flags
+> scripts\run_evidence_scan.py:1100:    parser.add_argument("--internal-lab", action="store_true", 
+default=True, help="Enable internal lab features (like install gate)")
+  scripts\run_evidence_scan.py:1101:    parser.add_argument("--install-approval-mode", default="auto-approve", 
+choices=["menu", "auto-approve", "auto-deny"], help="Install approval mode")
+  scripts\run_evidence_scan.py:1102:    parser.add_argument("--install-approval-timeout", type=int, 
+default=20, help="Approval timeout in seconds")
+  scripts\run_evidence_scan.py:1103:    parser.add_argument("--approve-all-installs", action="store_true", 
+default=True, help="Auto-approve all installs")
+  scripts\run_evidence_scan.py:1104:    parser.add_argument("--deny-all-installs", action="store_true", 
+help="Auto-deny all installs")
+  scripts\run_evidence_scan.py:1105:    
+  scripts\run_evidence_scan.py:1106:    # Secure Boot Flag
+
+
+
+
+==== CODE SNIPPET: evidence_collector.py (lines 1..240) ====
+
+---- core\evidence_collector.py lines 1..240 ----
+    1: """
+    2: Evidence Collector for CyberGuard-AI
+    3: Aggregates diagnostic evidence from a scan into a structured evidence pack.
+    4: 
+    5: CHANGELOG v2:
+    6: - Fixed: generate_manifest() had "kf.iq" hardcoded as target.
+    7:          Now uses self.target set in __init__, with optional per-call override.
+    8: - Fixed: hashlib imported inside generate_manifest(). Moved to top-level.
+    9: - Fixed: collect_raw_outputs() wrote empty files silently for missing stdout.
+   10:          Now skips empty stdout with DEBUG log.
+   11: - Fixed: add_raw_evidence() wrote empty files silently.
+   12:          Now skips empty content with DEBUG log.
+   13: - Fixed: package_final() had no guard against empty pack.
+   14:          Now warns if raw_outputs dir is empty before zipping.
+   15: - Added: target parameter in __init__ â€” stored on instance for manifest use.
+   16: - Added: _path() helper â€” eliminates repeated os.path.join(self.pack_path, ...).
+   17: - Added: _write_json() helper â€” single place for all JSON writes with error handling.
+   18: - Added: _write_text() helper â€” single place for all text writes with error handling.
+   19: - Changed: All internal path construction uses _path() helper.
+   20: - Changed: Module-level constants for subdirs and alias mappings.
+   21: """
+   22: 
+   23: import hashlib
+   24: import json
+   25: import logging
+   26: import os
+   27: import shutil
+   28: from datetime import datetime
+   29: from typing import Any, Dict, List, Optional
+   30: from core.trace import trace_event, trace_ok, trace_reject, trace_error
+   31: 
+   32: logger = logging.getLogger(__name__)
+   33: 
+   34: # Sub-directories created inside every evidence pack
+   35: _SUBDIRS = ("raw_outputs", "memory_snapshots", "logs", "drafts", "planning")
+   36: 
+   37: # Canonical alias mappings required by production verifiers (R6)
+   38: # Alias â†’ ordered list of source filenames to try (first match wins)
+   39: _CANONICAL_ALIASES: Dict[str, List[str]] = {
+   40:     "curl_headers_it0.txt":  ["curl_head_raw_it0.txt"],
+   41:     "home_it0.html":         ["curl_get_root_raw_it0.txt", "curl_get_home_raw_it0.txt"],
+   42:     "baseline_404_it0.html": ["curl_get_baseline_404_raw_it0.txt"],
+   43: }
+   44: 
+   45: # Same mappings for manifest capture (alias â†’ single canonical source)
+   46: _ALIAS_TO_SOURCE: Dict[str, str] = {
+   47:     "curl_headers_it0.txt":  "curl_head_raw_it0.txt",
+   48:     "home_it0.html":         "curl_get_root_raw_it0.txt",
+   49:     "baseline_404_it0.html": "curl_get_baseline_404_raw_it0.txt",
+   50: }
+   51: 
+   52: 
+   53: class EvidenceCollector:
+   54:     """
+   55:     Aggregates diagnostic evidence from a scan into a structured pack directory.
+   56: 
+   57:     Directory layout:
+   58:         evidence_packs/
+   59:         â””â”€â”€ evidence_pack_<timestamp>/
+   60:             â”œâ”€â”€ raw_outputs/        Tool stdout, stderr, RT0 JSON, manifests
+   61:             â”œâ”€â”€ memory_snapshots/   Per-agent input/output snapshots
+   62:             â”œâ”€â”€ drafts/             Intermediate agent draft responses
+   63:             â”œâ”€â”€ planning/           Isolated planner data and KB hits
+   64:             â”œâ”€â”€ logs/               Copied system log files
+   65:             â”œâ”€â”€ findings.json       Structured vulnerability claims
+   66:             â”œâ”€â”€ report_final.md     Final security report
+   67:             â””â”€â”€ docker_execution_details.json
+   68:     """
+   69: 
+   70:     def __init__(
+   71:         self,
+   72:         base_dir: str = "evidence_packs",
+   73:         target: str = "unknown",
+   74:     ):
+   75:         self.target = target
+   76:         self.timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+   77:         self.pack_name = f"evidence_pack_{self.timestamp}"
+   78:         self.pack_path = os.path.join(base_dir, self.pack_name)
+   79:         self.last_manifest_path: Optional[str] = None
+   80:         self.termination_reason: Optional[str] = None
+   81: 
+   82:         os.makedirs(self.pack_path, exist_ok=True)
+   83:         for sub in _SUBDIRS:
+   84:             os.makedirs(self._path(sub), exist_ok=True)
+   85:             
+   86:         # Ensure core JSONL files exist immediately for UI/Polling
+   87:         for jsonl in ["observations.jsonl", "trace.jsonl"]:
+   88:             open(self._path(jsonl), "a").close()
+   89: 
+   90:     # ------------------------------------------------------------------
+   91:     # Internal path / IO helpers
+   92:     # ------------------------------------------------------------------
+   93: 
+   94:     def _path(self, *parts: str) -> str:
+   95:         """Build an absolute path rooted at pack_path."""
+   96:         return os.path.join(self.pack_path, *parts)
+   97: 
+   98:     def _write_json(self, rel_path: str, data: Any, **json_kwargs) -> None:
+   99:         """
+  100:         Write data as JSON to rel_path (relative to pack_path).
+  101:         Logs an error on failure â€” never crashes the calling scan.
+  102:         """
+  103:         full = self._path(rel_path)
+  104:         try:
+  105:             with open(full, "w", encoding="utf-8") as f:
+  106:                 json.dump(data, f, indent=4, **json_kwargs)
+  107:         except Exception as exc:
+  108:             logger.error(f"JSON write failed â†’ {full}: {exc}")
+  109: 
+  110:     def _write_text(self, rel_path: str, content: str) -> None:
+  111:         """
+  112:         Write text to rel_path (relative to pack_path).
+  113:         Logs an error on failure â€” never crashes the calling scan.
+  114:         """
+  115:         full = self._path(rel_path)
+  116:         try:
+  117:             with open(full, "w", encoding="utf-8") as f:
+  118:                 f.write(content)
+  119:         except Exception as exc:
+  120:             logger.error(f"Text write failed â†’ {full}: {exc}")
+  121: 
+  122:     # ------------------------------------------------------------------
+  123:     # Docker / tool execution metadata
+  124:     # ------------------------------------------------------------------
+  125: 
+  126:     def collect_docker_metadata(self, evidence_log: List[Dict[str, Any]]) -> None:
+  127:         """Save execution metadata for each tool run."""
+  128:         self._write_json("docker_execution_details.json", evidence_log)
+  129: 
+  130:     def collect_raw_outputs(self, evidence_log: List[Dict[str, Any]]) -> None:
+  131:         """
+  132:         Save raw stdout and stderr for each tool execution (R6).
+  133:         Skips entries with empty stdout instead of writing empty files.
+  134:         """
+  135:         for entry in evidence_log:
+  136:             tool      = entry.get("tool", "unknown")
+  137:             iteration = entry.get("iteration", 0)
+  138:             custom    = entry.get("custom_filename")
+  139: 
+  140:             stdout = entry.get("stdout", "")
+  141:             if stdout:
+  142:                 filename = custom or f"{tool}_raw_it{iteration}.txt"
+  143:                 self._write_text(f"raw_outputs/{filename}", stdout)
+  144:             else:
+  145:                 logger.debug(f"Skipping empty stdout: tool={tool} it={iteration}")
+  146: 
+  147:             stderr = entry.get("stderr", "")
+  148:             if stderr:
+  149:                 self._write_text(
+  150:                     f"raw_outputs/{tool}_stderr_it{iteration}.txt", stderr
+  151:                 )
+  152: 
+  153:     def add_raw_evidence(self, filename: str, content: str) -> None:
+  154:         """
+  155:         Write arbitrary content directly to raw_outputs/.
+  156:         Skips empty content instead of writing empty files.
+  157:         """
+  158:         if not content:
+  159:             logger.debug(f"add_raw_evidence: skipping empty content for {filename}")
+  160:             return
+  161:         self._write_text(f"raw_outputs/{filename}", content)
+  162: 
+  163:     # ------------------------------------------------------------------
+  164:     # Canonical aliases
+  165:     # ------------------------------------------------------------------
+  166: 
+  167:     def create_canonical_aliases(self) -> None:
+  168:         """
+  169:         Create canonical filenames required by production verifiers (R6).
+  170:         For each alias, tries source candidates in order â€” copies first match.
+  171:         """
+  172:         raw_dir = self._path("raw_outputs")
+  173:         for alias, sources in _CANONICAL_ALIASES.items():
+  174:             for src in sources:
+  175:                 src_path = os.path.join(raw_dir, src)
+  176:                 if os.path.exists(src_path):
+  177:                     try:
+  178:                         shutil.copy(src_path, os.path.join(raw_dir, alias))
+  179:                         logger.info(f"Canonical alias created: {alias} â† {src}")
+  180:                     except Exception as exc:
+  181:                         logger.warning(f"Could not create alias {alias}: {exc}")
+  182:                     break
+  183: 
+  184:     # ------------------------------------------------------------------
+  185:     # Findings
+  186:     # ------------------------------------------------------------------
+  187: 
+  188:     def generate_findings_json(self, claims: List[Dict[str, Any]]) -> None:
+  189:         """Write structured vulnerability claims to findings.json."""
+  190:         self._write_json("findings.json", {"claims": claims})
+  191: 
+  192:     # ------------------------------------------------------------------
+  193:     # Observations (Step 1)
+  194:     # ------------------------------------------------------------------
+  195: 
+  196:     def append_observation(self, obs_dict: Dict[str, Any]) -> None:
+  197:         """
+  198:         Append a single observation to observations.jsonl in the pack root.
+  199:         Ensures line-delimited JSON with atomic-ish flush/fsync.
+  200:         """
+  201:         full_path = self._path("observations.jsonl")
+  202:         try:
+  203:             # Use append mode. Open/Write/Flush/Fsync to minimize corruption risk.
+  204:             with open(full_path, "a", encoding="utf-8") as f:
+  205:                 f.write(json.dumps(obs_dict) + "\n")
+  206:                 f.flush()
+  207:         except Exception as exc:
+  208:             logger.error(f"Failed to append observation to {full_path}: {exc}")
+  209: 
+  210:     def load_observations(self) -> List[Dict[str, Any]]:
+  211:         """
+  212:         Load all observations from observations.jsonl.
+  213:         Robust: fails-closed per line to protect session integrity.
+  214:         """
+  215:         full_path = self._path("observations.jsonl")
+  216:         obs_list = []
+  217:         if not os.path.exists(full_path):
+  218:             return []
+  219:         
+  220:         try:
+  221:             with open(full_path, "r", encoding="utf-8") as f:
+  222:                 for i, line in enumerate(f):
+  223:                     line = line.strip()
+  224:                     if not line: continue
+  225:                     try:
+  226:                         data = json.loads(line)
+  227:                         # Minimal schema check
+  228:                         if "observation_type" in data and "raw_ref" in data:
+  229:                             obs_list.append(data)
+  230:                         else:
+  231:                             logger.error(f"[OBS_LOAD] Line {i+1} missing core keys. Skipping.")
+  232:                     except json.JSONDecodeError as jde:
+  233:                         logger.error(f"[OBS_LOAD] Line {i+1} malformed JSON. Skipping: {jde}")
+  234:         except Exception as e:
+  235:             logger.error(f"[OBS_LOAD] Fatal error reading observations file: {e}")
+  236:             
+  237:         return obs_list
+  238: 
+  239:     def append_trace(self, record_dict: Dict[str, Any]) -> bool:
+  240:         """

@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Date: Wed, 11 Feb 2026 14:55:01 GMT
+Server: Apache
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=fb9c79b088b956f60cd66993cf6db24e; path=/
+Upgrade: h2,h2c
+Connection: Upgrade
+Content-Type: text/html; charset=UTF-8
+

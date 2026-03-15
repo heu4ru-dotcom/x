@@ -1,0 +1,136 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-8.4.2, pluggy-1.5.0 -- C:\Users\picka-1\anaconda3\python.exe
+cachedir: .pytest_cache
+rootdir: G:\shanon ai agent\cyberguard-ai
+configfile: pyproject.toml
+plugins: anyio-4.12.1
+collecting ... collected 1 item
+
+tests/test_scanner_manifest_load.py::TestScannerManifestLoad::test_scanner_loads_with_memory_propagation FAILED
+
+================================== FAILURES ===================================
+_____ TestScannerManifestLoad.test_scanner_loads_with_memory_propagation ______
+
+self = <tests.test_scanner_manifest_load.TestScannerManifestLoad testMethod=test_scanner_loads_with_memory_propagation>
+
+    def test_scanner_loads_with_memory_propagation(self):
+        """Verify ScannerAgent loads evidence when pack_path is in memory."""
+        from agents.scanner import ScannerAgent
+        from core.latent_mas import WorkingMemory
+    
+        mock_loader = MagicMock()
+        scanner = ScannerAgent(mock_loader)
+    
+        # Simulate memory propagation
+        mem = WorkingMemory(
+            kv_caches=[],
+            input_context="Initial Context",
+            narrative="Starting...",
+            structured_findings=[],
+            latent_steps=0,
+            pack_path=self.test_pack,
+            manifest_path=self.manifest_path
+        )
+    
+        # This should NOT raise RuntimeError because paths are present
+        try:
+            # We call generate_latent_thoughts which internaly calls load_evidence_text
+            # Note: it will call analyze_findings which we don't mock but it should work
+>           scanner.generate_latent_thoughts("Test task", previous_memory=mem)
+
+tests\test_scanner_manifest_load.py:68: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <agents.scanner.ScannerAgent object at 0x000001E2ABF0E660>
+task = 'Test task'
+previous_memory = WorkingMemory(kv_caches=[], input_context='Initial Context', narrative='Starting...', structured_findings=[], latent_s...path='G:\\shanon ai agent\\cyberguard-ai\\tests\\test_pack_m11\\raw_outputs\\manifest_it0.json', raw_outputs_path=None)
+
+    def generate_latent_thoughts(self, task: str, previous_memory: Optional[WorkingMemory] = None) -> str:
+        """
+        Scanner logic: Ingest evidence from manifest and identify vulnerabilities.
+        M11: Enforce manifest-driven ingestion with fail-closed logic.
+        """
+        # 1. Resolve Path Metadata
+        if previous_memory:
+            # DEBUG
+            print(f"DEBUG_MEM_TYPE: {type(previous_memory)}")
+            print(f"DEBUG_MEM_VARS: {vars(previous_memory)}")
+            try:
+                pack_path = previous_memory.pack_path
+                manifest_path = previous_memory.manifest_path
+                print(f"DEBUG_DIRECT_PATHS: pack={pack_path}, manifest={manifest_path}")
+            except AttributeError as e:
+                print(f"DEBUG_ATTR_ERROR: {e}")
+                pack_path = None
+                manifest_path = None
+        else:
+            pack_path = None
+            manifest_path = None
+    
+        if not pack_path or not manifest_path:
+            logger.error(f"SCANNER_FAIL_CLOSED: missing path metadata (pack={pack_path}, manifest={manifest_path})")
+>           raise RuntimeError(f"Scanner execution aborted: Missing evidence pack path metadata. (pack={pack_path or 'MISSING'}, manifest={manifest_path or 'MISSING'})")
+E           RuntimeError: Scanner execution aborted: Missing evidence pack path metadata. (pack=MISSING, manifest=MISSING)
+
+agents\scanner.py:141: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.test_scanner_manifest_load.TestScannerManifestLoad testMethod=test_scanner_loads_with_memory_propagation>
+
+    def test_scanner_loads_with_memory_propagation(self):
+        """Verify ScannerAgent loads evidence when pack_path is in memory."""
+        from agents.scanner import ScannerAgent
+        from core.latent_mas import WorkingMemory
+    
+        mock_loader = MagicMock()
+        scanner = ScannerAgent(mock_loader)
+    
+        # Simulate memory propagation
+        mem = WorkingMemory(
+            kv_caches=[],
+            input_context="Initial Context",
+            narrative="Starting...",
+            structured_findings=[],
+            latent_steps=0,
+            pack_path=self.test_pack,
+            manifest_path=self.manifest_path
+        )
+    
+        # This should NOT raise RuntimeError because paths are present
+        try:
+            # We call generate_latent_thoughts which internaly calls load_evidence_text
+            # Note: it will call analyze_findings which we don't mock but it should work
+            scanner.generate_latent_thoughts("Test task", previous_memory=mem)
+    
+            # Verify memory was updated with loaded evidence
+            self.assertIn(self.content, scanner.working_memory.input_context)
+            self.assertIn(f"[RAW_FILE name={self.raw_file}", scanner.working_memory.input_context)
+    
+        except RuntimeError as e:
+>           self.fail(f"ScannerAgent raised RuntimeError unexpectedly: {e}")
+E           AssertionError: ScannerAgent raised RuntimeError unexpectedly: Scanner execution aborted: Missing evidence pack path metadata. (pack=MISSING, manifest=MISSING)
+
+tests\test_scanner_manifest_load.py:75: AssertionError
+------------------------------ Captured log call ------------------------------
+ERROR    agents.scanner:scanner.py:140 SCANNER_FAIL_CLOSED: missing path metadata (pack=None, manifest=None)
+============================== warnings summary ===============================
+tests/test_scanner_manifest_load.py::TestScannerManifestLoad::test_scanner_loads_with_memory_propagation
+  C:\Users\picka-1\anaconda3\Lib\site-packages\huggingface_hub\constants.py:244: DeprecationWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+    warnings.warn(
+
+tests/test_scanner_manifest_load.py::TestScannerManifestLoad::test_scanner_loads_with_memory_propagation
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_scanner_manifest_load.py::TestScannerManifestLoad::test_scanner_loads_with_memory_propagation
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_scanner_manifest_load.py::TestScannerManifestLoad::test_scanner_loads_with_memory_propagation
+  C:\Users\picka-1\anaconda3\Lib\site-packages\PyPDF2\__init__.py:21: DeprecationWarning: PyPDF2 is deprecated. Please move to the pypdf library instead.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_scanner_manifest_load.py::TestScannerManifestLoad::test_scanner_loads_with_memory_propagation
+======================== 1 failed, 4 warnings in 6.16s ========================
+<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute

@@ -1,0 +1,216 @@
+[
+  {
+    "path": "/",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/ajax/archive",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_JS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+    ]
+  },
+  {
+    "path": "/ajax/latest",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_JS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+    ]
+  },
+  {
+    "path": "/ajax/like",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_JS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com/static/app/services/itemsService.js"
+    ]
+  },
+  {
+    "path": "/ajax/popular",
+    "methods": [
+      "GET"
+    ],
+    "params": [
+      "offset"
+    ],
+    "origins": [
+      "EVIDENCE_JS",
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 2,
+    "sources": [
+      "http://testhtml5.vulnweb.com/static/app/services/itemsService.js",
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/forgotpw",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_JS"
+    ],
+    "url_count": 1,
+    "sources": [
+      "http://testhtml5.vulnweb.com/static/app/post.js"
+    ]
+  },
+  {
+    "path": "/static/app/app.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/app/controllers/controllers.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/app/libs/sessvars.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/app/partials/itemsList.html",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/app/partials/popular.html",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/app/post.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/app/services/itemsService.js",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/css/style.css",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  },
+  {
+    "path": "/static/img/logo2.png",
+    "methods": [
+      "GET"
+    ],
+    "params": [],
+    "origins": [
+      "EVIDENCE_XHR"
+    ],
+    "url_count": 1,
+    "sources": [
+      "headless_container"
+    ]
+  }
+]

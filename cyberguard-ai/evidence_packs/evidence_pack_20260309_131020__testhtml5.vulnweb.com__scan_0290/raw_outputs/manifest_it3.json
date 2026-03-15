@@ -1,0 +1,67 @@
+{
+    "target": "testhtml5.vulnweb.com",
+    "scan_id": "0290",
+    "iteration": 3,
+    "timestamp": "2026-03-09T13:58:22.956645",
+    "files": [
+        {
+            "name": "attack_engine_raw_it0.txt",
+            "path": "raw_outputs/attack_engine_raw_it0.txt",
+            "tool": "attack_engine",
+            "bytes": 0,
+            "sha256": "",
+            "execution_ref": "atk_0_username"
+        },
+        {
+            "name": "attack_engine_raw_it0.txt",
+            "path": "raw_outputs/attack_engine_raw_it0.txt",
+            "tool": "attack_engine",
+            "bytes": 0,
+            "sha256": "",
+            "execution_ref": "atk_0_username"
+        },
+        {
+            "name": "rt0_discovered_urls.json",
+            "path": "raw_outputs/rt0_discovered_urls.json",
+            "tool": "discovery",
+            "bytes": 2086,
+            "sha256": "26e53459b841dcf18d6c6a87d1527d9dd9bad4987b3f51622dca77523cfd49c9",
+            "execution_ref": "rt0_discovery"
+        },
+        {
+            "name": "observations.jsonl",
+            "path": "observations.jsonl",
+            "tool": "observations_layer",
+            "bytes": 18798,
+            "sha256": "1456f6ae4be9e356a0b46019aeaf61134319030dfd4c8f36f085f15b145cab9d",
+            "execution_ref": "audit_layer"
+        }
+    ],
+    "executions": [
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773053889.4679525,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it0.txt"
+            ]
+        },
+        {
+            "id": "atk_0_username",
+            "tool": "attack_engine",
+            "command": "",
+            "phase": "RT3",
+            "timestamp": 1773053889.4679525,
+            "duration": 0,
+            "exit_code": 0,
+            "produced_files": [
+                "attack_engine_raw_it0.txt"
+            ]
+        }
+    ],
+    "canonical_aliases": []
+}

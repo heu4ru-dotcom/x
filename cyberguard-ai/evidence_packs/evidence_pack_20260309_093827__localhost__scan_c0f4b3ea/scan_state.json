@@ -1,0 +1,77 @@
+{
+    "pack_id": "evidence_pack_20260309_093827__localhost__scan_c0f4b3ea",
+    "scan_id": "c0f4b3ea",
+    "scan_notes": "",
+    "target": "http://localhost:1",
+    "rt_phase": "RT5",
+    "rt_label": "Validator Gate",
+    "phase_history": [
+        {
+            "phase": "RT0",
+            "status": "START",
+            "ts": "2026-03-09T06:38:36.386157+00:00"
+        },
+        {
+            "phase": "RT0",
+            "status": "DONE",
+            "ts": "2026-03-09T06:39:21.648728+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "START",
+            "ts": "2026-03-09T06:39:21.656229+00:00"
+        },
+        {
+            "phase": "RT1",
+            "status": "DONE",
+            "ts": "2026-03-09T06:39:31.009106+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "START",
+            "ts": "2026-03-09T06:39:31.016408+00:00"
+        },
+        {
+            "phase": "RT2",
+            "status": "DONE",
+            "ts": "2026-03-09T06:39:32.006797+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "START",
+            "ts": "2026-03-09T06:39:32.014817+00:00"
+        },
+        {
+            "phase": "RT3",
+            "status": "DONE",
+            "ts": "2026-03-09T06:39:32.021090+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "START",
+            "ts": "2026-03-09T06:39:32.031382+00:00"
+        },
+        {
+            "phase": "RT4",
+            "status": "DONE",
+            "ts": "2026-03-09T06:39:32.037881+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "START",
+            "ts": "2026-03-09T06:41:24.541397+00:00"
+        },
+        {
+            "phase": "RT5",
+            "status": "DONE",
+            "ts": "2026-03-09T06:41:24.641152+00:00"
+        }
+    ],
+    "skip_map": {},
+    "progress": 100,
+    "last_action": "Scan Complete",
+    "status": "SUCCESS",
+    "updated_at": "2026-03-09T06:41:24.651966+00:00",
+    "error": null,
+    "termination_reason": null
+}

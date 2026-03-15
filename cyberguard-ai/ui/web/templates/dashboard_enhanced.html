@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - CyberGuard-AI{% endblock %}
+
+{% block content %}
+<div class="view-section" id="view-dashboard">
+    <header class="page-header mb-10">
+        <h1>🛡️ لوحة القيادة (محسّنة)</h1>
+        <p class="text-muted">لوحة قيادة فورية مع تحليلات حية وتقارير ذكية</p>
+    </header>
+
+    <!-- KPI Stats Row -->
+    <section class="stats-row">
+        <div class="glass-card stat-card critical-card">
+            <span class="stat-label">🔴 حرجة</span>
+            <span class="stat-value" id="stat-critical">-</span>
+        </div>
+        <div class="glass-card stat-card high-card">
+            <span class="stat-label">🟠 عالية</span>
+            <span class="stat-value" id="stat-high">-</span>
+        </div>
+        <div class="glass-card stat-card medium-card">
+            <span class="stat-label">🟡 متوسطة</span>
+            <span class="stat-value" id="stat-medium">-</span>
+        </div>
+        <div class="glass-card stat-card accuracy-card">
+            <span class="stat-label">✅ الدقة</span>
+            <span class="stat-value" id="stat-accuracy">-</span>
+        </div>
+    </section>
+
+    <!-- Charts Section -->
+    <section class="columnar-grid gap-4 mb-10">
+        <div class="glass-card">
+            <h3>📊 توزيع الخطورة</h3>
+            <canvas id="severityChart" height="300"></canvas>
+        </div>
+        <div class="glass-card">
+            <h3>📈 معدل الإيجابيات الكاذبة</h3>
+            <canvas id="fpChart" height="300"></canvas>
+        </div>
+    </section>
+
+    <!-- Reports List Section -->
+    <section class="glass-card mt-10">
+        <div class="flex items-center justify-between mb-6">
+            <h3>📋 التقارير الأخيرة</h3>
+            <div class="flex gap-2">
+                <input type="text" id="search-reports" placeholder="ابحث عن هدف..." class="search-input">
+                <select id="filter-severity" class="form-select">
+                    <option value="">جميع الخطورات</option>
+                    <option value="critical">🔴 حرجة</option>
+                    <option value="high">🟠 عالية</option>
+                    <option value="medium">🟡 متوسطة</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="reports-list" class="reports-grid">
+            <div class="empty-state text-center py-10">
+                <p class="text-muted">جاري تحميل التقارير...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Report Detail Modal -->
+    <div id="report-modal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>تفاصيل التقرير</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Populated by JS -->
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" id="modal-close-btn">إغلاق</button>
+                <button class="primary" id="modal-export-btn">📥 تنزيل JSON</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,118 @@
+[
+  {
+    "name": "username",
+    "param": "username",
+    "param_type": "form",
+    "sample_value": "admin",
+    "value": "admin",
+    "endpoint_path": "/login",
+    "base_url": "/login",
+    "url": "/login",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testhtml5.vulnweb.com",
+    "evidence_refs": [
+      "http://testhtml5.vulnweb.com"
+    ],
+    "injectable": true,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/login"
+  },
+  {
+    "name": "password",
+    "param": "password",
+    "param_type": "form",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/login",
+    "base_url": "/login",
+    "url": "/login",
+    "method": "POST",
+    "source": "html_form",
+    "discovered_on": "http://testhtml5.vulnweb.com",
+    "evidence_refs": [
+      "http://testhtml5.vulnweb.com"
+    ],
+    "injectable": true,
+    "is_form": true,
+    "confidence_score": 3,
+    "confidence": "low",
+    "reasons": [
+      "form_input"
+    ],
+    "full_url": "/login"
+  },
+  {
+    "name": "offset",
+    "param": "offset",
+    "param_type": "query",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/ajax/popular",
+    "base_url": "/ajax/popular",
+    "url": "/ajax/popular",
+    "method": "GET",
+    "source": "static_js",
+    "discovered_on": "/ajax/popular?offset=",
+    "evidence_refs": [
+      "/ajax/popular?offset="
+    ],
+    "injectable": false,
+    "is_form": false,
+    "confidence_score": 0,
+    "confidence": "low",
+    "reasons": [],
+    "full_url": "/ajax/popular"
+  },
+  {
+    "name": "offset",
+    "param": "offset",
+    "param_type": "query",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/ajax/latest",
+    "base_url": "/ajax/latest",
+    "url": "/ajax/latest",
+    "method": "GET",
+    "source": "static_js",
+    "discovered_on": "/ajax/latest?offset=",
+    "evidence_refs": [
+      "/ajax/latest?offset="
+    ],
+    "injectable": false,
+    "is_form": false,
+    "confidence_score": 0,
+    "confidence": "low",
+    "reasons": [],
+    "full_url": "/ajax/latest"
+  },
+  {
+    "name": "id",
+    "param": "id",
+    "param_type": "query",
+    "sample_value": "",
+    "value": "",
+    "endpoint_path": "/ajax/like",
+    "base_url": "/ajax/like",
+    "url": "/ajax/like",
+    "method": "GET",
+    "source": "static_js",
+    "discovered_on": "/ajax/like?id=",
+    "evidence_refs": [
+      "/ajax/like?id="
+    ],
+    "injectable": true,
+    "is_form": false,
+    "confidence_score": 10,
+    "confidence": "high",
+    "reasons": [
+      "risky_name"
+    ],
+    "full_url": "/ajax/like"
+  }
+]

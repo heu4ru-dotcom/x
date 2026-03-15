@@ -1,0 +1,28 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "2707f5c2a13c5f98c564dbd0609b88a84be7e0a111c3e79204ffc0fd56395827",
+    "contract_version": "cg.contract.scan.v1",
+    "engine_version": "v2",
+    "execution_integrity_verified": true,
+    "exit_code": 4,
+    "failure_reason": "Validator Rejected Findings (High Failure Ratio or Hallucinations)",
+    "findings_count": 4,
+    "manifest_path_rel": "raw_outputs\\manifest_it2.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260312_170447__www.hackthissite.org__scan_0400",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260312_170447__www.hackthissite.org__scan_0400",
+    "proxy_enabled": false,
+    "scan_id": "0400",
+    "sessions_captured": 0,
+    "status": "failed",
+    "target": "https://www.hackthissite.org/",
+    "termination_reason": null,
+    "timestamp": "2026-03-12T14:46:04.703564Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "validated_count": 4,
+    "warnings": [],
+    "zip_path_abs": null
+}

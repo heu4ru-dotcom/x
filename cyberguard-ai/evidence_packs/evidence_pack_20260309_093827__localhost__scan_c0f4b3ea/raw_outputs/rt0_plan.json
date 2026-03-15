@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-03-09T06:39:21.650355+00:00",
+  "target": "http://localhost:1",
+  "selected_targets": [],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 0
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

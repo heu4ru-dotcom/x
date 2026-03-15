@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-12T13:59:51.563063+00:00",
+  "target": "https://www.hackthissite.org/",
+  "selected_targets": [
+    "/com/report/90507",
+    "/com/report/102583",
+    "/pages/messages/msys/send.php",
+    "/pages/messages/msys/send.php",
+    "/articles/read/1154",
+    "/news/5",
+    "/news/view/728/2/ebooks",
+    "/news/view/728/2/ebooks",
+    "/com/report/98988",
+    "/com/report/102311",
+    "/com/report/101584",
+    "/com/report/100692",
+    "/com/report/99024",
+    "/articles/list/9/1",
+    "/articles/list/9/1",
+    "/articles/read/1151",
+    "/com/report/100752",
+    "/com/report/100757",
+    "/user/view/missions/stego/13",
+    "/com/report/88085"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 212
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

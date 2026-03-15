@@ -1,0 +1,11 @@
+{
+  "global": "COMPLETED",
+  "phases": {
+    "phase0": "PHASE_URLS_EXCEEDED",
+    "phase1": "PHASE_URLS_EXCEEDED",
+    "phase2": "COMPLETED",
+    "phase3": "PHASE_TIME_EXCEEDED",
+    "phase4": "SKIPPED",
+    "phase5": "COMPLETED"
+  }
+}

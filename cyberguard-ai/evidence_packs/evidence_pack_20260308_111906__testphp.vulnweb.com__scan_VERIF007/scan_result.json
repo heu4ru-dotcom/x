@@ -1,0 +1,27 @@
+{
+    "analysis_text": "\u062a\u0639\u0630\u0631 \u0625\u0643\u0645\u0627\u0644 \u0627\u0644\u0641\u062d\u0635: Validator Rejected: GLOBAL_TOKEN_GATE gate failed (1 token(s)); all 6 evidence snippets validated OK; see rt5_validator_output.json",
+    "contract_schema": "cg.schema.scan_result.v1",
+    "contract_sha256": "469b869c4738909930467c5d82425f20b910adeb154fcffd332d8edf77487f4b",
+    "contract_version": "cg.contract.scan.v1",
+    "exit_code": 4,
+    "failure_reason": "Validator Rejected: GLOBAL_TOKEN_GATE gate failed (1 token(s)); all 6 evidence snippets validated OK; see rt5_validator_output.json",
+    "findings_count": 6,
+    "manifest_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260308_111906__testphp.vulnweb.com__scan_VERIF007\\raw_outputs\\manifest_it2.json",
+    "manifest_path_rel": "raw_outputs\\manifest_it2.json",
+    "pack_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260308_111906__testphp.vulnweb.com__scan_VERIF007",
+    "pack_path_rel": "evidence_packs\\evidence_pack_20260308_111906__testphp.vulnweb.com__scan_VERIF007",
+    "scan_id": "VERIF007",
+    "status": "failed",
+    "target": "http://testphp.vulnweb.com/",
+    "termination_reason": null,
+    "timestamp": "2026-03-08T08:19:47.925250Z",
+    "toolchain": {
+        "docker_available": true,
+        "docker_required": true
+    },
+    "validated_count": 6,
+    "warnings": [
+        "TLS_PROBE_UNVERIFIABLE"
+    ],
+    "zip_path_abs": "G:\\shanon ai agent\\cyberguard-ai\\evidence_packs\\evidence_pack_20260308_111906__testphp.vulnweb.com__scan_VERIF007.zip"
+}

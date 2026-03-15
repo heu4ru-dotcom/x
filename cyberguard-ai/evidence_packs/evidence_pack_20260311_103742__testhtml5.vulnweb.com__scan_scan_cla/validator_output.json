@@ -1,0 +1,47 @@
+{
+    "validator_version": "5.0-ZERO-HALLUCINATION-GATE",
+    "timestamp": "2026-03-11T10:38:20.494542",
+    "target": "http://testhtml5.vulnweb.com",
+    "input_summary": {
+        "count": 1,
+        "sources": [
+            "security_headers_analyzer"
+        ],
+        "file_refs": [
+            "raw_outputs/curl_security_headers_raw_itRT1.txt"
+        ]
+    },
+    "validation_summary": {
+        "all_pass": false,
+        "validated_ok": 1,
+        "validated_fail": 0,
+        "integrity_fail_ratio": 0.0,
+        "hallucination_violations_count": 1,
+        "evidence_mismatches_count": 0,
+        "mojibake_violations_count": 0,
+        "c9_violations_count": 0,
+        "metadata_violations_count": 0
+    },
+    "violations": {
+        "hallucinations": [
+            {
+                "token": "AngularJS",
+                "reason": "Token 'AngularJS' found in report but NOT in evidence or schema fields (Hallucination)."
+            }
+        ],
+        "evidence_mismatches": [],
+        "mojibake": [],
+        "c9_evidence_gate": [],
+        "metadata_validation": [
+            {
+                "id": "unknown",
+                "accepted_metadata_fields": [
+                    "raw_refs[0]",
+                    "reproduction_steps"
+                ],
+                "rejected_metadata_fields": [],
+                "metadata_rejection_reasons": {}
+            }
+        ]
+    }
+}

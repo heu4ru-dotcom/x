@@ -1,0 +1,271 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - CyberGuard-AI{% endblock %}
+
+{% block head %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+{% endblock %}
+
+{% block content %}
+<div class="view-section" id="view-dashboard">
+    <header class="page-header mb-10">
+        <h1>🛡️ لوحة القيادة</h1>
+        <p class="text-muted">مرحباً بك — لوحة القيادة المحسّنة مع تحليلات فورية وتقارير ذكية.</p>
+    </header>
+
+    <!-- ═══ KPI Stats Row ═══ -->
+    <section class="stats-row">
+        <div class="glass-card stat-card critical-card">
+            <span class="stat-label">🔴 حرجة</span>
+            <span class="stat-value" id="stat-critical">-</span>
+        </div>
+        <div class="glass-card stat-card high-card">
+            <span class="stat-label">🟠 عالية</span>
+            <span class="stat-value" id="stat-high">-</span>
+        </div>
+        <div class="glass-card stat-card medium-card">
+            <span class="stat-label">🟡 متوسطة</span>
+            <span class="stat-value" id="stat-medium">-</span>
+        </div>
+        <div class="glass-card stat-card accuracy-card">
+            <span class="stat-label">✅ الدقة</span>
+            <span class="stat-value" id="stat-accuracy">-</span>
+        </div>
+    </section>
+
+    <!-- ═══ Quick Scan Section (Full Width) ═══ -->
+    <section class="glass-card" style="margin-bottom: 2rem;">
+        <div class="scan-section-header">
+            <div class="avatar-initials avatar-primary">🚀</div>
+            <div>
+                <h2 class="m-0">تحليل الأهداف</h2>
+                <p class="text-xs text-muted">بدء فحص أمني ذكي وشامل عبر مراحل (RT0-RT5).</p>
+            </div>
+        </div>
+
+        <div class="columnar-grid gap-4" style="margin-bottom: 1rem;">
+            <div class="form-group" style="margin-bottom: 0;">
+                <label for="target-input">هدف الفحص (نطاق أو عنوان IP)</label>
+                <input type="text" id="target-input" placeholder="مثال: example.com">
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+                <label for="model-select">نموذج الذكاء الاصطناعي</label>
+                <div class="custom-dropdown" id="model-dropdown">
+                    <div class="dropdown-trigger">
+                        <span class="current-value">🔥 llama3.3:70b</span>
+                        <div class="chevron"></div>
+                    </div>
+                    <ul class="dropdown-menu" id="model-menu">
+                        <!-- Populated by JS -->
+                    </ul>
+                    <select id="model-select" class="hidden-select">
+                        <option value="llama3.3:70b">🔥 Llama 3.3 70B (Professional)</option>
+                        <option value="gemma3:27b">⭐ Gemma 3 27B</option>
+                        <option value="gemini-2.0-flash">☁️ Gemini 2.0 Flash</option>
+                        <option value="gemini-2.0-pro">☁️ Gemini 2.0 Pro</option>
+                        <option value="gemini-1.5-flash">☁️ Gemini 1.5 Flash</option>
+                        <option value="qwen2.5:7b">🖥️ Qwen 2.5 (7B)</option>
+                        <option value="llama3.1:8b">🖥️ Llama 3.1 (8B)</option>
+                        <option value="mistral:7b">🖥️ Mistral (7B)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="scan-notes-input">ملاحظات الفحص (اختياري)</label>
+            <input type="text" id="scan-notes-input" placeholder="مثال: اختبار دوري للتطبيقات">
+        </div>
+
+        <button id="start-scan-btn" class="primary w-full">🚀 إرسال للمحلل الذكي</button>
+    </section>
+
+    <!-- ═══ Live Pipeline Status (Full Width) ═══ -->
+    <section class="glass-card" style="margin-bottom: 2rem;">
+        <div class="scan-section-header">
+            <div class="avatar-initials avatar-accent">📡</div>
+            <div>
+                <h2 class="m-0">مسار العمل الحي</h2>
+                <p class="text-xs text-muted">متابعة مراحل الفحص في الوقت الحقيقي.</p>
+            </div>
+        </div>
+
+        <div id="scan-container">
+            <div class="empty-state text-center py-10" id="pipeline-empty">
+                <p class="text-muted">لا توجد عمليات تدقيق أمني في الوقت الحالي.</p>
+            </div>
+
+            <!-- Active Scan Item Template -->
+            <div id="active-scan-item" class="hidden">
+                <!-- Header: Target + Status + Controls -->
+                <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                    <strong id="scan-target-name" style="font-size: 1.1rem;">Target</strong>
+                    <div class="flex gap-2 items-center">
+                        <span class="badge active" id="scan-status-badge">جاري الفحص</span>
+                        <div id="operator-controls" class="flex gap-2">
+                            <button id="pause-scan-btn" class="btn-ghost-small" title="Pause">⏸️</button>
+                            <button id="resume-scan-btn" class="btn-ghost-small hidden" title="Resume">▶️</button>
+                            <button id="stop-scan-btn" class="btn-ghost-small bg-danger-soft" title="Stop">🛑</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scan Progress Bar (Enhanced) -->
+                <div class="scan-progress-container" id="scan-progress-wrapper" style="margin-bottom: 1.5rem;">
+                    <div class="scan-progress-fill" id="scan-progress-fill"></div>
+                    <div class="scan-progress-glow"></div>
+                    <span class="scan-progress-percent" id="scan-progress-text">0%</span>
+                </div>
+
+                <!-- Phase Icons UI (RT0-RT5) -->
+                <div id="phase-steps-container" class="phase-icons-grid" style="margin-bottom: 1.5rem;">
+                    <div class="phase-step" data-phase="RT0">
+                        <div class="phase-icon">RT0</div>
+                        <div class="phase-label">Discovery</div>
+                        <div class="phase-status">Pending</div>
+                    </div>
+                    <div class="phase-step" data-phase="RT1">
+                        <div class="phase-icon">RT1</div>
+                        <div class="phase-label">Recon</div>
+                        <div class="phase-status">Pending</div>
+                    </div>
+                    <div class="phase-step" data-phase="RT2">
+                        <div class="phase-icon">RT2</div>
+                        <div class="phase-label">Enum</div>
+                        <div class="phase-status">Pending</div>
+                    </div>
+                    <div class="phase-step" data-phase="RT3">
+                        <div class="phase-icon">RT3</div>
+                        <div class="phase-label">Exploit</div>
+                        <div class="phase-status">Pending</div>
+                    </div>
+                    <div class="phase-step" data-phase="RT4">
+                        <div class="phase-icon">RT4</div>
+                        <div class="phase-label">Report</div>
+                        <div class="phase-status">Pending</div>
+                    </div>
+                    <div class="phase-step" data-phase="RT5">
+                        <div class="phase-icon">RT5</div>
+                        <div class="phase-label">Verify</div>
+                        <div class="phase-status">Pending</div>
+                    </div>
+                </div>
+
+                <!-- Phase Info + Meta -->
+                <div class="flex justify-between items-center" style="margin-bottom: 0.75rem;">
+                    <span id="scan-phase-label" class="text-muted text-xs">Initializing...</span>
+                    <span id="scan-last-action" class="text-xs"
+                        style="color: var(--accent); font-family: 'Fira Code', monospace;">---</span>
+                </div>
+
+                <!-- ENHANCED: Red Team Phase Metrics (Priority 1 Enhancement) -->
+                <div id="redteam-metrics-container" class="hidden mt-4 p-3 bg-dark-soft border border-accent rounded">
+                    <div class="text-xs font-semibold mb-2">🔴 Red Team Phase Metrics</div>
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <div class="metric-item">
+                            <span class="text-muted">RT0 URLs:</span>
+                            <strong id="rt0-urls">0</strong>
+                        </div>
+                        <div class="metric-item">
+                            <span class="text-muted">RT1 Endpoints:</span>
+                            <strong id="rt1-endpoints">0</strong>
+                        </div>
+                        <div class="metric-item">
+                            <span class="text-muted">RT2 Forms:</span>
+                            <strong id="rt2-forms">0</strong>
+                        </div>
+                        <div class="metric-item">
+                            <span class="text-muted">RT3 Candidates:</span>
+                            <strong id="rt3-candidates">0</strong>
+                            <span class="text-muted ml-1">(SQLMap: <strong id="rt3-tests">0</strong> tests)</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="text-muted">RT4 Auth Tests:</span>
+                            <strong id="rt4-tests">0</strong>
+                        </div>
+                        <div class="metric-item">
+                            <span class="text-muted">RT5 Vulns:</span>
+                            <strong id="rt5-vulns">0</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ENHANCED: SQLMap Results Panel (Priority 3 Enhancement) -->
+                <div id="sqlmap-results-container" class="hidden mt-4 p-3 bg-dark-soft border border-success rounded">
+                    <div class="text-xs font-semibold mb-2">💉 SQLMap Professional Results</div>
+                    <div class="text-xs space-y-1">
+                        <div><span class="text-muted">Candidates Tested:</span> <strong
+                                id="sqlmap-candidates">0</strong></div>
+                        <div><span class="text-muted">Tests Executed:</span> <strong id="sqlmap-tests">0</strong></div>
+                        <div><span class="text-muted">Vulnerable Found:</span> <strong id="sqlmap-vulns"
+                                style="color: #ff6b6b;">0</strong></div>
+                        <div><span class="text-muted">Techniques Used:</span> <strong
+                                id="sqlmap-techniques">BEUSTQ</strong></div>
+                        <div><span class="text-muted">Duration:</span> <strong id="sqlmap-duration">0s</strong></div>
+                    </div>
+                </div>
+
+                <!-- Scan Metadata Pills -->
+                <div class="scan-meta-row">
+                    <div class="scan-meta-item">
+                        🆔 Scan: <span id="scan-ext-id">---</span>
+                    </div>
+                    <div class="scan-meta-item">
+                        📦 Pack: <span id="scan-pack-id">---</span>
+                    </div>
+                </div>
+
+                <!-- Terminal Console -->
+                <div class="flex justify-between items-center" style="margin-bottom: 0.5rem;">
+                    <span class="text-xs text-muted">سجل العمليات</span>
+                    <button id="copy-logs-btn" class="btn-copy-small" title="نسخ السجلات">📋 نسخ</button>
+                </div>
+                <div class="terminal-container">
+                    <textarea class="terminal-output w-full" id="scan-logs" readonly spellcheck="false"
+                        rows="12"></textarea>
+
+                    <!-- Report Actions (shown after scan completion) -->
+                    <div id="report-actions" class="hidden mt-4 flex gap-4"></div>
+
+                    <!-- Scan Results Summary -->
+                    <div id="scan-results-summary" class="hidden mt-4 p-4 glass-card bg-accent-soft border-accent">
+                        <h3 class="m-0 text-sm font-semibold mb-2">📊 ملخص نتائج الفحص</h3>
+                        <div class="flex gap-4 mb-2 text-xs">
+                            <div><strong>النتائج:</strong> <span id="summary-findings-count">0</span></div>
+                            <div><strong>الحالة:</strong> <span id="summary-status">---</span></div>
+                        </div>
+                        <div class="text-xs text-muted mb-2" id="summary-analysis-text"></div>
+                        <div class="text-xs font-mono" id="summary-zip-link"></div>
+                    </div>
+
+                    <!-- Report generation prompt -->
+                    <div id="report-prompt" class="hidden mt-4 pt-4 border-t border-border">
+                        <p class="mb-2 font-semibold">📄 هل تريد إنشاء تقرير احترافي؟</p>
+                        <div class="flex gap-4">
+                            <button id="gen-report-btn" class="primary">📄 إنشاء تقرير (Gemini AI)</button>
+                            <button id="skip-report-btn" class="secondary">تخطي</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ Charts Section ═══ -->
+    <section class="columnar-grid gap-4">
+        <div class="glass-card">
+            <h3>📊 توزيع الخطورة</h3>
+            <canvas id="severityChart" height="300"></canvas>
+        </div>
+        <div class="glass-card">
+            <h3>📈 معدل الإيجابيات الكاذبة</h3>
+            <canvas id="fpChart" height="300"></canvas>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/redteam_control.js"></script>
+<script src="/static/js/dashboard.js"></script>
+{% endblock %}

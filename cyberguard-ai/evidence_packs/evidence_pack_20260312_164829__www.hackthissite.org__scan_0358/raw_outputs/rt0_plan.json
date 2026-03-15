@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-12T13:51:55.379984+00:00",
+  "target": "https://www.hackthissite.org/",
+  "selected_targets": [
+    "/news/view/691",
+    "/articles/list/7/1",
+    "/articles/list/7/1",
+    "/user/view/missions/basic/3",
+    "/com/report/39635",
+    "/com/report/100653",
+    "/com/report/100507",
+    "/pages/messages/msys/send.php",
+    "/pages/messages/msys/send.php",
+    "/com/report/93978",
+    "/com/report/100554",
+    "/com/report/102230",
+    "/com/report/89615",
+    "/com/report/98804",
+    "/com/report/97867",
+    "/user/view/missions/extbasic/11",
+    "/com/report/100680",
+    "/pages/programs/pages/programs/programs.php",
+    "/articles/list/2/1",
+    "/articles/list/2/1"
+  ],
+  "traffic_budget": {
+    "max_requests": 400,
+    "used": 211
+  },
+  "tool_selection": [
+    "nmap",
+    "curl",
+    "sqlmap"
+  ]
+}

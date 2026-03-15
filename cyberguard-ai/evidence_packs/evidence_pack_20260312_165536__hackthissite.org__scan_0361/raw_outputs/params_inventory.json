@@ -1,0 +1,50 @@
+[
+  {
+    "name": "id",
+    "occurrences": 10,
+    "sources": [
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=zoomslot88",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=dinodeny",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=jameszner27",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Hackerspands+123",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Rajuchoudhury241"
+    ],
+    "priority": "high"
+  },
+  {
+    "name": "amp;action",
+    "occurrences": 10,
+    "sources": [
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=zoomslot88",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=dinodeny",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=jameszner27",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Hackerspands+123",
+      "https://hackthissite.org/pages/messages/msys/send.php?amp%3Baction=send&id=Rajuchoudhury241"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "g",
+    "occurrences": 1,
+    "sources": [
+      "https://hackthissite.org/pages/showsource/viewhts.php?amp%3Bf=&g=%2Fwww%2Fpages%2Finfo"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "os",
+    "occurrences": 1,
+    "sources": [
+      "https://hackthissite.org/pages/programs/pages/programs/programs.php?os=6"
+    ],
+    "priority": "normal"
+  },
+  {
+    "name": "cat",
+    "occurrences": 1,
+    "sources": [
+      "https://hackthissite.org/pages/programs/pages/programs/programs.php?cat=8"
+    ],
+    "priority": "normal"
+  }
+]

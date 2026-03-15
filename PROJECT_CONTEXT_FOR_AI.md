@@ -1,75 +1,87 @@
-# 📄 CyberGuard-AI: Project Context & Architecture Overview
-*Tailored for AI Agents and Large Language Models*
+# 🧠 CyberGuard-AI: Detailed Technical Context & Architecture
+*Comprehensive Documentation for Advanced AI Systems & Autonomous Agents*
 
-## 🎯 Project Objective
-**CyberGuard-AI** is a sophisticated, autonomous security research and penetration testing platform. It leverages AI (specifically Gemini) to perform intelligent vulnerability scanning, threat intelligence matching, and automated reporting. It is designed to be self-improving, learning from each scan to refine its attack strategies and reduce false positives.
-
----
-
-## 🏗️ High-Level System Architecture
-
-The project is structured into several core layers:
-
-1.  **Core Engine (`/cyberguard-ai/core`)**: The "Brain" of the system.
-    *   `unified_scan_engine.py`: Orchestrates the entire scanning lifecycle.
-    *   `learning_engine.py`: Implements self-improvement logic.
-    *   `threat_intel_core.py`: Manages real-time threat intelligence.
-    *   `multi_vector_analyzer.py`: Performs complex analysis across different attack vectors.
-
-2.  **AI Integration Layer (`/cyberguard-ai/agents`, `/cyberguard_client.py`)**:
-    *   Interfaces with Gemini and other models for reasoning and decision-making.
-    *   Contains prompt templates and logic for autonomous security research.
-
-3.  **Red Teaming & Simulation (`/cyberguard-ai/redteam`)**:
-    *   Autonomous attack simulation modules.
-    *   Exploitation logic and payload generation.
-
-4.  **Data Management (`/cyberguard-ai/data`, `/cyberguard.db`)**:
-    *   Uses SQLite for persistent storage of scan results, findings, and logs.
-    *   `knowledge/`: Contains distilled security patterns and historical lessons.
-
-5.  **User Interface (`/cyberguard-ai/ui`, `/cyberguard-ai/static`)**:
-    *   A web-based dashboard for monitoring scans, viewing reports, and configuring settings.
+## 1. 🎯 Project Mission & Vision
+**CyberGuard-AI** is not just a scanner; it is a **Distributed Autonomous Security AI (DAS-AI)**. It aims to replace traditional, static penetration testing with a dynamic, self-evolving intelligence that proactively hunts for vulnerabilities using LLM-driven reasoning (Gemini). It prioritizes autonomy, depth of analysis, and continuous learning.
 
 ---
 
-## 📁 Detailed Project Tree (Latest)
+## 2. 🏛️ Core Architecture Layers
 
+### A. Intelligence & Reasoning Layer (`/cyberguard-ai/agents/`)
+This layer contains specialized AI agents that collaborate to ensure high-quality security findings.
+*   **Planner (`planner.py`)**: Breaks down complex scanning objectives into actionable, step-by-step tasks.
+*   **Scanner (`scanner_v2.py`)**: The executioner agent that interacts with web surfaces and tools.
+*   **Critic (`critic_v3_enhancements.py`)**: Acts as a "Red Team Peer Reviewer," challenging findings and identifying gaps in logic.
+*   **Solver (`solver.py`)**: Focuses specifically on synthesizing evidence into a coherent "proof of concept" for vulnerabilities.
+*   **Refiner (`refiner.py`)**: Polishes raw findings into high-quality, professional-grade reports.
+
+### B. Orchestration & Coordination Layer (`/cyberguard-ai/core/`)
+The backbone that manages state, flow, and distributed execution.
+*   **Discovery Orchestrator (`discovery_orchestrator.py`)**: The master controller for the initial reconnaissance phase.
+*   **Unified Scan Engine (`unified_scan_engine.py`)**: Synchronizes all components (Discovery, Attack, Learning) into a single lifecycle.
+*   **Research Coordinator (`research_coordinator.py`)**: Manages the "long-term memory" and research budget during complex scans.
+*   **Agent Node Runtime (`agent_node_runtime.py`)**: Handles the execution of agent tasks across different nodes (distributed architecture).
+
+### C. Discovery & Attack Surface Analysis (`/cyberguard-ai/core/`)
+*   **Discovery Engine (`discovery_engine.py`)**: Conducts deep crawling and parameter extraction.
+*   **Technology Profiler (`technology_profiler.py`)**: Identifies the tech stack (e.g., React, Django, AWS) to tailor attack vectors.
+*   **Asset Manager (`asset_manager.py`)**: Tracks domains, subdomains, and IP addresses discovered during scanning.
+
+### D. Exploitation & Redteaming Layer (`/cyberguard-ai/redteam/`)
+*   **Redteam Orchestrator (`orchestrator.py`)**: Manages the autonomous attack simulations.
+*   **Exploit Generator (`exploit_generator.py`)**: Uses AI to craft custom payloads (XSS, SQLi, etc.) based on discovered targets.
+*   **Safety Layer (`safety.py`)**: Critically ensures that autonomous attacks do not cause unintended damage to production systems.
+*   **Scoring Engine (`scoring.py`)**: Analyzes findings to determine the severity (Critical, High, Medium, Low) based on CVSS.
+
+### E. Learning & Evolution Layer (`/cyberguard-ai/knowledge/`)
+*   **Learning Engine (`learning_engine.py`)**: Analyzes feedback from validators and human users to improve future decision-making.
+*   **Lesson Repository (`lesson_repository.py`)**: A persistent database of "Lessons Learned" (e.g., "This specific payload always fails on this firewall").
+*   **Strategy Optimizer (`strategy_optimizer.py`)**: Automatically adjusts the system's scanning strategies based on historical success rates.
+
+---
+
+## 3. 🔄 The Scanning Lifecycle (Data Flow)
+1.  **Initiation**: User provides a target URL via the Web UI.
+2.  **Phase 1: Discovery**: `DiscoveryOrchestrator` triggers the `WebCrawler`. Technologies and attack surfaces are mapped.
+3.  **Phase 2: Intelligence**: AI `Planner` creates a custom attack plan. `Critic` reviews the plan for potential missed vectors.
+4.  **Phase 3: Attack/Simulation**: The `RedteamOrchestrator` executes the plan using `ExploitGenerator`. Payload execution success is tracked in the `EvidenceAuditTable`.
+5.  **Phase 4: Validation**: `HypothesisValidator` confirms if a finding is a true positive or a false positive.
+6.  **Phase 5: Self-Improvement**: `LearningEngine` captures the outcome. If an attack failed, it documents *why* in the `LessonRepository`.
+7.  **Phase 6: Reporting**: `Refiner` and `ReportGenerator` create the final PDF/Markdown reports.
+
+---
+
+## 🛠️ Specialized Technical Components
+*   **Advanced Reasoning (`advanced_reasoning.py`)**: Implements Chain-of-Thought (CoT) and Tree-of-Thoughts (ToT) patterns for complex security problem-solving.
+*   **Latent MAS (`latent_mas.py`)**: Manages a Multi-Agent System where agents can interact in a "latent" space for faster reasoning.
+*   **SQLMap Professional (`sqlmap_professional.py`)**: An AI-augmented wrapper around `sqlmap` for intelligent database exploitation.
+*   **Telemetry (`scan_telemetry.py`)**: Real-time monitoring of scan health, performance, and resource usage.
+
+---
+
+## 📁 Full Architectural Breakdown (Logical Tree)
 ```text
-/ (Project Root)
-├── .gitignore               # Critical: Excludes .env, logs, .venv from Git
-├── cyberguard.db            # Primary Database (SQLite)
-├── requirements.txt         # Project Dependencies
-├── cyberguard-ai/           # Main Application Directory
-│   ├── core/                # System logic, engines, and analyzers
-│   │   ├── learning_engine.py
-│   │   ├── scan_profiles.py
-│   │   └── unified_scan_engine.py
-│   ├── agents/              # AI Agent roles and interaction logic
-│   ├── redteam/             # Autonomous penetration testing modules
-│   ├── ui/                  # Web dashboard components
-│   ├── reports/             # Generated security assessment reports
-│   ├── logs/                # System and scan logs (Excluded from Git)
-│   ├── config/              # YAML configuration files
-│   ├── main.py              # Application entry point
-│   └── README.md            # General project documentation
-├── scripts/                 # Utility scripts for maintenance and setup
-├── plans/                   # Implementation plans and roadmap artifacts
-└── logs/                    # Root-level logs
+/
+├── .env.example              # Template for API keys (Gemini, etc.)
+├── cyberguard.db             # Core SQLite Database (Mappings, Lessons, Findings)
+├── requirements.txt          # Python dependencies (Playwright, Gemini, etc.)
+├── cyberguard-ai/
+│   ├── core/                 # The Heart: Orchestration, Discovery, Reasoning
+│   │   ├── attack_engine.py  # Primary attack logic
+│   │   ├── audit_trail.py    # Immutible log of system actions
+│   │   └── discovery_orchestrator.py
+│   ├── agents/               # AI Roles: Planner, Critic, Scanner, etc.
+│   ├── redteam/              # Red Team Framework & Safety Controls
+│   ├── knowledge/            # Self-Improving Memory & Lessons
+│   ├── ui/                   # Frontend components (Dynamic Dashboard)
+│   ├── integrations/         # External tool connectors (Slack, Telegram, etc.)
+│   ├── reports/              # Storage for finalized scan reports
+│   └── logs/                 # (Excluded) Operational & Debug logs
 ```
 
----
-
-## 🛠️ Key Technologies
-- **Language**: Python 3.x
-- **AI Backend**: Google Gemini API
-- **Database**: SQLite3
-- **Web UI**: HTML/CSS/JS (Vanilla) with Python backend (Flask/FastAPI style)
-- **Security Tools**: Integrated wrappers for `sqlmap`, `nmap` (conceptually), and custom AI-driven payloads.
-
-## 🧠 Mission for other AI Models
-When interacting with this codebase:
-- **Prioritize Security**: Never expose sensitive keys from `.env`.
-- **Maintain Modular Architecture**: Respect the separation between `core`, `agents`, and `ui`.
-- **Leverage Lessons Learned**: The `knowledge/` folder contains historical data to avoid repeating past mistakes.
-- **Support Autonomy**: The system is designed to run with minimal human intervention; ensure AI logic remains robust and self-correcting.
+## ⚠️ Mission Constraints & Protocols for AI Agents
+1.  **Integrity First**: Never modify the `audit_trail.py` logic. All actions must be traceable.
+2.  **Stateless Reasoning**: When suggesting fixes, always check the `LessonRepository` so we don't repeat historical errors.
+3.  **Safety First**: Any logic that communicates with external servers *must* pass through the `SafetyLayer` in `/redteam/`.
+4.  **Evidence-Driven**: Do not report a vulnerability unless it is backed by concrete evidence in the `finding_contract.py` format.

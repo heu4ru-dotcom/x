@@ -1,8 +1,9 @@
 # CyberGuard-AI Configuration
 
 model:
-  name: "llama3.3:70b"  # Ollama model name (professional 70B - enterprise grade)
-  fallback: "gemma3:27b"  # Fallback model when main is unavailable
+  name: "lms/mradermacher/DeepSeek-R1-Distill-Qwen-32B-Uncensored-GGUF"  # High-performance DeepSeek R1 32B via LM Studio
+  fallback: "llama3.3:70b"  # Fallback to local Ollama if LM Studio is down
+
   temperature: 0.6
   top_p: 0.95
   max_tokens: 2048
@@ -23,6 +24,13 @@ ollama:
   timeout: 300
   keep_alive: "5m"
 
+# LM Studio — OpenAI-compatible local server
+lmstudio:
+  host: "http://localhost:1234"    # LM Studio default server URL
+  timeout: 300                      # Generation timeout in seconds
+  enabled: true                     # false = skip LM Studio backend
+  context_length: 32768             # Max context window (RTX 5090 32GB VRAM)
+
 # Gemini Cloud AI (اختياري — بدونه النظام يشتغل عادي بـ Ollama)
 # To use: set CG_GEMINI_API_KEY env var and pass --model gemini-2.0-flash
 gemini:
@@ -33,23 +41,67 @@ redteam:
   enabled: true
 
 discovery:
-  profile: "standard"           # [standard, deep, insane] — deep auto-enables headless+enum
+  profile: "deep"               # [standard, deep, insane] — deep auto-enables headless+enum
   orchestrator_mode: true       # true = new 7-phase orchestrator, false = legacy RT0
-  max_urls: 200                 # deep=1500, insane=5000 (auto-applied)
-  max_requests: 500             # global request cap
-  max_minutes: 15               # deep=30, insane=60 (auto-applied)
-  depth: 2                      # deep=3, insane=4 (auto-applied)
-  topk_params: 5
-  enable_headless: false        # DISABLED - Playwright/Katana causing issues
-  enable_dir_enum: false        # Phase 4: path enumeration (deep/insane auto-enable)
+  max_urls: 5000                # Scaled for deep discovery
+  max_requests: 10000           # global request cap
+  max_minutes: 240              # matches global scan budget
+  depth: 10                     # Deep crawl depth
+  topk_params: 25
+  enable_headless: true         # Enabled for JS discovery
+  enable_dir_enum: true         # Phase 4: path enumeration
   allow_subdomains: false
   allow_external_assets: false
   saturation_threshold: 0.02
-  max_query_variants: 5         # Loop guard per base path
+  max_query_variants: 10        # Increased for deep discovery
   per_host_rps: 10              # Rate limit: requests per second per host
-  max_recursive_rounds: 1       # deep=3, insane=5 (recursive discovery loop)
+  max_async_workers: 12         # Increased concurrency
+  max_recursive_rounds: 5       # recursive discovery loop
   saturation_new_url_pct: 0.05  # Stop loop when < 5% new URLs per round
   dir_enum_wordlist: "common"   # [common, full]
+
+scan:
+  global_budget_minutes: 240
+  max_runtime_minutes: 300
+  profile: "offensive_authorized"
+  strict_scope: true
+  allow_external_links: false
+
+llm:
+  evidence_char_cap: 40000
+  planner_input_mode: "summarized"
+  scanner_input_mode: "prioritized"
+  max_chunks_per_agent: 24
+  abort_on_chunk_explosion: true
+  chunk_explosion_threshold: 24
+
+# Report Language & Localization
+report:
+  language: "ar"            # "ar" = Arabic (hybrid), "en" = English
+  rtl: true                 # Enable RTL for HTML reports
+  font_family: "Cairo, Noto Naskh Arabic, Tahoma, sans-serif"
+  technical_terms: "en"     # Keep CVE/tool names in English always
+  date_format: "gregorian"  # "gregorian" or "hijri"
+
+auth:
+  enabled: true
+  mode: "cookie"
+  cookie_source: "env"
+  cookie_env_var: "CYBERGUARD_SESSION_COOKIE"
+  reuse_cookie_across_tools: true
+  verify_logged_in_path: ""
+  fail_on_invalid_session: true
+  inject_cookie_into: ["curl", "requests", "headless"]
+  success_indicator: ""
+  failure_indicator: "login"
+
+form_auth:
+  enabled: false
+  login_url: ""
+  username_env_var: "CYBERGUARD_AUTH_USER"
+  password_env_var: "CYBERGUARD_AUTH_PASS"
+  success_indicator: ""
+  failure_indicator: "login"
 
 install:
   enabled: true

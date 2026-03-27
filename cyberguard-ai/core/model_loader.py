@@ -41,6 +41,14 @@ def _is_gemini_model(name: str) -> bool:
     return lower.startswith("gemini-") or lower.startswith("gemini/")
 
 
+def _is_lmstudio_model(name: str) -> bool:
+    """Return True if the model name indicates an LM Studio model."""
+    if not name:
+        return False
+    lower = name.lower()
+    return lower.startswith("lmstudio/") or lower.startswith("lms/")
+
+
 # ---------------------------------------------------------------------------
 # Gemini Key Pool — automatic failover rotation
 # ---------------------------------------------------------------------------
@@ -395,6 +403,357 @@ class ModelLoader:
         """Check if Gemini backend is active."""
         return self._gemini_available and self._gemini_model is not None
     
+    # ------------------------------------------------------------------
+    # LM Studio (OpenAI-compatible local server)
+    # ------------------------------------------------------------------
+
+    def list_lmstudio_models(self) -> list:
+        """List models currently loaded in LM Studio."""
+        import httpx
+        host = self.config.lmstudio.host
+        try:
+            resp = httpx.get(f"{host}/v1/models", timeout=5)
+            if resp.status_code == 200:
+                data = resp.json()
+                models = [m["id"] for m in data.get("data", [])]
+                return models
+            return []
+        except Exception as e:
+            logger.debug(f"LM Studio not reachable at {host}: {e}")
+            return []
+
+    def load_lmstudio_model(self, model_name: Optional[str] = None) -> bool:
+        """
+        Load model via LM Studio's OpenAI-compatible API.
+
+        model_name format: "lmstudio/<model-id>" or "lms/<model-id>"
+        The prefix is stripped before sending to LM Studio API.
+        If no specific model given, uses whatever is loaded in LM Studio.
+
+        Returns True if successful.
+        """
+        import httpx
+        host = self.config.lmstudio.host
+        timeout = self.config.lmstudio.timeout
+
+        # Strip prefix if present
+        if model_name:
+            for prefix in ("lmstudio/", "lms/"):
+                if model_name.lower().startswith(prefix):
+                    model_name = model_name[len(prefix):]
+                    break
+
+        print(f"\n  Loading model via LM Studio: {model_name or '(auto-detect)'}")
+        print(f"  Server: {host}")
+
+        # 1. Check LM Studio is running
+        try:
+            resp = httpx.get(f"{host}/v1/models", timeout=5)
+            if resp.status_code != 200:
+                print(f"  [-] LM Studio returned HTTP {resp.status_code}")
+                return False
+
+            available = resp.json().get("data", [])
+            if not available:
+                print("  [-] No models loaded in LM Studio. Load a model first.")
+                return False
+
+            available_ids = [m["id"] for m in available]
+            print(f"  Available models: {', '.join(available_ids)}")
+
+            # 2. Select model
+            if model_name:
+                # Try exact match first, then partial match
+                if model_name in available_ids:
+                    selected = model_name
+                else:
+                    # Partial match (user might type short name)
+                    matches = [m for m in available_ids if model_name.lower() in m.lower()]
+                    if matches:
+                        selected = matches[0]
+                        print(f"  [i] Partial match: '{model_name}' → '{selected}'")
+                    else:
+                        print(f"  [-] Model '{model_name}' not found in LM Studio")
+                        print(f"  Available: {', '.join(available_ids)}")
+                        return False
+            else:
+                # Auto: use first loaded model
+                selected = available_ids[0]
+                print(f"  [i] Auto-selected: {selected}")
+
+            # 3. Test with a simple completion
+            print("  Testing model connection...")
+            test_resp = httpx.post(
+                f"{host}/v1/chat/completions",
+                json={
+                    "model": selected,
+                    "messages": [{"role": "user", "content": "Respond with OK"}],
+                    "max_tokens": 5,
+                    "temperature": 0.0
+                },
+                timeout=30
+            )
+
+            if test_resp.status_code == 200:
+                data = test_resp.json()
+                text = data.get("choices", [{}])[0].get("message", {}).get("content", "")
+                if text:
+                    self.model = selected
+                    self.backend = "lmstudio"
+                    self._lmstudio_host = host
+                    self._lmstudio_timeout = timeout
+                    # Detect actual context length from model info
+                    try:
+                        ctx = None
+                        # Method 1: Check OpenAI-compatible /v1/models response
+                        for m in available:
+                            if m.get("id") == selected:
+                                ctx = m.get("context_length") or m.get("max_model_len") or m.get("max_context_length")
+                                break
+
+                        # Method 2: Query LM Studio native API /api/v1/models (has full model details)
+                        if not ctx:
+                            try:
+                                lms_resp = httpx.get(f"{host}/api/v1/models", timeout=5)
+                                if lms_resp.status_code == 200:
+                                    lms_models = lms_resp.json().get("models", lms_resp.json().get("data", []))
+                                    for lm in lms_models:
+                                        lm_key = lm.get("key") or lm.get("id") or ""
+                                        if lm_key == selected or selected in lm_key:
+                                            # Check top-level max_context_length
+                                            ctx = lm.get("max_context_length")
+                                            # Also check loaded_instances config
+                                            if not ctx:
+                                                for inst in lm.get("loaded_instances", []):
+                                                    cfg = inst.get("config", {})
+                                                    ctx = cfg.get("context_length")
+                                                    if ctx:
+                                                        break
+                                            if ctx:
+                                                break
+                                    logger.info(f"[LM_STUDIO] Native API context detection: {ctx}")
+                            except Exception as e:
+                                logger.debug(f"[LM_STUDIO] Native API query failed: {e}")
+
+                        self._lmstudio_context = ctx or 4096
+                        print(f"  [i] Model context window: {self._lmstudio_context} tokens")
+                        if self._lmstudio_context < 8192:
+                            print(f"  [!] WARNING: Model context is only {self._lmstudio_context} tokens. Recommend >= 16384 in LM Studio settings.")
+                            logger.warning(f"[LM_STUDIO] Model context is only {self._lmstudio_context} tokens — risk of overflow")
+                        elif self._lmstudio_context >= 32768:
+                            print(f"  [+] Excellent! Large context window ({self._lmstudio_context} tokens) — Smart Chunking will be minimal.")
+                    except Exception:
+                        self._lmstudio_context = 4096
+                    print(f"  [+] LM Studio model loaded: {selected}")
+                    print(f"  [+] Test response: {text.strip()[:50]}\n")
+                    logger.info(f"LM Studio model {selected} loaded from {host} (context={getattr(self, '_lmstudio_context', '?')})")
+                    return True
+                else:
+                    print("  [-] LM Studio returned empty response")
+                    return False
+            else:
+                print(f"  [-] LM Studio test failed: HTTP {test_resp.status_code}")
+                err = test_resp.json().get("error", {}).get("message", test_resp.text[:100])
+                print(f"  [-] Error: {err}")
+                return False
+
+        except httpx.ConnectError:
+            print(f"  [-] Cannot connect to LM Studio at {host}")
+            print(f"  [-] Make sure LM Studio is running and the server is started")
+            print(f"  [-] In LM Studio: go to 'Local Server' tab → click 'Start Server'")
+            return False
+        except httpx.TimeoutException:
+            print(f"  [-] LM Studio at {host} timed out")
+            return False
+        except Exception as e:
+            logger.error(f"LM Studio load failed: {e}")
+            print(f"  [-] Failed: {e}")
+            return False
+
+    def _generate_lmstudio(self, prompt: str, **kwargs) -> str:
+        """Generate using LM Studio's OpenAI-compatible chat/completions API."""
+        import httpx
+
+        host = getattr(self, '_lmstudio_host', self.config.lmstudio.host)
+        timeout = getattr(self, '_lmstudio_timeout', self.config.lmstudio.timeout)
+
+        temperature = kwargs.get('temperature', self.config.model.temperature)
+        max_tokens = kwargs.get('max_tokens', self.config.model.max_tokens)
+        max_tokens_int = int(max_tokens) if max_tokens else 2048
+
+        # ── Context Length Validation & Smart Chunking ──
+        context_length = getattr(self, '_lmstudio_context', None) or getattr(self.config.lmstudio, 'context_length', 32768)
+        buffer_tokens = 200  # safety margin
+        max_prompt_tokens = context_length - max_tokens_int - buffer_tokens
+        max_chars = int(max_prompt_tokens * 3.5)
+
+        # Estimate token count (~3.5 chars per token for 8B models)
+        estimated_tokens = len(prompt) / 3.5
+        if estimated_tokens > max_prompt_tokens:
+            original_len = len(prompt)
+
+            # ── Smart Chunking (Map-Reduce) ──
+            # If the prompt contains evidence blocks, chunk and summarize each
+            # instead of blindly truncating. This preserves information from ALL files.
+            if kwargs.get("enable_chunking", True) and original_len > max_chars * 2:
+                return self._chunked_generate(prompt, max_chars, host, timeout, temperature, max_tokens_int)
+
+            # Simple truncation for prompts that are only slightly over the limit
+            prompt = prompt[:max_chars] + "\n\n[TRUNCATED — prompt exceeded context limit, remaining content removed]"
+            logger.warning(
+                f"[LM_STUDIO] Prompt truncated: {original_len} chars (~{int(estimated_tokens)} tokens) "
+                f"→ {len(prompt)} chars. Context limit: {context_length} tokens."
+            )
+
+        return self._send_lmstudio_request(prompt, host, timeout, temperature, max_tokens_int)
+
+    def _chunked_generate(self, prompt: str, max_chars: int, host: str,
+                           timeout: int, temperature: float, max_tokens: int) -> str:
+        """
+        Map-Reduce generation for prompts that exceed context length.
+
+        1. MAP: Split evidence into chunks, ask model to extract key findings from each
+        2. REDUCE: Merge chunk summaries and ask model for final analysis
+        """
+        import re
+
+        # Extract the task instruction (first ~500 chars) and the evidence body
+        # The task instruction is typically before the evidence block
+        task_boundary = max(500, max_chars // 4)
+        task_section = prompt[:task_boundary]
+        evidence_section = prompt[task_boundary:]
+
+        # Split evidence into chunks that fit within context
+        chunk_size = max_chars - len(task_section) - 500  # reserve space for instructions
+        if chunk_size < 500:
+            chunk_size = max_chars // 2
+
+        chunks = []
+        for i in range(0, len(evidence_section), chunk_size):
+            chunks.append(evidence_section[i:i + chunk_size])
+
+        logger.info(
+            f"[SMART_CHUNK] Splitting {len(prompt)} chars into {len(chunks)} chunks "
+            f"(chunk_size={chunk_size}, context={max_chars})"
+        )
+
+        # MAP phase: extract key findings from each chunk
+        chunk_summaries = []
+        for idx, chunk in enumerate(chunks):
+            map_prompt = (
+                f"You are a security analyst. Extract ALL security-relevant findings from this evidence chunk "
+                f"({idx + 1}/{len(chunks)}). List each finding with: type, location, severity, evidence.\n\n"
+                f"=== EVIDENCE CHUNK {idx + 1} ===\n{chunk}\n\n"
+                f"List findings as bullet points. If no findings, say 'No findings in this chunk.'"
+            )
+            try:
+                summary = self._send_lmstudio_request(map_prompt, host, timeout, temperature, max_tokens)
+                chunk_summaries.append(f"[Chunk {idx + 1}] {summary}")
+                logger.info(f"[SMART_CHUNK] Chunk {idx + 1}/{len(chunks)} processed: {len(summary)} chars")
+            except Exception as e:
+                logger.warning(f"[SMART_CHUNK] Chunk {idx + 1} failed: {e}")
+                chunk_summaries.append(f"[Chunk {idx + 1}] Processing failed: {e}")
+
+        # REDUCE phase: merge summaries into final answer
+        merged = "\n\n".join(chunk_summaries)
+        if len(merged) > max_chars - len(task_section):
+            merged = merged[:max_chars - len(task_section)]
+
+        reduce_prompt = (
+            f"{task_section}\n\n"
+            f"=== MERGED EVIDENCE SUMMARIES ({len(chunks)} chunks analyzed) ===\n"
+            f"{merged}\n\n"
+            f"Based on ALL chunk summaries above, provide your complete analysis."
+        )
+        logger.info(f"[SMART_CHUNK] Reduce phase: {len(reduce_prompt)} chars")
+        return self._send_lmstudio_request(reduce_prompt, host, timeout, temperature, max_tokens)
+
+    def _send_lmstudio_request(self, prompt: str, host: str, timeout: int,
+                                temperature: float, max_tokens: int, retry_count: int = 0) -> str:
+        """Internal: send request to LM Studio with aggressive context-error retry (up to 3 attempts)."""
+        import httpx
+
+        max_retries = 3
+
+        # JSON request detection for stabilization
+        _is_json_request = any(k in prompt for k in [
+            '"next_actions"', '"tasks"', 'JSON object', 'REQUIRED OUTPUT FORMAT'
+        ])
+
+        # System message ensures reasoning is disabled and only JSON is produced
+        _system_msg = (
+            "You are a security tool that outputs ONLY raw JSON. "
+            "Do NOT think out loud. Do NOT use <think> tags. "
+            "Do NOT add any explanation before or after the JSON. "
+            "Start your response IMMEDIATELY with { and end with }."
+            if _is_json_request else
+            "You are a cybersecurity expert assistant."
+        )
+
+        payload = {
+            "model": self.model,
+            "messages": [
+                {"role": "system", "content": _system_msg},
+                {"role": "user", "content": prompt}
+            ],
+            "temperature": 0.1 if _is_json_request else (float(temperature) if temperature else 0.6),
+            "max_tokens": max_tokens,
+            "stream": False
+        }
+
+
+        try:
+            resp = httpx.post(
+                f"{host}/v1/chat/completions",
+                json=payload,
+                timeout=timeout
+            )
+
+            if resp.status_code == 200:
+                data = resp.json()
+                text = data["choices"][0]["message"]["content"]
+                return text.strip()
+            else:
+                # Safely extract error message — LM Studio may return str or dict
+                try:
+                    error_body = resp.json()
+                    if isinstance(error_body, dict):
+                        err_obj = error_body.get("error", {})
+                        if isinstance(err_obj, str):
+                            err = err_obj
+                        elif isinstance(err_obj, dict):
+                            err = err_obj.get("message", resp.text[:200])
+                        else:
+                            err = str(err_obj)[:200]
+                    else:
+                        err = str(error_body)[:200]
+                except Exception:
+                    err = resp.text[:200]
+
+                # Context overflow detection — retry with 50% truncation (up to 3 times)
+                # 3 retries: 100% → 50% → 25% → 12.5% — handles 4096→32768 mismatch
+                context_keywords = ["n_ctx", "context", "token limit", "context_length", "n_keep"]
+                if retry_count < max_retries and any(kw in err.lower() for kw in context_keywords):
+                    logger.warning(
+                        f"[LM_STUDIO] Context overflow (attempt {retry_count + 1}/{max_retries}): {err}. "
+                        f"Retrying with 50% truncation."
+                    )
+                    half_prompt = prompt[:len(prompt) // 2] + "\n\n[TRUNCATED — emergency context reduction]"
+                    return self._send_lmstudio_request(half_prompt, host, timeout, temperature, max_tokens, retry_count=retry_count + 1)
+
+                raise RuntimeError(f"LM Studio API error (HTTP {resp.status_code}): {err}")
+
+        except httpx.TimeoutException:
+            raise RuntimeError(
+                f"LM Studio generation timed out after {timeout}s. "
+                f"The model may be too large or the prompt too long."
+            )
+        except httpx.ConnectError:
+            raise RuntimeError(
+                f"Lost connection to LM Studio at {host}. "
+                f"Make sure the server is still running."
+            )
+
     def load_huggingface_model(self, model_name: str) -> bool:
         """
         Load model from HuggingFace
@@ -430,12 +789,13 @@ class ModelLoader:
     def load(self, model_name: Optional[str] = None, backend: str = "auto") -> bool:
         """
         Load model with specified backend.
-        
+
         Args:
             model_name: Model name (None uses config default).
                         Names starting with 'gemini-' auto-select the Gemini backend.
-            backend:    'auto' (detect from name), 'ollama', 'gemini', or 'huggingface'
-        
+                        Names starting with 'lmstudio/' or 'lms/' auto-select LM Studio.
+            backend:    'auto' (detect from name), 'ollama', 'gemini', 'lmstudio', or 'huggingface'
+
         Returns:
             True if successful
         """
@@ -445,10 +805,21 @@ class ModelLoader:
         if backend == "auto":
             if _is_gemini_model(model_name):
                 backend = "gemini"
+            elif _is_lmstudio_model(model_name):
+                backend = "lmstudio"
             else:
                 backend = "ollama"
 
-        if backend == "gemini":
+        if backend == "lmstudio":
+            success = self.load_lmstudio_model(model_name)
+            if success:
+                return True
+            # Fallback: try Ollama
+            fallback = self.config.model.get("fallback", "qwen2.5:7b")
+            logger.info(f"LM Studio unavailable — falling back to Ollama ({fallback})")
+            print(f"  [i] Falling back to Ollama model: {fallback}")
+            return self.load_ollama_model(fallback)
+        elif backend == "gemini":
             success = self.load_gemini_model(model_name)
             if success:
                 return True
@@ -491,6 +862,17 @@ class ModelLoader:
                     if self.load_ollama_model(fallback):
                         return self._generate_ollama(prompt, **kwargs)
                     raise RuntimeError(f"Both Gemini and Ollama fallback failed: {e}")
+            elif self.backend == "lmstudio":
+                try:
+                    return self._generate_lmstudio(prompt, **kwargs)
+                except Exception as e:
+                    logger.warning(f"LM Studio generate failed, attempting fallback: {e}")
+                    # Runtime fallback: try Ollama
+                    fallback = self.config.model.get("fallback", "qwen2.5:7b")
+                    if self.load_ollama_model(fallback):
+                        logger.info(f"[FALLBACK] LM Studio → Ollama ({fallback})")
+                        return self._generate_ollama(prompt, **kwargs)
+                    raise RuntimeError(f"LM Studio failed and Ollama fallback unavailable: {e}")
             elif self.backend == "ollama":
                 return self._generate_ollama(prompt, **kwargs)
             elif self.backend == "huggingface":

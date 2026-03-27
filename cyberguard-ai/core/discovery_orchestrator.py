@@ -302,13 +302,13 @@ class PhaseBudget:
 # Phase budget profiles: {profile: {phase_num: PhaseBudget_args}}
 _PROFILES = {
     "standard": {
-        0: (10, 30, 20),
-        1: (100, 120, 200),
-        2: (50, 60, 100),
-        3: (30, 90, 50),
-        4: (80, 120, 80),
-        5: (0, 10, 99999),
-        6: (0, 10, 99999),
+        0: (30, 60, 50),
+        1: (60, 120, 150),
+        2: (80, 180, 200),
+        3: (100, 300, 400),
+        4: (80, 240, 150),
+        5: (40, 120, 50),
+        6: (0, 30, 99999),
     },
     "deep": {
         0: (15, 45, 30),
@@ -528,13 +528,20 @@ class DiscoveryOrchestrator:
         vector_db=None,
         install_gate=None,
         runtime=None,
+        auth=None,
     ):
         self.config = config
         self.collector = collector
+        self.auth = auth
         self.global_budget = budget
         self.vector_db = vector_db
         self.install_gate = install_gate
         self.runtime = runtime
+
+        # ── BULLETPROOF CONFIG ENFORCEMENT ──
+        # Read config.yaml directly as authoritative source of truth.
+        # This bypasses any stale .pyc, broken merge, or wrong singleton.
+        self._enforce_discovery_config()
 
         # Unified Extraction Engine
         self.extractor = ParameterExtractor()
@@ -559,6 +566,7 @@ class DiscoveryOrchestrator:
         self.js_secrets_suspects: List[Dict] = []
         self.rejected_external: List[str] = []
         self.spa_markers: List[str] = []
+        self._phase0_html_body: str = ""  # Stored by Phase 0 for Phase 5 parsing
         self.install_log: List[Dict] = []
         self.kb_updates: List[Dict] = []
         self.phases_completed: List[str] = []
@@ -609,8 +617,8 @@ class DiscoveryOrchestrator:
             _PROFILE_DEFAULTS.get(self.profile, {}).get("saturation_new_url_pct", 0.05)
         ) or 0.05)
 
-        # Profile-aware defaults: deep/insane auto-enable headless + enum
-        self._apply_profile_defaults()
+
+        # Config enforcement already handled by _enforce_discovery_config() above
 
         # Overall timer
         self._max_minutes = getattr(config.discovery, "max_minutes", _PROFILE_DEFAULTS.get(self.profile, {}).get("max_minutes", 15)) or 15
@@ -620,16 +628,100 @@ class DiscoveryOrchestrator:
         self.headless_requested_by_strategy: bool = False
         self.headless_allowed_by_config: bool = getattr(config.discovery, "enable_headless", False)
 
-    def _apply_profile_defaults(self):
-        """Apply profile-aware defaults — deep/insane auto-enable headless + enum."""
-        defaults = _PROFILE_DEFAULTS.get(self.profile, {})
+        # Diagnostic: log effective orchestrator config at init
+        p1_budget = _get_phase_budget(self.profile, 1)
+        logger.info(
+            f"ORCHESTRATOR_INIT profile={self.profile} "
+            f"depth={getattr(config.discovery, 'depth', '?')} "
+            f"max_urls={getattr(config.discovery, 'max_urls', '?')} "
+            f"max_minutes={self._max_minutes} "
+            f"max_rounds={self._max_rounds} "
+            f"headless={self.headless_allowed_by_config} "
+            f"phase1_budget=(reqs={p1_budget.max_requests}, "
+            f"secs={p1_budget.max_seconds}, urls={p1_budget.max_new_urls})"
+        )
+
+    def _enforce_discovery_config(self):
+        """
+        Bulletproof config enforcement.
+        Reads config.yaml directly as authoritative source and forces
+        values onto self.config.discovery. This prevents ANY upstream
+        corruption (stale .pyc, broken merge, wrong singleton) from
+        causing shallow fallbacks.
+        """
+        import yaml as _yaml
+        from pathlib import Path as _Path
+
+        yaml_path = _Path(__file__).resolve().parents[1] / "config.yaml"
+        yaml_discovery = {}
+
+        if yaml_path.exists():
+            try:
+                with open(yaml_path, "r", encoding="utf-8") as f:
+                    raw = _yaml.safe_load(f) or {}
+                yaml_discovery = raw.get("discovery", {})
+                logger.info(
+                    f"CONFIG_FILE_LOADED path={yaml_path} "
+                    f"discovery.depth={yaml_discovery.get('depth', '?')} "
+                    f"discovery.max_urls={yaml_discovery.get('max_urls', '?')} "
+                    f"discovery.topk_params={yaml_discovery.get('topk_params', '?')} "
+                    f"discovery.profile={yaml_discovery.get('profile', '?')}"
+                )
+            except Exception as e:
+                logger.error(f"CONFIG_FILE_LOAD_FAILED path={yaml_path}: {e}")
+        else:
+            logger.warning(f"CONFIG_FILE_NOT_FOUND path={yaml_path}")
+
+        # Enforcement keys: yaml value wins if present and is correct type
+        _ENFORCEMENT_KEYS = {
+            "depth":              {"type": int, "fallback": 10},
+            "max_urls":           {"type": int, "fallback": 5000},
+            "topk_params":        {"type": int, "fallback": 25},
+            "max_async_workers":  {"type": int, "fallback": 12},
+            "enable_headless":    {"type": bool, "fallback": True},
+            "profile":            {"type": str, "fallback": "deep"},
+            "max_minutes":        {"type": int, "fallback": 240},
+            "max_recursive_rounds": {"type": int, "fallback": 5},
+            "enable_dir_enum":    {"type": bool, "fallback": True},
+            "max_query_variants": {"type": int, "fallback": 10},
+        }
+
         disc = self.config.discovery
-        for key, default in defaults.items():
-            if not hasattr(disc, key) or getattr(disc, key) is None:
-                try:
-                    setattr(disc, key, default)
-                except (AttributeError, TypeError):
-                    pass
+        enforced = []
+
+        for key, spec in _ENFORCEMENT_KEYS.items():
+            # Priority: yaml_discovery > current config > fallback
+            yaml_val = yaml_discovery.get(key)
+            current_val = getattr(disc, key, None)
+
+            # Determine if current value is valid
+            current_valid = isinstance(current_val, spec["type"])
+
+            if yaml_val is not None and isinstance(yaml_val, spec["type"]):
+                # YAML value exists and is correct type — enforce it
+                if current_val != yaml_val:
+                    setattr(disc, key, yaml_val)
+                    enforced.append(f"{key}:{current_val}->{yaml_val}")
+            elif not current_valid:
+                # Current value is wrong type (e.g. empty AttrDict) — use fallback
+                setattr(disc, key, spec["fallback"])
+                enforced.append(f"{key}:{current_val!r}->fallback:{spec['fallback']}")
+
+        if enforced:
+            logger.warning(f"CONFIG_ENFORCEMENT applied: {', '.join(enforced)}")
+
+        # Log the final effective config after enforcement
+        logger.info(
+            f"CONFIG_DISCOVERY_EFFECTIVE "
+            f"profile={getattr(disc, 'profile', '?')} "
+            f"depth={getattr(disc, 'depth', '?')} "
+            f"max_urls={getattr(disc, 'max_urls', '?')} "
+            f"topk_params={getattr(disc, 'topk_params', '?')} "
+            f"headless={getattr(disc, 'enable_headless', '?')} "
+            f"workers={getattr(disc, 'max_async_workers', '?')} "
+            f"max_minutes={getattr(disc, 'max_minutes', '?')} "
+            f"config_source=yaml_enforced"
+        )
 
     def _emit_phase_status(self, phase_num: int, ran: bool, reason: str,
                            req_count: int = 0, elapsed: float = 0.0,
@@ -731,6 +823,15 @@ class DiscoveryOrchestrator:
         if phase_budget and not phase_budget.allow_url():
             return False
 
+        # Reserve 40% of global budget for attack phases (RT3/RT4)
+        if self.global_budget:
+            used = self.global_budget.total_requests
+            total = self.global_budget.max_requests
+            if used >= int(total * 0.6):
+                self._stop_reason = "DISCOVERY_BUDGET_RESERVED_FOR_ATTACKS"
+                logger.info(f"Discovery stopping: used {used}/{total} requests, reserving rest for attacks")
+                return False
+
         # Check global budget
         if self.global_budget and not self.global_budget.allow_request():
             self._stop_reason = "GLOBAL_BUDGET_EXCEEDED"
@@ -766,8 +867,14 @@ class DiscoveryOrchestrator:
     def _get(self, url: str, pb: Optional[PhaseBudget] = None,
              timeout: int = 5) -> Optional[requests.Response]:
         """Guarded GET with budget checks."""
-        # Global budget
+        # Global budget — reserve 40% for attack phases
         if self.global_budget:
+            used = self.global_budget.total_requests
+            total = self.global_budget.max_requests
+            if used >= int(total * 0.6):
+                self._stop_reason = "DISCOVERY_BUDGET_RESERVED_FOR_ATTACKS"
+                logger.info(f"Discovery GET stopping: used {used}/{total} requests, reserving rest for attacks")
+                return None
             if not self.global_budget.allow_request():
                 self._stop_reason = "GLOBAL_BUDGET_EXCEEDED"
                 return None
@@ -973,6 +1080,8 @@ class DiscoveryOrchestrator:
                 "headers_snapshot": {k: v for k, v in list(headers.items())[:30]},
             }
             self._pages_crawled += 1
+            # Store HTML body for Phase 5 form/param extraction
+            self._phase0_html_body = resp.text[:200_000]
 
         # 2. Soft-404 baseline
         self.soft404 = Soft404Detector(self._session, self.target_url)
@@ -1080,15 +1189,51 @@ class DiscoveryOrchestrator:
             "budget": {"max_requests": pb.max_requests, "max_seconds": pb.max_seconds},
         })
 
+        # Resolve discovery config values from orchestrator's authoritative config
+        disc = self.config.discovery
+        resolved_depth = getattr(disc, "depth", 10)
+        resolved_max_urls = getattr(disc, "max_urls", 5000)
+        resolved_topk = getattr(disc, "topk_params", 25)
+        resolved_headless = getattr(disc, "enable_headless", True)
+        resolved_workers = getattr(disc, "max_async_workers", 12)
+        resolved_profile = getattr(disc, "profile", "deep")
+
+        # Ensure types (AttrDict may return empty AttrDict for missing keys)
+        if not isinstance(resolved_depth, (int, float)):
+            resolved_depth = 10
+        if not isinstance(resolved_max_urls, (int, float)):
+            resolved_max_urls = 5000
+        if not isinstance(resolved_topk, (int, float)):
+            resolved_topk = 25
+        if not isinstance(resolved_workers, (int, float)):
+            resolved_workers = 12
+
+        logger.info(
+            f"ORCHESTRATOR_INPUT_CONFIG phase=1 profile={resolved_profile} "
+            f"depth={resolved_depth} max_urls={resolved_max_urls} "
+            f"topk_params={resolved_topk} headless={resolved_headless} "
+            f"workers={resolved_workers} "
+            f"phase_budget=(reqs={pb.max_requests},secs={pb.max_seconds},urls={pb.max_new_urls})"
+        )
+
         try:
             from core.discovery import RouteDiscoveryAgent
-            legacy_agent = RouteDiscoveryAgent(self.config, self.collector, budget=self.global_budget)
+            legacy_agent = RouteDiscoveryAgent(
+                self.config, self.collector, budget=self.global_budget,
+                # Explicit overrides — authoritative deep values
+                _override_depth=int(resolved_depth),
+                _override_max_urls=int(resolved_max_urls),
+                _override_topk_params=int(resolved_topk),
+                _override_max_async_workers=int(resolved_workers),
+            )
             legacy_results = legacy_agent.discover(self.target_url)
 
             # Import results into orchestrator state
             for url in legacy_agent.discovered_urls:
                 source = legacy_agent.url_sources.get(url, self.target_url)
-                self._add_url(url, ORIGIN_HTML, source, phase_budget=pb)
+                # Correctly categorize JS files found in Phase 1
+                origin = ORIGIN_JS if url.lower().split("?")[0].endswith(".js") else ORIGIN_HTML
+                self._add_url(url, origin, source, phase_budget=pb)
 
             # Import forms
             self.discovered_forms.extend(legacy_agent.form_records)
@@ -1188,11 +1333,13 @@ class DiscoveryOrchestrator:
                     script_body = script_m.group(1).strip()
                     if len(script_body) > 20:
                         inline_eps = self._extract_js_endpoints(script_body, self.target_url)
+                        logger.info(f"DEBUG_SPA_TRACE: inline_script_endpoints found={len(inline_eps)} snippet={script_body[:50]}...")
                         for ep_url in inline_eps:
                             if self._add_url(ep_url, ORIGIN_JS, self.target_url, phase_budget=pb):
                                 js_endpoints_found.append({"url": ep_url, "source": "inline_script"})
                                 self._js_urls_count += 1
                         self._detect_spa_markers(script_body)
+                        logger.info(f"DEBUG_SPA_TRACE: detect_spa_markers_after_inline markers={self.spa_markers}")
                 # Also extract <script src="..."> references not yet seen
                 for src_m in re.finditer(
                     r'<script[^>]+src=["\']([^"\']+)["\']', html_body, re.IGNORECASE
@@ -1315,12 +1462,18 @@ class DiscoveryOrchestrator:
             "react-router": r'(?:BrowserRouter|HashRouter|Route\s*path)',
             "vue-router": r'(?:VueRouter|createRouter|router-view)',
             "angular-router": r'(?:RouterModule|ng-view|angular.*router)',
+            "svelte": r'(?:svelte-[a-z0-9]+|svelte-kit)',
+            "alpine": r'(?:x-data|x-init|x-on:)',
             "hash-routing": r'(?:window\.location\.hash|hashchange)',
+            "history-api": r'(?:history\.pushState|history\.replaceState|onpopstate)',
             "next-js": r'(?:__NEXT_DATA__|_next/)',
+            "nuxt-js": r'(?:__NUXT__|nuxt-link)',
+            "intertia": r'(?:Inertia\.init|inertia-link)',
         }
         for name, pattern in checks.items():
             if re.search(pattern, text, re.IGNORECASE):
                 if name not in self.spa_markers:
+                    logger.info(f"DEBUG_SPA_TRACE: marker_found name={name} pattern={pattern}")
                     self.spa_markers.append(name)
 
     def _hunt_sourcemaps(self, js_text: str, js_url: str, pb: PhaseBudget):
@@ -1373,196 +1526,106 @@ class DiscoveryOrchestrator:
     # ==================================================================
 
     def _phase3_headless_harvest(self):
-        # Policy Enforcement: Skip if disabled by config
+        """PHASE 3: Headless Network Harvest (Authenticated & Stable)"""
+        # 1. Policy & Signal Checks (v7.1)
+        has_spa = len(self.spa_markers) > 0
+        has_js_eps = any(ep.origin == ORIGIN_JS for ep in self.discovered_urls.values())
+        # Add tech stack from Phase 0 as a signal
+        has_spa_tech = any(t in getattr(self, "fingerprint", {}).get("technologies", [])
+                           for t in ["react", "vue", "angular", "next", "nuxt", "svelte", "alpine", "laravel"])
+        
+        logger.info(f"DEBUG_SPA_TRACE: phase3_signals has_spa={has_spa} has_js_eps={has_js_eps} "
+                    f"has_spa_tech={has_spa_tech} spa_markers={self.spa_markers} "
+                    f"techs={getattr(self, 'fingerprint', {}).get('technologies', [])}")
+
         if not self.headless_allowed_by_config:
-            logger.info("PHASE3: Headless harvest skipped because enable_headless=false in config (Policy Enforcement)")
-            self._plan_steps.append({
-                "phase": 3, "name": "Headless Harvest",
-                "rationale": "SKIPPED: Denied by config policy (enable_headless=false)",
-                "budget": {},
-            })
-            self._phase_stop_reasons["phase3"] = "SKIPPED_BY_POLICY"
-            self.phases_completed.append("phase3")
-            self.phase_metrics["phase3"] = {"skipped": True, "reason": "denied_by_policy"}
-            self._emit_phase_status(3, False, "DENIED_BY_CONFIG_POLICY", 0, 0, 0)
+            logger.info("PHASE 3: Skipped (enable_headless=false in config)")
+            self._emit_phase_status(3, False, "DENIED_BY_CONFIG_POLICY")
             return
 
-        # Legacy check (if still enabled but no signals)
-        if not has_spa and not has_js_eps:
-            self._plan_steps.append({
-                "phase": 3, "name": "Headless Harvest",
-                "rationale": "SKIPPED: no SPA markers detected and no JS endpoints found",
-                "budget": {},
-            })
-            self._phase_stop_reasons["phase3"] = "SKIPPED"
-            self.phases_completed.append("phase3")
-            self.phase_metrics["phase3"] = {"skipped": True, "reason": "no_spa_no_js"}
-            self._emit_phase_status(3, False, "NO_TARGET_SIGNALS", 0, 0, 0)
+        if not has_spa and not has_js_eps and not has_spa_tech:
+            logger.info(f"PHASE 3: Skipped (no SPA markers, JS endpoints, or SPA tech found) "
+                        f"DEBUG_SPA_TRACE: discovered_urls_js={[u for u, ep in self.discovered_urls.items() if ep.origin == ORIGIN_JS]}")
+            self._emit_phase_status(3, False, "NO_TARGET_SIGNALS")
             return
 
         pb = _get_phase_budget(self.profile, 3)
         pb.start()
         self._plan_steps.append({
             "phase": 3, "name": "Headless Harvest",
-            "rationale": f"SPA markers={self.spa_markers}" if has_spa else "Explicitly enabled",
+            "rationale": f"SPA={has_spa}, JS_EPS={has_js_eps}",
             "budget": {"max_requests": pb.max_requests, "max_seconds": pb.max_seconds},
         })
 
-        # Check tool availability
+        # 2. Infrastructure Ready Check
         headless_available = False
         if self.install_gate:
-            tool_name = "playwright"
-            if tool_name not in _INSTALL_ALLOWLIST:
-                logger.warning(f"Tool {tool_name} not in allowlist")
-            else:
-                headless_available = self.install_gate.ensure_tool(tool_name, "phase3_headless")
-                self.install_log.append({
-                    "tool": tool_name, "phase": 3,
-                    "available": headless_available,
-                    "timestamp": datetime.now(timezone.utc).isoformat(),
-                })
-
-        if not headless_available:
-            logger.info("Phase 3: Headless tool not available, skipping (non-fatal degradation)")
-            self._phase_stop_reasons["phase3"] = "TOOL_UNAVAILABLE"
-            self.phases_completed.append("phase3")
-            self.phase_metrics["phase3"] = {
-                "skipped": True, 
-                "reason": "tool_unavailable",
-                "phase3_status": "skipped",
-                "degraded": ["headless_discovery"],
-                "warning_code": "HEADLESS_DISCOVERY_UNAVAILABLE"
-            }
-            # v6.2: Explicit degraded state emission
-            self._emit_phase_status(3, False, "TOOL_UNAVAILABLE", 0, 0, 0, {
-                "phase3_status": "skipped",
-                "degraded_capabilities": ["headless_discovery"],
-                "warning_code": "HEADLESS_DISCOVERY_UNAVAILABLE"
-            })
+            headless_available = self.install_gate.ensure_tool("playwright", "phase3_headless")
+        
+        if not headless_available or not self.runtime:
+            logger.warning("Phase 3: Playwright unavailable or no runtime — falling back to katana")
+            self._phase3_katana_fallback(pb)
             return
 
-        # Actual Playwright headless harvest (CONTAINERIZED v2)
+        # 3. Execution (Containerized Worker)
         xhr_captured = []
-        pages_visited = 0
-        
-        if not self.runtime:
-             logger.warning("Phase 3: No runtime for containerized Playwright — falling back to katana")
-             headless_available = False # trigger fallback below
-        else:
-             try:
-                 # v6.0: PRE-FLIGHT CHECKS before running Playwright
-                 logger.info("Phase 3: Running pre-flight validation checks...")
-                 
-                 # Check 1: Python3 is available (check exit code, not stdout)
-                 check_python = 'python3 -c "import json" && echo ok'
-                 ppython_res = self.runtime.run_command(check_python, install_context=True)
-                 if ppython_res["exit_code"] != 0:
-                     logger.error(f"Phase 3 pre-flight: Python3 not available or import json failed")
-                     headless_available = False
-                     raise RuntimeError("Python3 pre-flight check failed")
-                 
-                 # 1. Push the worker script to the container
-                 worker_path = os.path.join(os.path.dirname(__file__), "playwright_worker.py")
-                 with open(worker_path, "r", encoding="utf-8") as f:
-                     worker_code = f.read()
-                 
-                 # Escape for bash
-                 import base64
-                 b64_code = base64.b64encode(worker_code.encode()).decode()
-                 push_cmd = f"echo '{b64_code}' | base64 -d > /tmp/playwright_worker.py"
-                 push_res = self.runtime.run_command(push_cmd, install_context=True)
-                 if not push_res["success"] and push_res["exit_code"] != 0:
-                     logger.error(f"Phase 3: Failed to push playwright_worker.py to container")
-                     headless_available = False
-                     raise RuntimeError("Worker push failed")
-                 
-                 # Check 2: Verify the file exists and is readable (v6.1: use shell test)
-                 check_file = 'test -s /tmp/playwright_worker.py && echo ok'
-                 check_file_res = self.runtime.run_command(check_file, install_context=True)
-                 if check_file_res["exit_code"] != 0 or "ok" not in check_file_res["stdout"]:
-                     logger.error(f"Phase 3 pre-flight: Playwright worker file not readable (exit_code={check_file_res['exit_code']})")
-                     headless_available = False
-                     raise RuntimeError("Worker file validation failed")
-                 
-                 # 2. Run the worker
-                 seeds = ",".join(list(self.discovered_urls.keys())[:20])
-                 run_cmd = f"python3 /tmp/playwright_worker.py --target {self.target_url} --seeds '{seeds}'"
-                 logger.info(f"Phase 3: Executing Playwright worker inside Docker...")
-                 
-                 res = self.runtime.run_command(run_cmd, timeout=pb.max_seconds + 30)
-                 
-                 # v5.1: ALWAYS expect JSON on stdout, even on failure
-                 stdout_content = res.get("stdout", "").strip()
-                 if not stdout_content:
-                     logger.warning(f"Phase 3: Playwright worker returned empty stdout")
-                     captured = []  # Default to empty array
-                 else:
-                     try:
-                         # Try to parse JSON
-                         captured = json.loads(stdout_content)
-                         if not isinstance(captured, list):
-                             logger.error(f"Phase 3: Worker output is not JSON array, wrapping it")
-                             captured = [captured] if captured else []
-                     except json.JSONDecodeError as je:
-                         logger.error(
-                             f"Phase 3: Failed to parse worker output JSON: {je}\n"
-                             f"Raw output: {stdout_content[:200]}"
-                         )
-                         captured = []
-                 
-                 for item in captured:
-                     if isinstance(item, dict) and "url" in item:
-                         xhr_captured.append(item)
-                         self._add_url(item["url"], ORIGIN_XHR, "headless_container", 
-                                       method=item.get("method"), phase_budget=pb)
-                 
-                 pages_visited = len(list(set([self.target_url] + (seeds.split(",") if seeds else [])))) # Approximation
-                 logger.info(f"Phase 3: Playwright worker found {len(xhr_captured)} endpoints")
-                    
-             except Exception as e:
-                 logger.error(f"Phase 3: Containerized Playwright error: {e}")
-                 headless_available = False
+        try:
+            logger.info("Phase 3: Running pre-flight and pushing worker...")
+            # Push worker script
+            worker_path = os.path.join(os.path.dirname(__file__), "playwright_worker.py")
+            with open(worker_path, "r", encoding="utf-8") as f:
+                worker_code = f.read()
+            import base64
+            b64_code = base64.b64encode(worker_code.encode()).decode()
+            self.runtime.run_command(f"echo '{b64_code}' | base64 -d > /tmp/playwright_worker.py")
 
-        if not headless_available or not xhr_captured:
-            logger.warning("Phase 3: Playwright in container failed or found nothing — trying katana fallback")
-            katana_ran = self._phase3_katana_fallback(pb)
-            if katana_ran:
-                reason = pb.stop_reason() or "COMPLETED_KATANA"
-                self._phase_stop_reasons["phase3"] = reason
-                self.phases_completed.append("phase3")
-                self.phase_metrics["phase3"] = {
-                    "requests": pb.requests_used,
-                    "urls_added": pb.urls_added,
-                    "engine": "katana",
-                    "elapsed_sec": round(time.time() - pb.start_time, 2),
-                }
-                logger.info(f"Phase 3 done (katana): {self.phase_metrics['phase3']}")
-                self._emit_phase_status(3, True, reason,
-                                        pb.requests_used, time.time() - pb.start_time, pb.urls_added,
-                                        {"engine": "katana"})
-                return
+            target_url = self.target_url
+            seeds_str = ",".join([ep.url for ep in self.discovered_urls.values() if ep.origin == ORIGIN_JS][:30])
+            
+            # Phase 3: Cookie Conversion
+            cookies_arg = ""
+            if self.auth and self.auth.is_enabled():
+                req_cookies = self.auth.get_requests_cookies()
+                from urllib.parse import urlparse
+                domain = urlparse(target_url).netloc.split(":")[0]
+                pw_cookies = [{"name": n, "value": v, "domain": domain, "path": "/"} for n, v in req_cookies.items()]
+                if pw_cookies:
+                    b64_cookies = base64.b64encode(json.dumps(pw_cookies).encode()).decode()
+                    self.runtime.run_command(f"echo '{b64_cookies}' | base64 -d > /tmp/cg_cookies.json")
+                    cookies_arg = "--cookies \"$(cat /tmp/cg_cookies.json)\""
+            
+            cmd = f"python3 /tmp/playwright_worker.py --target \"{target_url}\" --seeds \"{seeds_str}\" {cookies_arg}"
+            
+            # Execution with Retry Logic
+            logger.info(f"Phase 3: Starting headless harvest (stable mode)...")
+            res = self.runtime.run_command(cmd, timeout=pb.max_seconds + 30)
+            
+            if res["exit_code"] != 0 and "SANDBOX" in res.get("error", "").upper():
+                logger.warning("Phase 3: Sandbox failure detected, retrying with --no-sandbox")
+                res = self.runtime.run_command(cmd + " --no-sandbox", timeout=pb.max_seconds + 30)
+            
+            if res["success"]:
+                raw_stdout = res.get("stdout", "").strip()
+                if "[" in raw_stdout:
+                    json_data = json.loads(raw_stdout[raw_stdout.find("["):])
+                    for item in json_data:
+                        if isinstance(item, dict) and "url" in item:
+                            xhr_captured.append(item)
+                            self._add_url(item["url"], ORIGIN_XHR, "headless", method=item.get("method"), phase_budget=pb)
+                logger.info(f"Phase 3: Headless harvest captured {len(xhr_captured)} events")
             else:
-                # Both failed
-                logger.warning("Phase 3: Both playwright and katana failed — continuing in degraded state")
-                self._phase_stop_reasons["phase3"] = "ALL_HEADLESS_ENGINES_FAILED"
-                self.phases_completed.append("phase3")
-                self.phase_metrics["phase3"] = {
-                    "skipped": True, 
-                    "reason": "playwright_and_katana_failed",
-                    "phase3_status": "skipped",
-                    "degraded": ["headless_discovery"],
-                    "warning_code": "HEADLESS_DISCOVERY_UNAVAILABLE"
-                }
-                self._emit_phase_status(3, False, "ALL_HEADLESS_ENGINES_FAILED", 0, 0, 0, {
-                    "phase3_status": "skipped",
-                    "degraded_capabilities": ["headless_discovery"],
-                    "warning_code": "HEADLESS_DISCOVERY_UNAVAILABLE"
-                })
-                return
+                logger.error(f"Phase 3: Worker failed: {res.get('error','')[:200]}")
+                raise RuntimeError("Headless Worker Failed")
 
-        # Save XHR harvest artifact
-        self._save_json("xhr_harvest.json", xhr_captured)
+        except Exception as e:
+            logger.error(f"HEADLESS_BROWSER_FAILED_FALLING_BACK: {e}")
+            self._phase3_katana_fallback(pb)
+            return
 
+        # 4. Finalize
+        if xhr_captured:
+            self._save_json("xhr_harvest.json", xhr_captured)
+        
         reason = pb.stop_reason() or "COMPLETED"
         self._phase_stop_reasons["phase3"] = reason
         self.phases_completed.append("phase3")
@@ -1570,13 +1633,10 @@ class DiscoveryOrchestrator:
             "requests": pb.requests_used,
             "urls_added": pb.urls_added,
             "xhr_captured": len(xhr_captured),
-            "pages_visited": pages_visited,
             "engine": "playwright_container",
             "elapsed_sec": round(time.time() - pb.start_time, 2),
         }
-        self._emit_phase_status(3, True, reason,
-                                pb.requests_used, time.time() - pb.start_time, pb.urls_added,
-                                {"engine": "playwright_container", "xhr_captured": len(xhr_captured), "pages_visited": pages_visited})
+        self._emit_phase_status(3, True, reason, pb.requests_used, time.time() - pb.start_time, pb.urls_added)
         logger.info(f"Phase 3 done: {self.phase_metrics['phase3']}")
 
     # ------------------------------------------------------------------
@@ -1789,30 +1849,98 @@ class DiscoveryOrchestrator:
                                 {"enum_found": len(enum_found)})
 
     def _build_wordlist(self) -> List[str]:
-        """Build a tech-aware wordlist using adaptive strategy + fingerprint."""
-        common = [
-            "/admin", "/login", "/api", "/api/v1", "/api/v2",
-            "/dashboard", "/config", "/settings", "/robots.txt",
-            "/sitemap.xml", "/.well-known/security.txt",
-            "/graphql", "/swagger", "/api-docs", "/health",
-            "/status", "/debug", "/test", "/backup",
-            "/.env", "/.git/HEAD", "/wp-admin", "/wp-login.php",
-            "/server-status", "/server-info",
-        ]
-
-        # Merge tech-specific paths from adaptive strategy
+        """
+        Build a tech-aware and directory-recursive wordlist.
+        In 'deep' profile, this materially expands the path universe
+        by discovering top-level directories and appending child paths.
+        """
+        from core.payload_mutator import PayloadStore
+        
+        is_deep = (self.profile == "deep")
+        if is_deep:
+            logger.info("DEEP_BEHAVIOR_ENABLED: Expanding wordlist recursively around discovered directories.")
+        
+        data = PayloadStore.load("directories_common.json")
+        wordlist = []
+        
+        # 1. Add baseline common paths
+        categories = ["critical_paths", "admin_panels", "api_endpoints", "backup_sensitive_files", "common_files"]
+        common = []
+        for cat in categories:
+            common.extend(data.get(cat, []))
+        
+        wordlist = list(common)
+        
+        # 2. Add technology-specific paths based on fingerprint
         techs = self.fingerprint.get("technologies", [])
+        tech_map = {
+            "php": "php_paths",
+            "java": "java_paths", "spring": "java_paths",
+            "asp.net": "aspnet_paths", "iis": "aspnet_paths",
+            "node": "node_paths", "express": "node_paths",
+            "python": "python_paths", "django": "python_paths",
+            "ruby": "ruby_paths", "rails": "ruby_paths",
+            "wordpress": "php_paths" # Add mapping for wordpress
+        }
+        
+        tech_data = data.get("technology_specific", {})
+        for tech in techs:
+            key = tech_map.get(tech.lower())
+            if key and key in tech_data:
+                wordlist.extend(tech_data[key])
+        
+        # 3. Add cloud/devops if relevant
+        wordlist.extend(data.get("cloud_devops_paths", []))
+
+        # 4. Merge tech-specific paths from existing adaptive strategy (for local overrides)
         adaptive_paths: List[str] = []
         for tech in techs:
             tech_lower = tech.lower()
             strategy = _TECH_STRATEGIES.get(tech_lower)
             if strategy:
                 adaptive_paths.extend(strategy.get("paths", []))
+        
+        wordlist.extend(adaptive_paths)
+
+        # 5. --- DEEP MODE RECURSIVE EXPANSION ---
+        if is_deep:
+            depth_expansion: List[str] = []
+            # Extract unique directories from currently discovered URLs
+            known_dirs = set()
+            for canon in self.discovered_urls:
+                path = urlparse(canon).path
+                if "/" in path:
+                    parts = [p for p in path.split("/") if p]
+                    if parts:
+                        # Add first 2 levels of directories as expansion seeds
+                        known_dirs.add(parts[0])
+                        if len(parts) > 1:
+                            known_dirs.add(f"{parts[0]}/{parts[1]}")
+
+            # Child paths to append to each directory
+            child_paths = [
+                "login", "admin", "api", "v1", "v2", "config", "setup",
+                "dashboard", "search", "settings", "profile", "user",
+                "back", "old", "new", "test", "dev", "debug"
+            ]
+            
+            # High-value expansion
+            for d in list(known_dirs):
+                for cp in child_paths:
+                    depth_expansion.append(f"{d}/{cp}")
+            
+            # Add additional fuzzy/fuzzing paths if available in JSON
+            fuzzing = data.get("fuzzing_paths", [])
+            if fuzzing:
+                depth_expansion.extend(fuzzing)
+                
+            wordlist.extend(depth_expansion)
+            logger.info(f"WORDLIST_BEHAVIOR_STATS base={len(common)} adaptive={len(adaptive_paths)} deep_expansion={len(depth_expansion)}")
 
         # Deduplicate while preserving order (common first, then tech-specific)
         seen = set()
         deduped: List[str] = []
-        for p in common + adaptive_paths:
+        for p in wordlist:
             if p not in seen:
                 seen.add(p)
                 deduped.append(p)
@@ -1834,6 +1962,56 @@ class DiscoveryOrchestrator:
             "rationale": "Build input surface inventory from all discovered data",
             "budget": {"max_requests": pb.max_requests, "max_seconds": pb.max_seconds},
         })
+
+        # --- Phase 5a: Extract forms/params from Phase 0 homepage HTML ---
+        # Phase 0 already fetched the target homepage via self._get().
+        # We parse that stored HTML here for form inputs and <a href> links
+        # to produce real, evidence-backed ParameterCandidate objects.
+        html_evidence_extracted = 0
+        try:
+            html_body = getattr(self, "_phase0_html_body", "") or ""
+            if html_body.strip() and "<" in html_body[:2000].lower():
+                # 1. Extract forms -> ParameterCandidate objects
+                forms, form_candidates = self.extractor.extract_forms(
+                    html_body, self.target_url
+                )
+                if form_candidates:
+                    self.parameter_results.extend(form_candidates)
+                    html_evidence_extracted += len(form_candidates)
+                if forms:
+                    for fr in forms:
+                        self.discovered_forms.append({
+                            "action_url": fr.action,
+                            "method": fr.method,
+                            "input_names": [i["name"] for i in fr.inputs],
+                            "source": "phase0_homepage",
+                        })
+
+                # 2. Extract <a href="...?param=val"> query-param candidates
+                for m in re.finditer(
+                    r'<a\s+[^>]*href=["\']([^"\']+\?[^"\']+)["\']',
+                    html_body, re.IGNORECASE
+                ):
+                    link_url = m.group(1)
+                    # Resolve relative URLs
+                    if link_url.startswith("/"):
+                        link_url = self.target_url.rstrip("/") + link_url
+                    elif not link_url.startswith(("http://", "https://")):
+                        continue  # skip javascript:, mailto:, etc.
+                    link_candidates = self.extractor.extract_from_url(link_url)
+                    for lc in link_candidates:
+                        lc.discovery_source = "html_link:phase0_homepage"
+                        lc.sources = ["html_link:phase0_homepage"]
+                    self.parameter_results.extend(link_candidates)
+                    html_evidence_extracted += len(link_candidates)
+
+            logger.info(
+                f"PHASE5_HTML_EVIDENCE_EXTRACTION: "
+                f"candidates_from_html={html_evidence_extracted} "
+                f"total_parameter_results={len(self.parameter_results)}"
+            )
+        except Exception as phase5a_err:
+            logger.warning(f"PHASE5_HTML_EVIDENCE_FAILED: {phase5a_err}")
 
         # Deduplicate forms
         seen_forms = set()
@@ -1937,11 +2115,44 @@ class DiscoveryOrchestrator:
         if kb_validated or kb_rejected:
             logger.info(f"Phase 6: KB_HINT validation — validated={kb_validated}, rejected={kb_rejected}")
 
-        # --- Batch 1 Parameter Promotion ---
-        self.final_candidates = self.extractor.merge_and_deduplicate_candidates(self.parameter_results)
+        # --- Phase 6: Batch 1 Parameter Promotion with RT3 Admission Guard ---
+        raw_candidates = self.parameter_results
+        
+        # RT3 Admission Guard: Final gate before promotion
+        filtered_candidates = []
+        rejected_assets = 0
+        rejected_noise = 0
+        
+        for c in raw_candidates:
+            reason = None
+            if is_static_asset_url(c.endpoint):
+                reason = "static_asset"
+                rejected_assets += 1
+            elif is_non_actionable_param(c.name, c.sample_value):
+                reason = "cachebuster_or_noise"
+                rejected_noise += 1
+            
+            if reason:
+                logger.debug(f"RT3_CANDIDATE_REJECTED reason={reason} endpoint={c.endpoint} param={c.name}")
+                continue
+                
+            filtered_candidates.append(c)
+
+        # Merge and deduplicate the filtered set
+        self.final_candidates = self.extractor.merge_and_deduplicate_candidates(filtered_candidates)
         for c in self.final_candidates:
             self.extractor.normalize_candidate(c)
         
+        # Log admission summary
+        logger.info(
+            f"RT3_ADMISSION_GUARD_SUMMARY total_raw={len(raw_candidates)} "
+            f"rejected_assets={rejected_assets} rejected_noise={rejected_noise} "
+            f"retained={len(self.final_candidates)}"
+        )
+        
+        if not self.final_candidates and self.profile == "deep":
+            logger.warning("NO_ACTIONABLE_SURFACE_AFTER_DEEP_EXPANSION: Stopping cleanly.")
+
         # Save final enriched parameter set
         self._save_json("parameter_candidates.json", [asdict(c) for c in self.final_candidates])
 

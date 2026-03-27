@@ -51,6 +51,7 @@ class ScanEngine:
         model: str = "qwen2.5:7b",
         scan_id: Optional[str] = None,
         scan_notes: str = "",
+        manual_seeds_file: Optional[str] = None,
     ):
         # Clamp scan_id to 8 chars
         if not scan_id:
@@ -70,6 +71,10 @@ class ScanEngine:
             scan_notes=scan_notes,
             model_name=model,
         )
+
+        # Manual seeds: set on context for attack_engine to pick up
+        if manual_seeds_file:
+            self._ctx.manual_seeds_file = manual_seeds_file
 
         # Subsystems (initialized in _init_subsystems)
         self._phase_engine = None
@@ -97,6 +102,29 @@ class ScanEngine:
             logger.info("ENGINE_MODE_SELECTED=v2")
             await self._init_subsystems()
             
+            # Phase 8: Integration Health & Readiness Gate
+            self._log_integration_health()
+            if not self._check_readiness_gate():
+                return await self._finalize()
+
+            # 1. Session Verification (Phase 2)
+            if ctx.auth and ctx.auth.is_enabled():
+                verify_path = ctx.config.auth.verify_logged_in_path
+                if verify_path:
+                    logger.info(f"Performing pre-scan session verification for {ctx.target}")
+                    success = ctx.auth.verify_session(ctx.base_url or ctx.target)
+                    if not success:
+                        if ctx.config.auth.fail_on_invalid_session:
+                            msg = "Pre-scan session verification FAILED. Aborting scan."
+                            logger.error(msg)
+                            ctx.exit_code = 5
+                            ctx.failure_reason = msg
+                            return await self._finalize()
+                        else:
+                            logger.warning("Pre-scan session verification FAILED. Continuing anyway (fail_on_invalid_session=False).")
+                else:
+                    logger.warning("Authentication enabled but verify_logged_in_path is empty. Skipping strict verification.")
+
             # Start Proxy if enabled
             if ctx.proxy_server:
                 self._proxy_task = asyncio.create_task(ctx.proxy_server.start())
@@ -114,7 +142,7 @@ class ScanEngine:
             self._dump_fatal_error(e)
 
         # Finalize outside finally to avoid silencing exceptions
-        return self._finalize()
+        return await self._finalize()
 
     # -----------------------------------------------------------------
     # Subsystem initialization
@@ -152,15 +180,19 @@ class ScanEngine:
 
         ctx.config = get_config()
 
+        # 3b. Authentication Handler (Phase 2)
+        from core.auth_handler import AuthHandler
+        ctx.auth = AuthHandler(ctx.config)
+
         # 4. Traffic Budget
         from core.traffic_budget import TrafficBudget
 
         raw_max = ctx.config.discovery.get("max_urls")
         max_urls = raw_max if isinstance(raw_max, int) else 250
         ctx.budget = TrafficBudget(
-            max_requests=max_urls * 2,
-            rate_per_sec=2.0,
-            burst=5,
+            max_requests=max_urls * 6,
+            rate_per_sec=5.0,
+            burst=15,
         )
         ctx.collector.append_trace({
             "agent": "system",
@@ -424,11 +456,58 @@ class ScanEngine:
             f"scan_id={ctx.scan_id} model={ctx.model_name}"
         )
 
+    def _log_integration_health(self):
+        """Phase 8: Log structured integration health status."""
+        ctx = self._ctx
+        health = {
+            "auth": "ON" if (ctx.auth and ctx.auth.is_enabled()) else "OFF",
+            "headless": "ON" if ctx.config.discovery.enable_headless else "OFF",
+            "offensive": "ON",  # Core integration
+            "wordlists": "ON" if os.path.exists(ctx.config.wordlists.base_dir) else "OFF",
+            "budgeting": "ON" if (ctx.config.evidence_budget.global_max_chars or 0) > 0 else "OFF"
+        }
+        logger.info(f"INTEGRATION_HEALTH {json.dumps(health)}")
+
+    def _check_readiness_gate(self) -> bool:
+        """
+        Phase 8: Critical readiness gate.
+        Returns False if a critical failure prevents a safe deep scan.
+        """
+        ctx = self._ctx
+        
+        # 1. Budget Sane?
+        budget = ctx.config.evidence_budget
+        if not budget or (budget.global_max_chars or 0) < 1000:
+            msg = "Readiness Gate: Global evidence budget is dangerously low or missing."
+            logger.error(msg)
+            ctx.exit_code = 6
+            ctx.failure_reason = msg
+            return False
+
+        # 2. Critical Tools available?
+        if not ctx.docker or not ctx.docker.is_available():
+            msg = "Readiness Gate: Docker is unavailable (Required for RT operations)."
+            logger.error(msg)
+            ctx.exit_code = 6
+            ctx.failure_reason = msg
+            return False
+            
+        # 3. Model Loader functional?
+        if not ctx.model_loader:
+            msg = "Readiness Gate: Model loader failed to initialize."
+            logger.error(msg)
+            ctx.exit_code = 6
+            ctx.failure_reason = msg
+            return False
+
+        logger.info("Readiness Gate: ALL CRITICAL GATES PASSED.")
+        return True
+
     # -----------------------------------------------------------------
     # Finalization
     # -----------------------------------------------------------------
 
-    def _finalize(self) -> Dict[str, Any]:
+    async def _finalize(self) -> Dict[str, Any]:
         """
         Run finalization:
         1. Security headers analysis
@@ -478,20 +557,31 @@ class ScanEngine:
             result = self._evidence_engine.run_validator()
 
             if not result["all_pass"]:
+                # RT5 Refinement: Non-fatal rejection
                 ctx.exit_code = 4
-                ctx.error_code = "VALIDATOR_REJECTED"
-                artifact = result.get("rt5_artifact", {})
-                if artifact.get("inconsistency_detected"):
-                    ctx.failure_reason = (
-                        f"Validator Rejected: "
-                        f"{artifact.get('rt5', {}).get('failed_gate_name')}"
-                    )
-                else:
-                    ctx.failure_reason = (
-                        "Validator Rejected Findings "
-                        "(High Failure Ratio or Hallucinations)"
-                    )
+                ctx.failure_reason = "Validator Rejected Findings (High Failure Ratio or Hallucinations)"
                 telemetry.phase_failed("RT5", ctx.failure_reason, progress=95)
+
+                # Update findings.json is already done by validator.py (filtering passed only)
+                # But here we add a clear warning to the report
+                try:
+                    report_path = os.path.join(ctx.pack_path, "report_final.md")
+                    if os.path.exists(report_path):
+                        with open(report_path, "r", encoding="utf-8") as f:
+                            content = f.read()
+                        
+                        warning_text = (
+                            "\n> [!WARNING]\n"
+                            "> **Security Validator Warning**: Some findings were rejected due to "
+                            "integrity or hallucination checks. Only verified findings are included below.\n\n"
+                        )
+                        # Inject after the main title
+                        new_content = re.sub(r"^(# .*?\n)", r"\1" + warning_text, content, count=1)
+                        with open(report_path, "w", encoding="utf-8") as f:
+                            f.write(new_content)
+                        logger.warning("RT5: Validation warning injected into report.")
+                except Exception as e:
+                    logger.error(f"Failed to inject validation warning: {e}")
             else:
                 telemetry.phase_done("RT5", 100)
 
@@ -528,20 +618,60 @@ class ScanEngine:
             except Exception as e:
                 logger.error(f"Observability report failed: {e}")
 
+        # --- Scan Intelligence: Post-scan debrief (learn from this scan) ---
+        try:
+            intel = getattr(ctx, 'scan_intelligence', None)
+            if intel:
+                rejected_claims = []
+                rejected_path = os.path.join(ctx.pack_path, "rejected_claims.jsonl")
+                if os.path.exists(rejected_path):
+                    with open(rejected_path, "r", encoding="utf-8") as f:
+                        for line in f:
+                            if line.strip():
+                                rejected_claims.append(json.loads(line.strip()))
+                debrief = intel.post_scan_debrief(
+                    findings=ctx.all_claims,
+                    rejected=rejected_claims,
+                    scan_id=ctx.scan_id,
+                )
+                logger.info(
+                    f"[SCAN_INTEL] Debrief complete: {debrief.get('lessons_learned', [])!r:.200}"
+                )
+        except Exception as e:
+            logger.debug(f"[SCAN_INTEL] Post-scan debrief failed (non-critical): {e}")
+
         # Build and emit final result
-        result = self._build_result()
+        try:
+            result = self._build_result()
+        except Exception as build_err:
+            logger.error(f"CRITICAL: _build_result() failed: {build_err}")
+            # Emergency fallback — ensure scan_result.json is ALWAYS written
+            result = {
+                "contract_version": "cg.contract.scan.v1",
+                "target": ctx.target,
+                "timestamp": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+                "status": "failed",
+                "exit_code": ctx.exit_code or 1,
+                "failure_reason": f"Result build error: {build_err}",
+                "findings_count": len(ctx.all_claims),
+                "scan_id": ctx.scan_id,
+                "analysis_text": f"الفحص اكتمل لكن حدث خطأ في بناء النتائج: {build_err}",
+                "pack_path_rel": os.path.relpath(ctx.pack_path, os.getcwd()) if ctx.pack_path else None,
+                "pack_path_abs": os.path.abspath(ctx.pack_path) if ctx.pack_path else None,
+                "warnings": list(set(str(w) for w in ctx.gate_warnings)),
+                "engine_version": "v2",
+            }
 
         # --- Autonomous Red Team Mission (Phase 8) ---
         # NOTE: Skipped in finalize() since this is a sync context.
         # Red Team missions should be scheduled via distributed coordinator in Phase 12.
         if ctx.redteam_orchestrator:
             try:
-                logger.info("Red Team mission queued for distributed execution (Phase 12)")
-                # Don't try to run async code from sync context.
-                # The mission will be executed via task queue if distributed mode is enabled.
-                ctx.redteam_results = {"status": "queued", "reason": "Phase 12 distributed execution"}
+                logger.info("RT5: Executing Attack Chain synthesis")
+                ctx.redteam_results = await ctx.redteam_orchestrator.execute_mission()
+                logger.info(f"RT5: Synthesis complete, found {len(ctx.redteam_results)} attack paths")
             except Exception as e:
-                logger.error(f"Red Team mission scheduling failed: {e}")
+                logger.error(f"Red Team mission failed: {e}")
         
         # --- Update Security Intelligence Platform (Phase 7) ---
         if ctx.asset_manager and ctx.vuln_tracker:
@@ -553,18 +683,30 @@ class ScanEngine:
                 ctx.vuln_tracker.track_scan(ctx.all_claims)
                 ctx.vuln_tracker.save_history()
                 
-                # Generate Professional Intelligence Report
+                # Generate Professional Intelligence Reports (Phase 7)
                 from core.reporting_engine import ReportingEngine
                 reporter = ReportingEngine(ctx, ctx.analytics_engine)
-                prof_report = reporter.generate_report(format="markdown")
                 
-                report_path = os.path.join(ctx.pack_path, "professional_intelligence_report.md")
-                with open(report_path, "w", encoding="utf-8") as f:
-                    f.write(prof_report)
-                logger.info(f"Professional intelligence report saved to {report_path}")
+                # 1. Professional Markdown
+                prof_report_md = reporter.generate_report(format="markdown")
+                logger.info(f"Professional markdown report saved to {prof_report_md}")
                 
+                # 2. Professional PDF
+                prof_report_pdf = reporter.generate_report(format="pdf")
+                if prof_report_pdf:
+                    logger.info(f"Professional PDF report saved to {prof_report_pdf}")
+
+                # 3. Interactive HTML Report
+                try:
+                    from core.html_report_generator import generate_html_report, generate_dual_html_reports
+                    dual_html = generate_dual_html_reports(ctx)
+                    if any(dual_html.values()):
+                        logger.info(f"Dual-language HTML reports saved: {dual_html}")
+                except Exception as html_err:
+                    logger.warning(f"HTML report generation failed (non-fatal): {html_err}")
+
             except Exception:
-                logger.exception("Failed to update intelligence platform")
+                logger.exception("Failed to update intelligence platform or generate reports")
 
         # --- Self-Improving AI Learning Pass (Phase 9) ---
         if ctx.fp_filter:
@@ -588,6 +730,43 @@ class ScanEngine:
                 exit_code=ctx.exit_code,
                 findings_count=len(ctx.all_claims),
             )
+
+        # --- Smart Notifications (Proposal #10) ---
+        try:
+            from core.notification_engine import NotificationEngine
+            notifier = NotificationEngine()
+
+            notification_result = {
+                "target": ctx.target,
+                "scan_id": ctx.scan_id,
+                "status": "success" if ctx.exit_code == 0 else "failed",
+                "findings_count": len(ctx.all_claims),
+                "findings": ctx.all_claims,
+                "duration_sec": result.get("duration_sec", 0),
+            }
+
+            if ctx.exit_code == 0:
+                asyncio.ensure_future(notifier.notify_scan_complete(notification_result))
+            else:
+                asyncio.ensure_future(notifier.notify_scan_error(
+                    error=ctx.failure_reason or "Unknown error",
+                    scan_id=ctx.scan_id,
+                    target=ctx.target,
+                ))
+
+            # Immediate alert for critical findings
+            for finding in ctx.all_claims:
+                sev = (finding.get("severity") or "").upper()
+                if sev in ("CRITICAL", "HIGH"):
+                    asyncio.ensure_future(notifier.notify_critical_finding(
+                        finding=finding,
+                        scan_id=ctx.scan_id,
+                        target=ctx.target,
+                    ))
+                    break  # One alert per scan for critical findings batch
+
+        except Exception as notify_err:
+            logger.debug(f"[NOTIFY] Non-fatal notification error: {notify_err}")
 
         return result
 
@@ -700,7 +879,7 @@ class ScanEngine:
             "validated_count": findings_count,
             "scan_id": ctx.scan_id,
             "analysis_text": analysis,
-            "warnings": list(set(ctx.gate_warnings)),
+            "warnings": list(set(str(w) for w in ctx.gate_warnings)),
             "toolchain": ctx.toolchain_status,
             "execution_integrity_verified": True,
             "engine_version": "v2",
